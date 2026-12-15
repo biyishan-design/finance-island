@@ -1434,6 +1434,27 @@
       ],
       "content_status": "ai_draft",
       "review_status": "needs_review"
+    },
+    {
+      "concept_id": "revenue_recognition",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "收入認列依企業是否履行履約義務、客戶是否取得商品或服務控制權判斷。",
+        "商品於某一時點移轉控制權時，通常於該時點認列收入；收款日期不一定是收入認列日。",
+        "會計與稅務認列時點不同，可能形成暫時性差異並影響遞延所得稅。"
+      ],
+      "formula": "收入認列時點：依履約義務完成及控制權移轉判斷",
+      "common_confusions": [
+        "簽約日、收款日及交貨日不必然相同；應依控制權移轉判斷。",
+        "遞延所得稅計算須先辨認帳面金額與課稅基礎的暫時性差異。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-002",
+        "high-115-03-financial_analysis-003",
+        "high-115-03-financial_analysis-034"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
     }
   ]
 }
