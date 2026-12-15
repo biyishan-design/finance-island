@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FINANCE ISLAND Question Schema v3",
+  "description": "高級業務員官方題庫資料格式；章節與題型可由 AI 提出建議，需人工覆核。分類代碼為平台內部教學分類，非官方考科章節。",
+  "type": "object",
+  "required": [
+    "question_id",
+    "certificate_id",
+    "subject_id",
+    "chapter_id",
+    "question_type",
+    "question_text",
+    "options",
+    "verification_status",
+    "source",
+    "classification_status"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string"
+    },
+    "certificate_id": {
+      "type": "string",
+      "const": "high_level"
+    },
+    "subject_id": {
+      "type": "string",
+      "enum": [
+        "securities_law",
+        "investment",
+        "financial_analysis"
+      ]
+    },
+    "chapter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question_type": {
+      "type": "string",
+      "enum": [
+        "concept",
+        "calculation",
+        "application",
+        "law_memory",
+        "scenario",
+        "interpretation",
+        "unclassified"
+      ]
+    },
+    "difficulty": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "easy",
+        "medium",
+        "hard",
+        null
+      ]
+    },
+    "question_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "options": {
+      "type": "object",
+      "required": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "properties": {
+        "A": {
+          "type": "string"
+        },
+        "B": {
+          "type": "string"
+        },
+        "C": {
+          "type": "string"
+        },
+        "D": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "correct_answer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ]
+    },
+    "explanation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "verified",
+        "needs_review"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_type",
+        "source_name"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "official_exam",
+            "official_question_bank"
+          ]
+        },
+        "source_name": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "download_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    },
+    "classification_status": {
+      "type": "string",
+      "enum": [
+        "ai_suggested",
+        "human_reviewed"
+      ],
+      "description": "分類狀態；AI 建議不得視為人工確認"
+    }
+  },
+  "additionalProperties": false
+}
