@@ -147,9 +147,9 @@ function renderConceptSummary(page = 0) {
   const wrongAnswers = state.answers.filter(answer => !answer.is_correct);
   if (!wrongAnswers.length) {
     app.innerHTML = `
-      <header class="topbar"><button class="back-link" id="back-result">← 返回測驗結果</button><span class="brand">FINANCE <b>ISLAND</b></span></header>
+      <header class="topbar"><button class="back-link" id="back-result">← 返回首頁</button><span class="brand">FINANCE <b>ISLAND</b></span></header>
       <main class="review-page"><section class="concept-cover"><div class="eyebrow">MISTAKE TO BLOOM</div><h1>這次沒有錯題！</h1><p>太好了，本次測驗沒有需要補強的錯題觀念。</p></section></main>`;
-    document.querySelector("#back-result").addEventListener("click", finishQuiz);
+    document.querySelector("#back-result").addEventListener("click", renderHome);
     return;
   }
   const mappingByQuestion = new Map(conceptMapping.mappings.map(item => [item.question_id, item]));
@@ -164,8 +164,8 @@ function renderConceptSummary(page = 0) {
     }
   }
   const items = [...grouped.values()].filter(item => item.concept);
-  const pageSize = 8;
-  const pageCount = Math.max(1, Math.min(3, Math.ceil(items.length / pageSize)));
+  const pageCount = Math.min(3, Math.max(1, Math.ceil(items.length / 8)));
+  const pageSize = Math.ceil(items.length / pageCount);
   const safePage = Math.min(page, pageCount - 1);
   const visible = items.slice(safePage * pageSize, (safePage + 1) * pageSize);
   const subjectNames = { investment: "投資學", financial_analysis: "財務分析", securities_law: "證券交易相關法規與實務" };
