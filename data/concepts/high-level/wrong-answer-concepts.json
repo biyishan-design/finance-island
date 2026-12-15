@@ -1,0 +1,2399 @@
+{
+  "version": "1.0.0",
+  "source_file": "data/questions/high-level/finance-island-high-level-questions-115-batch1-final-v3.json",
+  "notice": "考點對應為依題幹與選項進行的 AI 初步歸納，尚待人工覆核；不代表官方章節分類。",
+  "concepts": {
+    "bond_concepts": {
+      "title": "債券特性、價格與利率",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "beta_capm_apt": {
+      "title": "β 係數、CAPM 與 APT",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "funds_etf": {
+      "title": "基金、ETF 與 ETN",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "market_indices": {
+      "title": "股價指數編製",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "sharpe_ratio": {
+      "title": "夏普指數",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "portfolio_management": {
+      "title": "投資組合與資產配置",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "stock_valuation": {
+      "title": "股票評價、股利與報酬",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "macro_investment_basics": {
+      "title": "總體經濟與投資基本觀念",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "technical_analysis": {
+      "title": "技術分析與技術指標",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "derivatives": {
+      "title": "衍生性金融商品",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "accounting_reporting": {
+      "title": "財務報表、會計處理與認列",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "financial_statement_analysis": {
+      "title": "財務報表分析與資產負債觀念",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "cash_flow_analysis": {
+      "title": "現金流量與現金流量分析",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "financial_ratios": {
+      "title": "財務比率與杜邦分析",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "finance_risk_portfolio": {
+      "title": "財務風險與投資組合觀念",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "capital_budgeting": {
+      "title": "資本預算與資金成本",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "company_law_shareholder": {
+      "title": "公司法、股東會與公司治理",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "issuance_underwriting_listing": {
+      "title": "有價證券募集發行、承銷與上市櫃",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "securities_disclosure_governance": {
+      "title": "證券法規、資訊揭露與公司治理",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "securities_firm_operations": {
+      "title": "證券商、投信投顧與業務管理",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "funds_warrants_market": {
+      "title": "基金、ETF 與權證交易規範",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "trading_market_rules": {
+      "title": "證券市場交易制度與櫃買市場",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "investment_risk_types": {
+      "title": "投資風險類型與衡量",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "treynor_ratio": {
+      "title": "崔納指數",
+      "summary": "本觀念依本次錯題涉及的題目整理；複習時請以正式教材及現行法規為準。",
+      "key_points": [],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    }
+  },
+  "question_map": {
+    "high-115-02-investment-001": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-002": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-003": {
+      "concept_ids": [
+        "beta_capm_apt"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-004": {
+      "concept_ids": [
+        "funds_etf",
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-005": {
+      "concept_ids": [
+        "sharpe_ratio",
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-006": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-007": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-008": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-009": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-010": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-011": {
+      "concept_ids": [
+        "bond_concepts",
+        "funds_etf",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-012": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-013": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-014": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-015": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-016": {
+      "concept_ids": [
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-017": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-018": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-019": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-020": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-021": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-022": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-023": {
+      "concept_ids": [
+        "technical_analysis",
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-024": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-025": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-026": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-027": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-028": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-029": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-030": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-031": {
+      "concept_ids": [
+        "macro_investment_basics",
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-032": {
+      "concept_ids": [
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-033": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-034": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-035": {
+      "concept_ids": [
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-036": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-037": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-038": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-039": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-040": {
+      "concept_ids": [
+        "funds_etf",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-041": {
+      "concept_ids": [
+        "macro_investment_basics",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-042": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-043": {
+      "concept_ids": [
+        "derivatives",
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-044": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-045": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-046": {
+      "concept_ids": [
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-047": {
+      "concept_ids": [
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-048": {
+      "concept_ids": [
+        "bond_concepts",
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-049": {
+      "concept_ids": [
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-investment-050": {
+      "concept_ids": [
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-001": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-002": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-003": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-004": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-005": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-006": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-007": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-008": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-009": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-010": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-011": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-012": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-013": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-014": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-015": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-016": {
+      "concept_ids": [
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-017": {
+      "concept_ids": [
+        "cash_flow_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-018": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-019": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-020": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-021": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-022": {
+      "concept_ids": [
+        "finance_risk_portfolio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-023": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-024": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-025": {
+      "concept_ids": [
+        "finance_risk_portfolio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-026": {
+      "concept_ids": [
+        "finance_risk_portfolio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-027": {
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-028": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-029": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-030": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-031": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-032": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-033": {
+      "concept_ids": [
+        "accounting_reporting",
+        "cash_flow_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-034": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-035": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-036": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-037": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-038": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-039": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-040": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-041": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-042": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-043": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-044": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-045": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-046": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-047": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-048": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-049": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-financial_analysis-050": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-001": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-002": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-003": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-004": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-005": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-006": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-007": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-008": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-009": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-010": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-011": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-012": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-013": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-014": {
+      "concept_ids": [
+        "securities_disclosure_governance",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-015": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-016": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-017": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-018": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-019": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-020": {
+      "concept_ids": [
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-021": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-022": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-023": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-024": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-025": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance",
+        "company_law_shareholder",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-026": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-027": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-028": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-029": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-030": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-031": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-032": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-033": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-034": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-035": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-036": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-037": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-038": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-039": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-040": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-041": {
+      "concept_ids": [
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-042": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-043": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-044": {
+      "concept_ids": [
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-045": {
+      "concept_ids": [
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-046": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-047": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-048": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-049": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "trading_market_rules",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-02-securities_law-050": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-001": {
+      "concept_ids": [
+        "investment_risk_types"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-002": {
+      "concept_ids": [
+        "funds_etf",
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-003": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-004": {
+      "concept_ids": [
+        "treynor_ratio",
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-005": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-006": {
+      "concept_ids": [
+        "bond_concepts",
+        "stock_valuation",
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-007": {
+      "concept_ids": [
+        "bond_concepts",
+        "funds_etf",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-008": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-009": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-010": {
+      "concept_ids": [
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-011": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-012": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-013": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-014": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-015": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-016": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-017": {
+      "concept_ids": [
+        "macro_investment_basics",
+        "market_indices"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-018": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-019": {
+      "concept_ids": [
+        "beta_capm_apt"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-020": {
+      "concept_ids": [
+        "investment_risk_types",
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-021": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "investment_risk_types",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-022": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-023": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-024": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-025": {
+      "concept_ids": [
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-026": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-027": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-028": {
+      "concept_ids": [
+        "funds_etf"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-029": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-030": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-031": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-032": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-033": {
+      "concept_ids": [
+        "bond_concepts"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-034": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-035": {
+      "concept_ids": [
+        "technical_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-036": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-037": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-038": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-039": {
+      "concept_ids": [
+        "investment_risk_types"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-040": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-041": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-042": {
+      "concept_ids": [
+        "beta_capm_apt",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-043": {
+      "concept_ids": [
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-044": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-045": {
+      "concept_ids": [
+        "bond_concepts",
+        "derivatives"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-046": {
+      "concept_ids": [
+        "treynor_ratio",
+        "investment_risk_types",
+        "portfolio_management"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-047": {
+      "concept_ids": [
+        "macro_investment_basics"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-048": {
+      "concept_ids": [
+        "beta_capm_apt"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-049": {
+      "concept_ids": [
+        "beta_capm_apt"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-investment-050": {
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-001": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-002": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-003": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-004": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-005": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-006": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-007": {
+      "concept_ids": [
+        "accounting_reporting",
+        "cash_flow_analysis",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-008": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-009": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-010": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-011": {
+      "concept_ids": [
+        "accounting_reporting",
+        "cash_flow_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-012": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-013": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-014": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-015": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-016": {
+      "concept_ids": [
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-017": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-018": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-019": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-020": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-021": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-022": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-023": {
+      "concept_ids": [
+        "finance_risk_portfolio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-024": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-025": {
+      "concept_ids": [
+        "finance_risk_portfolio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-026": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-027": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-028": {
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-029": {
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-030": {
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-031": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-032": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-033": {
+      "concept_ids": [
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-034": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-035": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-036": {
+      "concept_ids": [
+        "cash_flow_analysis",
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-037": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-038": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-039": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-040": {
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-041": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-042": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-043": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-044": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-045": {
+      "concept_ids": [
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-046": {
+      "concept_ids": [
+        "accounting_reporting",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-047": {
+      "concept_ids": [
+        "accounting_reporting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-048": {
+      "concept_ids": [
+        "accounting_reporting",
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-049": {
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-financial_analysis-050": {
+      "concept_ids": [
+        "financial_ratios",
+        "financial_statement_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-001": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-002": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-003": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-004": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-005": {
+      "concept_ids": [
+        "securities_disclosure_governance",
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-006": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-007": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-008": {
+      "concept_ids": [
+        "company_law_shareholder",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-009": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-010": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-011": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-012": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-013": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-014": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-015": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-016": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-017": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-018": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-019": {
+      "concept_ids": [
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-020": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-021": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-022": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-023": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance",
+        "company_law_shareholder",
+        "securities_firm_operations",
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-024": {
+      "concept_ids": [
+        "securities_disclosure_governance",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-025": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-026": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-027": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-028": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-029": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-030": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-031": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-032": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-033": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-034": {
+      "concept_ids": [
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-035": {
+      "concept_ids": [
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-036": {
+      "concept_ids": [
+        "company_law_shareholder"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-037": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-038": {
+      "concept_ids": [
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-039": {
+      "concept_ids": [
+        "issuance_underwriting_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-040": {
+      "concept_ids": [
+        "securities_disclosure_governance",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-041": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_disclosure_governance"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-042": {
+      "concept_ids": [
+        "securities_firm_operations",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-043": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-044": {
+      "concept_ids": [
+        "issuance_underwriting_listing",
+        "securities_firm_operations",
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-045": {
+      "concept_ids": [
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-046": {
+      "concept_ids": [
+        "trading_market_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-047": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-048": {
+      "concept_ids": [
+        "securities_firm_operations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-049": {
+      "concept_ids": [
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    "high-115-03-securities_law-050": {
+      "concept_ids": [
+        "funds_warrants_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    }
+  }
+}
