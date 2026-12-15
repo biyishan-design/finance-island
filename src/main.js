@@ -131,6 +131,18 @@ function finishQuiz() {
   document.querySelector("#personal-records").addEventListener("click", renderPersonalRecords);
 }
 
+async function downloadConceptPDF(){
+  const button=document.querySelector("#download-pdf"); if(!button)return;
+  const original=button.textContent; button.disabled=true; button.textContent="正在產生 PDF…";
+  try{
+    if(!window.html2pdf){
+      await new Promise((resolve,reject)=>{const script=document.createElement("script");script.src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js";script.onload=resolve;script.onerror=()=>reject(new Error("PDF 元件載入失敗，請確認網路連線後再試。"));document.head.appendChild(script);});
+    }
+    const target=document.querySelector(".concept-page");
+    await window.html2pdf().set({margin:8,filename:`FINANCE-ISLAND-錯題觀念整理-${new Date().toISOString().slice(0,10)}.pdf`,image:{type:"jpeg",quality:0.96},html2canvas:{scale:2,useCORS:true,backgroundColor:"#ffffff"},jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},pagebreak:{mode:["css","legacy"]}}).from(target).save();
+  }catch(error){alert(error.message||"PDF 產生失敗，請稍後再試。");}
+  finally{button.disabled=false;button.textContent=original;}
+}
 function renderConceptSummary(page = 0) {
   const wrongAnswers = state.answers.filter(answer => !answer.is_correct);
   if (!wrongAnswers.length) {
@@ -172,7 +184,7 @@ function renderConceptSummary(page = 0) {
         <div class="concept-pagination">
           <button class="secondary-button" id="prev-page" ${safePage === 0 ? "disabled" : ""}>上一頁</button>
           <span>第 ${safePage + 1} / ${pageCount} 頁</span>
-          <button class="secondary-button" id="print-page">列印／存成 PDF</button>
+          <div class="concept-export-actions"><button class="secondary-button" id="print-page">列印</button><button class="primary-button" id="download-pdf">下載 PDF</button></div>
           <button class="primary-button" id="next-page" ${safePage >= pageCount - 1 ? "disabled" : ""}>下一頁</button>
         </div>
       </section>
@@ -180,6 +192,7 @@ function renderConceptSummary(page = 0) {
     </main>`;
   document.querySelector("#back-result").addEventListener("click", renderHome);
   document.querySelector("#print-page").addEventListener("click", () => window.print());
+  document.querySelector("#download-pdf").addEventListener("click", downloadConceptPDF);
   document.querySelector("#prev-page").addEventListener("click", () => renderConceptSummary(safePage - 1));
   document.querySelector("#next-page").addEventListener("click", () => renderConceptSummary(safePage + 1));
 }
@@ -206,11 +219,46 @@ const KNOWLEDGE=[
 {title:"投資觀念",desc:"建立投資分析與資產配置基礎",items:["ETF 怎麼選","債券價格與殖利率","股票怎麼交易","風險與報酬","資產配置"]},
 {title:"市場與交易",desc:"了解市場制度與常見交易機制",items:["ETF 配息","ETF 折價與溢價","股票交易制度","除權息","市場指數"]}];
 function shell(title,tag,body){app.innerHTML=`<header class="topbar"><button class="back-link" id="go-home">← 返回首頁</button><span class="brand">FINANCE <b>ISLAND</b></span><span class="top-note">${tag}</span></header><main class="review-page portal-subpage"><div class="eyebrow">${tag}</div><h1>${title}</h1>${body}</main>`;document.querySelector("#go-home").addEventListener("click",renderHome);}
+const SUBJECT_LABELS = {investment:"投資學",financial_analysis:"財務分析",securities_law:"證券交易相關法規與實務"};
+const CERT_SUBJECTS = {
+  high_level:[{id:"securities_law",name:"證券交易相關法規與實務"},{id:"investment",name:"投資學"},{id:"financial_analysis",name:"財務分析"}],
+  trust:[{id:"trust_law",name:"信託法規"},{id:"trust_practice",name:"信託實務"}],
+  bank_internal:[{id:"general",name:"一般金融"},{id:"consumer",name:"消費金融"}],
+  life_insurance:[{id:"common",name:"共同科目"},{id:"professional",name:"專業科目"}],
+  property_insurance:[{id:"common",name:"共同科目"},{id:"professional",name:"專業科目"}],
+  ethics:[{id:"ethics",name:"金融市場常識與職業道德"}],
+  investment_trust:[{id:"regulations",name:"法規與實務"},{id:"investment",name:"投資與分析"}],
+  junior_securities:[{id:"securities_law",name:"證券交易相關法規與實務"},{id:"investment",name:"投資學"}],
+  futures:[{id:"regulations",name:"法規與實務"},{id:"futures",name:"期貨交易與分析"}]
+};
 function renderKnowledgeHub(){
- const common=KNOWLEDGE.map((g,i)=>`<section class="catalog-section"><div class="catalog-heading"><h2>${g.title}</h2><p>${g.desc}</p></div><div class="catalog-grid">${g.items.map((x,j)=>`<button class="catalog-card" data-k="${x}"><span class="catalog-number">0${j+1}</span><b>${x}</b><span class="${["ETF 分類","ETF 不是一籃子就一定安全？"].includes(x)?"ready-pill":"placeholder-pill"}">${["ETF 分類","ETF 不是一籃子就一定安全？"].includes(x)?"已完成":"待新增"}</span></button>`).join("")}</div></section>`).join("");
- const byCert=CERTIFICATES.map((c,i)=>`<section class="catalog-section cert-knowledge-section"><div class="catalog-heading"><h2>${c.name}</h2><p>${c.short}｜此證照相關知識圖卡分類</p></div><div class="catalog-grid">${["考試重點總覽","常見觀念整理","公式與計算","法規與實務重點"].map((x,j)=>`<button class="catalog-card" data-k="${c.short}｜${x}"><span class="catalog-number">0${j+1}</span><b>${x}</b><span class="placeholder-pill">待新增</span></button>`).join("")}</div></section>`).join("");
- shell("金融知識圖卡","FINANCE KNOWLEDGE",`<p class="page-intro">可先從通用金融知識探索，也可以依照準備的證照查看專屬觀念圖卡。所有尚未製作的內容都先標示「待新增」。</p><section class="catalog-section"><div class="catalog-heading"><h2>通用金融知識</h2><p>ETF、債券、股票與常見投資觀念。</p></div>${common}</section><section class="catalog-section"><div class="catalog-heading"><h2>依金融證照分類</h2><p>各證照專屬的觀念圖卡與考試重點。</p></div>${byCert}</section>`);
- document.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.k==="ETF 分類"){window.location.href=`${import.meta.env.BASE_URL}knowledge/etf-types.html`;return;}if(b.dataset.k==="ETF 不是一籃子就一定安全？"){window.location.href=`${import.meta.env.BASE_URL}knowledge/etf-diversification-risk.html`;return;}shell(b.dataset.k,"KNOWLEDGE CARD",`<section class="placeholder-detail"><span class="placeholder-pill">待新增</span><p>此主題的金融知識圖卡內容待新增。</p></section>`);}));
+ const common=KNOWLEDGE.map((g,i)=>`<section class="catalog-section"><div class="catalog-heading"><h2>${g.title}</h2><p>${g.desc}</p></div><div class="catalog-grid">${g.items.map((x,j)=>`<button class="catalog-card" data-common="${escapeHTML(x)}"><span class="catalog-number">0${j+1}</span><b>${escapeHTML(x)}</b><span class="${["ETF 分類","ETF 不是一籃子就一定安全？"].includes(x)?"ready-pill":"placeholder-pill"}">${["ETF 分類","ETF 不是一籃子就一定安全？"].includes(x)?"已完成":"待新增"}</span></button>`).join("")}</div></section>`).join("");
+ const byCert=CERTIFICATES.map((c,i)=>`<button class="catalog-card certificate-knowledge-card" data-cert-knowledge="${c.id}"><span class="catalog-number">CERTIFICATE · 0${i+1}</span><b>${c.name}</b><span class="${c.id==="high_level"?"ready-pill":"placeholder-pill"}">${c.id==="high_level"?"已有考點整理":"分類架構"}</span><span class="catalog-card-hint">查看科目與考點 →</span></button>`).join("");
+ shell("金融知識圖卡","FINANCE KNOWLEDGE",`<p class="page-intro">先選擇金融證照，再依科目與考點逐層查看圖卡；通用金融知識則可直接探索。</p><section class="catalog-section"><div class="catalog-heading"><h2>通用金融知識</h2><p>ETF、債券、股票與常見投資觀念。</p></div>${common}</section><section class="catalog-section"><div class="catalog-heading"><h2>依金融證照分類</h2><p>選擇證照後，再進入科目與所屬考點。</p></div><div class="catalog-grid">${byCert}</div></section>`);
+ document.querySelectorAll("[data-common]").forEach(b=>b.addEventListener("click",()=>{const x=b.dataset.common;if(x==="ETF 分類"){window.location.href=`${import.meta.env.BASE_URL}knowledge/etf-types.html`;return;}if(x==="ETF 不是一籃子就一定安全？"){window.location.href=`${import.meta.env.BASE_URL}knowledge/etf-diversification-risk.html`;return;}shell(x,"GENERAL KNOWLEDGE",`<section class="placeholder-detail"><span class="placeholder-pill">待新增</span><p>此主題的金融知識圖卡內容待新增。</p></section>`);}));
+ document.querySelectorAll("[data-cert-knowledge]").forEach(b=>b.addEventListener("click",()=>renderCertificateKnowledge(b.dataset.certKnowledge)));
+}
+function renderCertificateKnowledge(certId){
+ const cert=CERTIFICATES.find(c=>c.id===certId); if(!cert)return renderKnowledgeHub();
+ const subjects=CERT_SUBJECTS[certId]||[];
+ const subjectCards=subjects.map((sub,i)=>{const concepts=certId==="high_level"?conceptIndex.concepts.filter(x=>x.subject_id===sub.id):[];return `<button class="catalog-card" data-subject="${sub.id}"><span class="catalog-number">SUBJECT · 0${i+1}</span><b>${sub.name}</b><span class="${concepts.length?"ready-pill":"placeholder-pill"}">${concepts.length?`${concepts.length} 個考點`:"內容待整理"}</span><span class="catalog-card-hint">查看考點 →</span></button>`;}).join("");
+ shell(cert.name,"CERTIFICATE KNOWLEDGE",`<button class="text-button tree-back" id="back-certificate-list">← 返回證照分類</button><p class="page-intro">選擇科目，查看該科目的考點分支與詳細圖卡。</p><div class="catalog-grid">${subjectCards}</div>`);
+ document.querySelector("#back-certificate-list").addEventListener("click",renderKnowledgeHub);
+ document.querySelectorAll("[data-subject]").forEach(b=>b.addEventListener("click",()=>renderSubjectKnowledge(certId,b.dataset.subject)));
+}
+function renderSubjectKnowledge(certId,subjectId){
+ const cert=CERTIFICATES.find(c=>c.id===certId), sub=(CERT_SUBJECTS[certId]||[]).find(x=>x.id===subjectId);if(!cert||!sub)return renderCertificateKnowledge(certId);
+ const concepts=certId==="high_level"?conceptIndex.concepts.filter(x=>x.subject_id===subjectId):[];
+ const cards=concepts.map((item,i)=>`<button class="catalog-card" data-concept="${item.concept_id}"><span class="catalog-number">TOPIC · ${String(i+1).padStart(2,"0")}</span><b>${escapeHTML(item.title)}</b><span class="placeholder-pill">觀念圖卡</span></button>`).join("");
+ shell(sub.name,"SUBJECT TOPICS",`<button class="text-button tree-back" id="back-subjects">← 返回${cert.short}科目</button><p class="page-intro">以下依題庫考點索引整理；分類目前為 AI 建議，尚待人工覆核。</p>${concepts.length?`<div class="catalog-grid">${cards}</div>`:`<section class="placeholder-detail"><span class="placeholder-pill">考點待整理</span><p>此科目的考點分支與詳細圖卡尚未建立，後續會依官方考試範圍補上。</p></section>`}`);
+ document.querySelector("#back-subjects").addEventListener("click",()=>renderCertificateKnowledge(certId));
+ document.querySelectorAll("[data-concept]").forEach(b=>b.addEventListener("click",()=>renderConceptCard(certId,subjectId,b.dataset.concept)));
+}
+function renderConceptCard(certId,subjectId,conceptId){
+ const item=conceptIndex.concepts.find(x=>x.concept_id===conceptId),knowledge=conceptKnowledge.concepts.find(x=>x.concept_id===conceptId);if(!item)return renderSubjectKnowledge(certId,subjectId);
+ const points=(knowledge?.key_points||[]).map(x=>`<li>${escapeHTML(x)}</li>`).join("");
+ shell(item.title,"CONCEPT CARD",`<button class="text-button tree-back" id="back-topics">← 返回考點列表</button><article class="concept-detail-card"><span class="ready-pill">高業｜${SUBJECT_LABELS[subjectId]||subjectId}</span><h2>${escapeHTML(item.title)}</h2>${points?`<ul>${points}</ul>`:`<p>此考點的詳細內容待整理。</p>`}${knowledge?.formula?`<div class="concept-formula"><b>公式：</b>${escapeHTML(knowledge.formula)}</div>`:""}${knowledge?.example?`<div class="concept-example"><b>例：</b>${escapeHTML(knowledge.example)}</div>`:""}${knowledge?.common_confusions?.length?`<div class="concept-confusion"><b>易混淆：</b>${escapeHTML(knowledge.common_confusions.join("；"))}</div>`:""}<p class="concept-disclaimer">此內容為 AI 輔助整理草稿，尚待人工覆核，請以考試適用教材與最新法規為準。</p></article>`);
+ document.querySelector("#back-topics").addEventListener("click",()=>renderSubjectKnowledge(certId,subjectId));
 }
 function renderCertificateHub(){shell("金融證照介紹","CERTIFICATE GUIDE",`<p class="page-intro">認識常見金融證照的考取目的、適合對象與職涯用途。介紹內容目前先以待新增佔位。</p><div class="catalog-grid certificate-grid">${CERTIFICATES.map((c,i)=>`<button class="catalog-card" data-c="${c.id}"><span class="catalog-number">0${i+1}</span><b>${c.name}</b><span class="placeholder-pill">介紹待新增</span></button>`).join("")}</div>`);document.querySelectorAll("[data-c]").forEach(b=>b.addEventListener("click",()=>{const c=CERTIFICATES.find(x=>x.id===b.dataset.c);shell(c.name,"CERTIFICATE GUIDE",`<section class="placeholder-detail"><span class="placeholder-pill">介紹待新增</span><div class="detail-fields">${["證照用途","考取目的","適合對象","職涯應用","報考資格與方式"].map(x=>`<div><b>${x}</b><span>待新增</span></div>`).join("")}</div></section>`)}));}
 function renderQuizCertificateHub(){shell("選擇刷題證照","CERTIFICATE PRACTICE",`<p class="page-intro">先選擇要準備的證照。目前只有高業已匯入題庫，其餘入口持續建置中；不同證照會依考試範圍設定題型，不會為了湊題數硬加計算題。</p><div class="catalog-grid certificate-grid">${CERTIFICATES.map((c,i)=>`<button class="catalog-card" data-q="${c.id}"><span class="catalog-number">0${i+1}</span><b>${c.name}</b><span class="placeholder-pill">${c.ready?"已有題庫":"題庫待新增"}</span></button>`).join("")}</div>`);document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>{const c=CERTIFICATES.find(x=>x.id===b.dataset.q);if(c.ready)renderPracticeSetup();else shell(c.name+"｜題庫","COMING SOON",`<p class="placeholder-pill">題庫待新增</p>`)}));}
