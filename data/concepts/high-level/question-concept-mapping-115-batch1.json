@@ -1,9 +1,8 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.0.1",
   "source_file": "data/questions/high-level/finance-island-high-level-questions-115-batch1-final-v3.json",
   "source_question_count": 300,
-  "generated_at": "2026-12-15T17:06:36.475Z",
-  "notice": "AI 建議考點分類，尚未人工覆核；不得視為官方分類。",
+  "notice": "AI 建議考點分類，尚未人工覆核。依科目、章節及題幹關鍵字建立初稿；不得視為官方分類。",
   "mappings": [
     {
       "question_id": "high-115-02-investment-001",
@@ -260,7 +259,7 @@
       "subject_id": "investment",
       "chapter_id": "fundamental_analysis",
       "concept_ids": [
-        "financial_ratios"
+        "fundamental_analysis"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -270,7 +269,7 @@
       "subject_id": "investment",
       "chapter_id": "fundamental_analysis",
       "concept_ids": [
-        "financial_ratios"
+        "fundamental_analysis"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -300,7 +299,7 @@
       "subject_id": "investment",
       "chapter_id": "stocks_valuation",
       "concept_ids": [
-        "stock_return"
+        "stock_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -320,7 +319,7 @@
       "subject_id": "investment",
       "chapter_id": "asset_allocation_strategy",
       "concept_ids": [
-        "risk_measurement"
+        "asset_allocation"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -510,7 +509,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "financial_statements"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -540,7 +539,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "financial_statements"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -550,7 +549,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "cash_flow_statement",
       "concept_ids": [
-        "stock_return"
+        "cash_flow"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -690,7 +689,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "income_statement",
       "concept_ids": [
-        "income_statement"
+        "financial_ratios"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -700,7 +699,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "balance_sheet",
       "concept_ids": [
-        "stock_valuation"
+        "balance_sheet"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -710,7 +709,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "financial_statements"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -720,7 +719,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "profitability_analysis",
       "concept_ids": [
-        "portfolio_allocation"
+        "profitability"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -750,7 +749,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "derivatives",
       "concept_ids": [
-        "options"
+        "derivatives_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -800,7 +799,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statement_analysis",
       "concept_ids": [
-        "financial_statements"
+        "financial_statement_analysis"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -840,7 +839,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "income_statement",
       "concept_ids": [
-        "financial_statements"
+        "income_statement"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -850,7 +849,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "income_statement",
       "concept_ids": [
-        "cash_flow"
+        "income_statement"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -860,7 +859,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "stock_return"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -910,7 +909,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "income_statement",
       "concept_ids": [
-        "income_statement"
+        "financial_ratios"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -970,7 +969,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "forecasting_valuation",
       "concept_ids": [
-        "cash_flow"
+        "forecasting_valuation"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1060,7 +1059,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_law_basics",
       "concept_ids": [
-        "bond_duration"
+        "company_law_meetings"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1140,7 +1139,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_regulations",
       "concept_ids": [
-        "securities_firm"
+        "securities_regulations"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1160,7 +1159,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_firm_business_management",
       "concept_ids": [
-        "consolidation"
+        "public_offering"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1240,7 +1239,7 @@
       "subject_id": "securities_law",
       "chapter_id": "issuance_listing",
       "concept_ids": [
-        "fund_costs"
+        "investment_trust"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1320,7 +1319,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_firm_business_management",
       "concept_ids": [
-        "bond_rating"
+        "securities_firm"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1470,7 +1469,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_firm_business_management",
       "concept_ids": [
-        "etf_etn"
+        "listing_rules"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1490,7 +1489,7 @@
       "subject_id": "securities_law",
       "chapter_id": "market_practice",
       "concept_ids": [
-        "securities_firm"
+        "market_practice"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1530,7 +1529,7 @@
       "subject_id": "investment",
       "chapter_id": "stocks_valuation",
       "concept_ids": [
-        "stock_return"
+        "stock_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1570,7 +1569,7 @@
       "subject_id": "investment",
       "chapter_id": "investment_basics",
       "concept_ids": [
-        "bond_rating"
+        "investment_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1590,7 +1589,7 @@
       "subject_id": "investment",
       "chapter_id": "bonds",
       "concept_ids": [
-        "inflation_risk"
+        "bond_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1710,7 +1709,7 @@
       "subject_id": "investment",
       "chapter_id": "risk_return",
       "concept_ids": [
-        "capm"
+        "risk_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1870,7 +1869,7 @@
       "subject_id": "investment",
       "chapter_id": "stocks_valuation",
       "concept_ids": [
-        "stock_return"
+        "preferred_stock"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1880,7 +1879,7 @@
       "subject_id": "investment",
       "chapter_id": "stocks_valuation",
       "concept_ids": [
-        "stock_valuation"
+        "stock_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1900,7 +1899,7 @@
       "subject_id": "investment",
       "chapter_id": "capm_apt",
       "concept_ids": [
-        "portfolio_allocation"
+        "asset_pricing_models"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -1950,7 +1949,7 @@
       "subject_id": "investment",
       "chapter_id": "derivatives",
       "concept_ids": [
-        "bond_duration"
+        "options"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2010,7 +2009,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "financial_statements"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2020,7 +2019,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "options"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2040,7 +2039,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "financial_statements"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2170,7 +2169,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_ratio_analysis",
       "concept_ids": [
-        "margin_trading"
+        "financial_ratios"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2250,7 +2249,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "derivatives",
       "concept_ids": [
-        "options"
+        "derivatives_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2360,7 +2359,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "cash_flow_statement",
       "concept_ids": [
-        "stock_return"
+        "cash_flow"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2370,7 +2369,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "margin_trading"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2380,7 +2379,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "margin_trading"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2400,7 +2399,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "income_statement",
       "concept_ids": [
-        "income_statement"
+        "financial_ratios"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2450,7 +2449,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "stock_return"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2460,7 +2459,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "stock_return"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2470,7 +2469,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "preferred_stock"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2480,7 +2479,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_statements_accounting",
       "concept_ids": [
-        "margin_trading"
+        "accounting_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2500,7 +2499,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "financial_ratio_analysis",
       "concept_ids": [
-        "stock_return"
+        "financial_ratios"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2630,7 +2629,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_regulations",
       "concept_ids": [
-        "bond_duration"
+        "securities_regulations"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2640,7 +2639,7 @@
       "subject_id": "securities_law",
       "chapter_id": "issuance_listing",
       "concept_ids": [
-        "issuance_listing"
+        "public_offering"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2680,7 +2679,7 @@
       "subject_id": "securities_law",
       "chapter_id": "market_practice",
       "concept_ids": [
-        "etf_etn"
+        "market_practice"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2690,7 +2689,7 @@
       "subject_id": "securities_law",
       "chapter_id": "trading_market_system",
       "concept_ids": [
-        "portfolio_allocation"
+        "investment_trust"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2730,7 +2729,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_firm_business_management",
       "concept_ids": [
-        "internal_audit"
+        "public_offering"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2830,7 +2829,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_firm_business_management",
       "concept_ids": [
-        "bond_rating"
+        "securities_firm"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2840,7 +2839,7 @@
       "subject_id": "securities_law",
       "chapter_id": "market_practice",
       "concept_ids": [
-        "options"
+        "market_practice"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2850,7 +2849,7 @@
       "subject_id": "securities_law",
       "chapter_id": "market_practice",
       "concept_ids": [
-        "etf_etn"
+        "market_practice"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2920,7 +2919,7 @@
       "subject_id": "securities_law",
       "chapter_id": "trading_market_system",
       "concept_ids": [
-        "bond_duration"
+        "trading_rules"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2930,7 +2929,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_firm_business_management",
       "concept_ids": [
-        "repo"
+        "securities_firm"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -3000,7 +2999,7 @@
       "subject_id": "securities_law",
       "chapter_id": "securities_law_basics",
       "concept_ids": [
-        "fund_costs"
+        "company_securities_law"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
