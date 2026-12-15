@@ -749,7 +749,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "derivatives",
       "concept_ids": [
-        "derivatives_general"
+        "fa_derivatives_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -759,7 +759,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "portfolio_theory",
       "concept_ids": [
-        "portfolio_general"
+        "fa_portfolio_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
@@ -2249,7 +2249,7 @@
       "subject_id": "financial_analysis",
       "chapter_id": "derivatives",
       "concept_ids": [
-        "derivatives_general"
+        "fa_derivatives_general"
       ],
       "mapping_status": "ai_suggested",
       "review_status": "needs_review"
