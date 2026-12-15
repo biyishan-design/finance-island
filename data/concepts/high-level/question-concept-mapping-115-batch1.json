@@ -1,0 +1,3009 @@
+{
+  "schema_version": "1.0.0",
+  "source_file": "data/questions/high-level/finance-island-high-level-questions-115-batch1-final-v3.json",
+  "source_question_count": 300,
+  "generated_at": "2026-12-15T17:06:36.475Z",
+  "notice": "AI 建議考點分類，尚未人工覆核；不得視為官方分類。",
+  "mappings": [
+    {
+      "question_id": "high-115-02-investment-001",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "repo"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-002",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "convertible_bond"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-003",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "risk_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-004",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "fund_types"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-005",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "sharpe_ratio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-006",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "preferred_stock"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-007",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-008",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_duration"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-009",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "yield_curve_theory"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-010",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_rating"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-011",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_rating"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-012",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-013",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_yield_price"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-014",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-015",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-016",
+      "subject_id": "investment",
+      "chapter_id": "market_indices",
+      "concept_ids": [
+        "market_index"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-017",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "chart_patterns"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-018",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-019",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "chart_patterns"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-020",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-021",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "chart_patterns"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-022",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_indicators"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-023",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_indicators"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-024",
+      "subject_id": "investment",
+      "chapter_id": "asset_allocation_strategy",
+      "concept_ids": [
+        "asset_allocation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-025",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "money_supply"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-026",
+      "subject_id": "investment",
+      "chapter_id": "fundamental_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-027",
+      "subject_id": "investment",
+      "chapter_id": "fundamental_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-028",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-029",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-030",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-031",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "business_cycle"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-032",
+      "subject_id": "investment",
+      "chapter_id": "asset_allocation_strategy",
+      "concept_ids": [
+        "risk_measurement"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-033",
+      "subject_id": "investment",
+      "chapter_id": "portfolio_theory",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-034",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "risk_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-035",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "asset_pricing_models"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-036",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "market_efficiency"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-037",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "asset_pricing_models"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-038",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-039",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-040",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-041",
+      "subject_id": "investment",
+      "chapter_id": "portfolio_theory",
+      "concept_ids": [
+        "portfolio_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-042",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "etf_etn"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-043",
+      "subject_id": "investment",
+      "chapter_id": "portfolio_theory",
+      "concept_ids": [
+        "portfolio_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-044",
+      "subject_id": "investment",
+      "chapter_id": "asset_allocation_strategy",
+      "concept_ids": [
+        "asset_allocation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-045",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "fund_types"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-046",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-047",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "derivatives_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-048",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "convertible_bond"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-049",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-investment-050",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-001",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-002",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "revenue_recognition"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-003",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-004",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-005",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-006",
+      "subject_id": "financial_analysis",
+      "chapter_id": "balance_sheet",
+      "concept_ids": [
+        "balance_sheet"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-007",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "consolidation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-008",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "goodwill"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-009",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "goodwill"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-010",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-011",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-012",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-013",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "fair_value"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-014",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "income_statement"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-015",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-016",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-017",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-018",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "fair_value"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-019",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "income_statement"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-020",
+      "subject_id": "financial_analysis",
+      "chapter_id": "balance_sheet",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-021",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-022",
+      "subject_id": "financial_analysis",
+      "chapter_id": "profitability_analysis",
+      "concept_ids": [
+        "portfolio_allocation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-023",
+      "subject_id": "financial_analysis",
+      "chapter_id": "profitability_analysis",
+      "concept_ids": [
+        "profitability"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-024",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "forecasting_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-025",
+      "subject_id": "financial_analysis",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-026",
+      "subject_id": "financial_analysis",
+      "chapter_id": "portfolio_theory",
+      "concept_ids": [
+        "portfolio_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-027",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-028",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-029",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "goodwill"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-030",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statement_analysis",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-031",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "fair_value"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-032",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "goodwill"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-033",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "impairment"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-034",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-035",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-036",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-037",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-038",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-039",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-040",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-041",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "income_statement"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-042",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-043",
+      "subject_id": "financial_analysis",
+      "chapter_id": "balance_sheet",
+      "concept_ids": [
+        "balance_sheet"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-044",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-045",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-046",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-047",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-048",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-049",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "goodwill"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-financial_analysis-050",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "consolidation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-001",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-002",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-003",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "public_offering"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-004",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-005",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "public_offering"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-006",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "bond_duration"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-007",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-008",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_securities_law"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-009",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_securities_law"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-010",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-011",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "insider_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-012",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-013",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-014",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-015",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-016",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "consolidation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-017",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-018",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-019",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "investment_trust"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-020",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "investment_trust"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-021",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-022",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-023",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-024",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "fund_costs"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-025",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-026",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-027",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-028",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-029",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-030",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-031",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-032",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "bond_rating"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-033",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_securities_law"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-034",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-035",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-036",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-037",
+      "subject_id": "securities_law",
+      "chapter_id": "market_practice",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-038",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-039",
+      "subject_id": "securities_law",
+      "chapter_id": "market_practice",
+      "concept_ids": [
+        "market_practice"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-040",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-041",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-042",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-043",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-044",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-045",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-046",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "issuance_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-047",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "etf_etn"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-048",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-049",
+      "subject_id": "securities_law",
+      "chapter_id": "market_practice",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-02-securities_law-050",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-001",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "inflation_risk"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-002",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "fund_types"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-003",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-004",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "treynor_ratio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-005",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-006",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "preferred_stock"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-007",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "bond_rating"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-008",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-009",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "inflation_risk"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-010",
+      "subject_id": "investment",
+      "chapter_id": "market_indices",
+      "concept_ids": [
+        "market_index"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-011",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "chart_patterns"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-012",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_indicators"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-013",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_indicators"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-014",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "money_supply"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-015",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "money_supply"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-016",
+      "subject_id": "investment",
+      "chapter_id": "fundamental_analysis",
+      "concept_ids": [
+        "fundamental_analysis"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-017",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "business_cycle"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-018",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-019",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-020",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "systematic_unsystematic_risk"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-021",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "capm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-022",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "prospect_theory"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-023",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_indicators"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-024",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-025",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-026",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "etf_etn"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-027",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "fund_types"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-028",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-029",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-030",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_yield_price"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-031",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_rating"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-032",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "preferred_stock"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-033",
+      "subject_id": "investment",
+      "chapter_id": "bonds",
+      "concept_ids": [
+        "bond_yield_price"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-034",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-035",
+      "subject_id": "investment",
+      "chapter_id": "technical_analysis",
+      "concept_ids": [
+        "technical_indicators"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-036",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-037",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-038",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-039",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "systematic_unsystematic_risk"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-040",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "portfolio_allocation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-041",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "market_efficiency"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-042",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-043",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "derivatives_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-044",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "investment_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-045",
+      "subject_id": "investment",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "bond_duration"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-046",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "treynor_ratio"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-047",
+      "subject_id": "investment",
+      "chapter_id": "investment_basics",
+      "concept_ids": [
+        "business_cycle"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-048",
+      "subject_id": "investment",
+      "chapter_id": "capm_apt",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-049",
+      "subject_id": "investment",
+      "chapter_id": "risk_return",
+      "concept_ids": [
+        "beta_coefficient"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-investment-050",
+      "subject_id": "investment",
+      "chapter_id": "stocks_valuation",
+      "concept_ids": [
+        "stock_valuation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-001",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-002",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-003",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-004",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "financial_statements"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-005",
+      "subject_id": "financial_analysis",
+      "chapter_id": "balance_sheet",
+      "concept_ids": [
+        "balance_sheet"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-006",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-007",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-008",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-009",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "income_statement"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-010",
+      "subject_id": "financial_analysis",
+      "chapter_id": "balance_sheet",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-011",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "impairment"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-012",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-013",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-014",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "goodwill"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-015",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-016",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-017",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "margin_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-018",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-019",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "fair_value"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-020",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-021",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-022",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-023",
+      "subject_id": "financial_analysis",
+      "chapter_id": "risk_management",
+      "concept_ids": [
+        "liquidity_risk"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-024",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-025",
+      "subject_id": "financial_analysis",
+      "chapter_id": "derivatives",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-026",
+      "subject_id": "financial_analysis",
+      "chapter_id": "securities_market",
+      "concept_ids": [
+        "securities_market"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-027",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-028",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-029",
+      "subject_id": "financial_analysis",
+      "chapter_id": "profitability_analysis",
+      "concept_ids": [
+        "cost_of_capital"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-030",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "cost_of_capital"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-031",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "accounting_general"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-032",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "consolidation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-033",
+      "subject_id": "financial_analysis",
+      "chapter_id": "efficiency_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-034",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "revenue_recognition"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-035",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "cash_flow"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-036",
+      "subject_id": "financial_analysis",
+      "chapter_id": "cash_flow_statement",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-037",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "margin_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-038",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "margin_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-039",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "depreciation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-040",
+      "subject_id": "financial_analysis",
+      "chapter_id": "income_statement",
+      "concept_ids": [
+        "income_statement"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-041",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "financial_ratios"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-042",
+      "subject_id": "financial_analysis",
+      "chapter_id": "balance_sheet",
+      "concept_ids": [
+        "balance_sheet"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-043",
+      "subject_id": "financial_analysis",
+      "chapter_id": "profitability_analysis",
+      "concept_ids": [
+        "profitability"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-044",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "fair_value"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-045",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-046",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-047",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "preferred_stock"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-048",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_statements_accounting",
+      "concept_ids": [
+        "margin_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-049",
+      "subject_id": "financial_analysis",
+      "chapter_id": "forecasting_valuation",
+      "concept_ids": [
+        "capital_budgeting"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-financial_analysis-050",
+      "subject_id": "financial_analysis",
+      "chapter_id": "financial_ratio_analysis",
+      "concept_ids": [
+        "stock_return"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-001",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-002",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_securities_law"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-003",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-004",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "employee_compensation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-005",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "internal_audit"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-006",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-007",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-008",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-009",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-010",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-011",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-012",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "insider_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-013",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "bond_duration"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-014",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "issuance_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-015",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-016",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-017",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-018",
+      "subject_id": "securities_law",
+      "chapter_id": "market_practice",
+      "concept_ids": [
+        "etf_etn"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-019",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "portfolio_allocation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-020",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-021",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "margin_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-022",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "investment_trust"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-023",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "internal_audit"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-024",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "arbitration"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-025",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "public_offering"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-026",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-027",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-028",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "public_offering"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-029",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "issuance_listing"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-030",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "employee_compensation"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-031",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-032",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-033",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "bond_rating"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-034",
+      "subject_id": "securities_law",
+      "chapter_id": "market_practice",
+      "concept_ids": [
+        "options"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-035",
+      "subject_id": "securities_law",
+      "chapter_id": "market_practice",
+      "concept_ids": [
+        "etf_etn"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-036",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "company_law_meetings"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-037",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-038",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "securities_regulations"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-039",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-040",
+      "subject_id": "securities_law",
+      "chapter_id": "issuance_listing",
+      "concept_ids": [
+        "insider_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-041",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_regulations",
+      "concept_ids": [
+        "listing_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-042",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "bond_duration"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-043",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "repo"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-044",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-045",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-046",
+      "subject_id": "securities_law",
+      "chapter_id": "trading_market_system",
+      "concept_ids": [
+        "trading_rules"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-047",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "securities_firm"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-048",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "margin_trading"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-049",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_firm_business_management",
+      "concept_ids": [
+        "investment_trust"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "question_id": "high-115-03-securities_law-050",
+      "subject_id": "securities_law",
+      "chapter_id": "securities_law_basics",
+      "concept_ids": [
+        "fund_costs"
+      ],
+      "mapping_status": "ai_suggested",
+      "review_status": "needs_review"
+    }
+  ]
+}
