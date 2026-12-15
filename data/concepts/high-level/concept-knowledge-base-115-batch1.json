@@ -741,6 +741,699 @@
         "high-115-03-securities_law-045",
         "high-115-03-securities_law-046"
       ]
+    },
+    {
+      "concept_id": "investment_general",
+      "subject_id": "investment",
+      "key_points": [
+        "投資工具具有不同的風險、流動性、收益來源及交易方式，應先辨認商品性質再比較。",
+        "共同基金分散投資可降低部分個別標的風險，但無法保證獲利或消除市場風險。",
+        "行為財務學常見偏誤包括損失規避、過度自信、可取性捷思及小數法則。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "投資報酬與風險須一起評估；高 β 不代表必然取得較高實際報酬。",
+        "存託憑證權利依存託契約及商品條件判斷，不宜直接等同原股股東權利。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-007",
+        "high-115-02-investment-039",
+        "high-115-02-investment-040",
+        "high-115-03-investment-005",
+        "high-115-03-investment-007",
+        "high-115-03-investment-024",
+        "high-115-03-investment-028",
+        "high-115-03-investment-044"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "technical_general",
+      "subject_id": "investment",
+      "key_points": [
+        "K 線由開盤價、最高價、最低價及收盤價構成；實體表示開盤與收盤間的區間。",
+        "上影線為最高價與實體上緣的差距；下影線為實體下緣與最低價的差距。",
+        "均線、成交量及 VR 等指標用於觀察趨勢、量價關係或市場強弱。"
+      ],
+      "formula": "下影線長度 = min（開盤價、收盤價）− 最低價；上影線長度 = 最高價 − max（開盤價、收盤價）",
+      "example": "開盤 60、最高 66、最低 56、收盤 62：下影線 = 60 − 56 = 4 元。",
+      "common_confusions": [
+        "技術指標不是基本面指標，也不保證未來走勢。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-018",
+        "high-115-02-investment-020",
+        "high-115-03-investment-034"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "asset_allocation",
+      "subject_id": "investment",
+      "key_points": [
+        "資產配置依投資目標、投資期間及風險承受度，分配風險性與低風險資產。",
+        "組合預期報酬率可按各資產權重加權平均。",
+        "若風險性資產與無風險資產組合，無風險資產報酬率視為固定時，組合標準差由風險性資產權重按比例縮放。"
+      ],
+      "formula": "組合預期報酬率 = Σ（資產權重 × 資產預期報酬率）；與無風險資產組合時，σp = 風險性資產權重 × σ風險資產",
+      "example": "40% 投資風險性資產（報酬 15%、標準差 20%），60% 投資無風險資產（報酬 6%）：預期報酬 = 0.4×15% + 0.6×6% = 9.6%；標準差 = 0.4×20% = 8%。",
+      "common_confusions": [
+        "資產權重加總應為 100%；變異數需先開平方根才是標準差。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-024",
+        "high-115-02-investment-032",
+        "high-115-02-investment-044"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "money_supply",
+      "subject_id": "investment",
+      "key_points": [
+        "貨幣供給統計依不同定義區分狹義與廣義貨幣，題目須先辨認 M1a、M1b 等統計口徑。",
+        "存款準備率提高會限制銀行可運用資金，通常提高資金成本並抑制信用擴張。",
+        "中央銀行外匯操作可能影響銀行體系準備貨幣及貨幣供給，仍須考量沖銷等其他因素。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "貨幣統計項目及政策效果可能隨制度定義調整，應以題目所採用版本為準。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-025",
+        "high-115-03-investment-014",
+        "high-115-03-investment-015"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "fundamental_analysis",
+      "subject_id": "investment",
+      "key_points": [
+        "基本面分析評估總體經濟、產業及個別企業，常比較產業平均與主要同業。",
+        "杜邦分析將 ROE 拆解為淨利率、總資產週轉率及權益乘數，分別反映獲利、效率與財務槓桿。"
+      ],
+      "formula": "ROE = 淨利率 × 總資產週轉率 × 權益乘數",
+      "example": "",
+      "common_confusions": [
+        "權益乘數 = 平均總資產 ÷ 平均股東權益；槓桿提高可能放大報酬，也會提高財務風險。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-026",
+        "high-115-02-investment-027",
+        "high-115-03-investment-016"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "stock_valuation",
+      "subject_id": "investment",
+      "key_points": [
+        "市價淨值比（P/B）= 每股市價 ÷ 每股帳面價值。",
+        "本益比（P/E）= 每股市價 ÷ 每股盈餘（EPS）。",
+        "股利成長率的簡化估計常使用盈餘保留比率乘以股東權益報酬率。"
+      ],
+      "formula": "P/B = 股價 ÷ 每股淨值；P/E = 股價 ÷ EPS；股利成長率 g ≈ 盈餘保留比率 × ROE",
+      "example": "股價 36 元、稅前 EPS 6 元、稅率 40%，稅後 EPS = 6×(1−40%) = 3.6 元，P/E = 36÷3.6 = 10 倍。",
+      "common_confusions": [
+        "若題目給稅前 EPS，計算本益比前先依題目稅率換算稅後 EPS。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-028",
+        "high-115-02-investment-029",
+        "high-115-03-investment-018",
+        "high-115-03-investment-036",
+        "high-115-03-investment-050"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "business_cycle",
+      "subject_id": "investment",
+      "key_points": [
+        "領先指標用於觀察景氣未來可能方向；同時指標反映當前景氣；落後指標通常在景氣變化後才反應。",
+        "景氣對策信號燈號用顏色呈現景氣狀態變化，須依官方燈號定義判讀。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "失業率通常屬落後性指標，不宜誤列為領先指標。",
+        "燈號顏色的景氣意義應依考試適用版本及官方定義確認。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-031",
+        "high-115-03-investment-017",
+        "high-115-03-investment-047"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "asset_pricing_models",
+      "subject_id": "investment",
+      "key_points": [
+        "CAPM 以市場組合系統風險（β）解釋證券必要報酬率。",
+        "APT 認為資產報酬可由多個共同風險因子解釋，並以無套利條件建立定價關係。"
+      ],
+      "formula": "CAPM：E(Ri) = Rf + βi × [E(Rm) − Rf]",
+      "example": "",
+      "common_confusions": [
+        "CAPM 主要以單一市場因子描述系統風險；APT 可納入多個系統性因子。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-035",
+        "high-115-02-investment-037",
+        "high-115-03-investment-040"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "market_efficiency",
+      "subject_id": "investment",
+      "key_points": [
+        "弱式效率：價格已反映過去價格及交易資訊。",
+        "半強式效率：價格已反映所有公開資訊。",
+        "強式效率：價格反映公開與非公開資訊。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "不同效率形式的差異在於資訊集合範圍；檢定方法須對應所檢驗的資訊類型。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-036",
+        "high-115-03-investment-041"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "portfolio_general",
+      "subject_id": "investment",
+      "key_points": [
+        "投資組合報酬與風險取決於各資產報酬、權重及資產間共變動關係。",
+        "共變數具有對稱性：Cov(A,B) = Cov(B,A)。",
+        "主動選股著重尋找相對低估標的；資產配置或市場擇時則著重不同資產或市場部位調整。"
+      ],
+      "formula": "投資組合預期報酬率 = Σ（wi × E(Ri)）；兩資產組合變異數 = w1²σ1² + w2²σ2² + 2w1w2Cov(R1,R2)",
+      "example": "",
+      "common_confusions": [
+        "分散效果取決於資產間相關性，不是只看持有標的數量。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-041",
+        "high-115-02-investment-043"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "etf_etn",
+      "subject_id": "investment",
+      "key_points": [
+        "ETF 是在交易市場買賣、以追蹤或模擬標的指數為目標的基金。",
+        "ETF 市價可能高於淨值形成溢價，也可能低於淨值形成折價。",
+        "ETN 是指數投資證券，與基金型 ETF 的法律及信用結構不同，投資人須留意發行人信用風險。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "ETF 不保證完全複製指數，仍可能有追蹤誤差及市場風險。",
+        "ETN 不應直接視為基金；商品條件與到期安排須查閱發行文件。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-042",
+        "high-115-03-investment-026"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "derivatives_general",
+      "subject_id": "investment",
+      "key_points": [
+        "衍生性金融商品價值與標的資產、利率、波動度及到期時間等因素有關。",
+        "買權賦予買方買進標的的權利；賣權賦予買方賣出標的的權利。",
+        "期貨契約有標準化契約規格及到期月份，交易前須辨認契約月份與結算安排。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "選擇權買方享有權利、賣方承擔義務；權利金與履約價格不可混淆。",
+        "不同結構型商品的保本比例、參與率及收益公式須逐項拆解。"
+      ],
+      "source_question_ids": [
+        "high-115-02-investment-047",
+        "high-115-03-investment-043"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "accounting_general",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "財務報表要素包括資產、負債、權益、收益及費損；現金流量分類是現金流量表的呈現方式。",
+        "會計採權責發生基礎，交易認列時點不一定等於現金收付時點。",
+        "期後事項須區分調整事項與非調整事項；重大非調整事項通常需於附註揭露。",
+        "每股盈餘基本概念為普通股股東可享有的損益除以加權平均流通在外普通股股數。"
+      ],
+      "formula": "基本 EPS = 歸屬普通股股東之本期淨利 ÷ 加權平均流通在外普通股股數",
+      "example": "",
+      "common_confusions": [
+        "商譽與專利權等可辨認無形資產不同；商譽源自企業合併。",
+        "資產成本通常包含使資產達到預定可使用狀態的直接必要支出，員工訓練費通常不屬於設備成本。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-001",
+        "high-115-02-financial_analysis-003",
+        "high-115-02-financial_analysis-004",
+        "high-115-02-financial_analysis-021",
+        "high-115-02-financial_analysis-036",
+        "high-115-02-financial_analysis-038",
+        "high-115-02-financial_analysis-039",
+        "high-115-02-financial_analysis-042",
+        "high-115-02-financial_analysis-044",
+        "high-115-02-financial_analysis-046",
+        "high-115-03-financial_analysis-001",
+        "high-115-03-financial_analysis-002",
+        "high-115-03-financial_analysis-003",
+        "high-115-03-financial_analysis-004",
+        "high-115-03-financial_analysis-006",
+        "high-115-03-financial_analysis-018",
+        "high-115-03-financial_analysis-020",
+        "high-115-03-financial_analysis-021",
+        "high-115-03-financial_analysis-024",
+        "high-115-03-financial_analysis-031",
+        "high-115-03-financial_analysis-037",
+        "high-115-03-financial_analysis-038",
+        "high-115-03-financial_analysis-045",
+        "high-115-03-financial_analysis-046",
+        "high-115-03-financial_analysis-047",
+        "high-115-03-financial_analysis-048"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "balance_sheet",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "資產負債表呈現特定日期的資產、負債及權益。",
+        "預付款項等資產會隨服務期間經過轉列費用；期末餘額須依已耗用期間調整。",
+        "每股帳面金額 = 普通股權益 ÷ 流通在外普通股股數。"
+      ],
+      "formula": "每股帳面金額 = 普通股股東權益 ÷ 流通在外普通股股數",
+      "example": "",
+      "common_confusions": [
+        "每股市價反映市場對未來的評價；每股帳面金額主要源自帳列財務資訊。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-006",
+        "high-115-02-financial_analysis-020",
+        "high-115-02-financial_analysis-043",
+        "high-115-03-financial_analysis-005",
+        "high-115-03-financial_analysis-042"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "income_statement",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "綜合損益表呈現期間內收益、費損及損益。",
+        "利息費用依權責發生基礎認列，現金支付額須調整應付利息變動及折溢價攤銷等因素。",
+        "總資產報酬率常以稅後淨利或稅前息前利益依題目定義計算，分母通常採平均總資產。"
+      ],
+      "formula": "利息費用 = 利息現金支付 + 期末應付利息 − 期初應付利息 + 折價攤銷 − 溢價攤銷（依題目條件調整）",
+      "example": "",
+      "common_confusions": [
+        "計算前先確認題目使用的報酬率定義與平均或期末餘額。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-014",
+        "high-115-02-financial_analysis-034",
+        "high-115-02-financial_analysis-035",
+        "high-115-03-financial_analysis-009"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "profitability",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "邊際貢獻 = 銷貨收入 − 變動成本；邊際貢獻率 = 邊際貢獻 ÷ 銷貨收入。",
+        "損益兩平點是總收入等於總成本時的銷售量或銷售額。",
+        "固定成本下降會降低損益兩平點；單位變動成本下降通常提高邊際貢獻率。"
+      ],
+      "formula": "損益兩平銷售量 = 固定成本 ÷（單位售價 − 單位變動成本）",
+      "example": "",
+      "common_confusions": [
+        "題目若售價、固定成本及變動成本同時變動，應代入公式重新計算，不能只看單一變數。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-022",
+        "high-115-02-financial_analysis-023",
+        "high-115-03-financial_analysis-043"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "forecasting_valuation",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "財務預測須估計未來現金流量、投資支出及資金需求。",
+        "現值分析會將不同期間的現金流量折算到同一基準時點。",
+        "風險可反映在現金流量情境或折現率的風險貼水中，避免忽略不確定性。"
+      ],
+      "formula": "現值 PV = 未來現金流量 ÷ (1 + 折現率)^期數",
+      "example": "",
+      "common_confusions": [
+        "折現率提高，其他條件不變時，未來現金流量的現值下降。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-024",
+        "high-115-02-financial_analysis-047"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "financial_statement_analysis",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "財務報表分析的使用者目的不同：債權人重視償債能力，股東與投資人也會關注獲利能力及成長性。",
+        "分析時應結合財務比率、現金流量、產業環境與企業趨勢。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "單一比率不能完整代表企業狀況；需搭配同業及跨期比較。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-030"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "securities_market",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "初級市場是發行人發行新證券以籌措資金的市場。",
+        "次級市場是已發行證券在投資人間交易的市場，提供流動性與價格發現。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "新股發行籌資屬初級市場；既有股票買賣通常屬次級市場。"
+      ],
+      "source_question_ids": [
+        "high-115-03-financial_analysis-026"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "company_securities_law",
+      "subject_id": "securities_law",
+      "key_points": [
+        "公司法規範公司組織、股東權利、董事及監察人等公司治理事項。",
+        "法人股東當選董事或監察人時，涉及指定自然人代表及代表改派等規範。",
+        "公司債發行額度、公開收購及股東會召集權等均涉及法定要件。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "法人對代表權的內部限制能否對抗第三人，須依適用法條及考試版本判斷。"
+      ],
+      "source_question_ids": [
+        "high-115-02-securities_law-008",
+        "high-115-02-securities_law-009",
+        "high-115-02-securities_law-033",
+        "high-115-03-securities_law-002",
+        "high-115-03-securities_law-050"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "securities_regulations",
+      "subject_id": "securities_law",
+      "key_points": [
+        "證券交易法及相關子法規範公開發行公司資訊揭露、內部人持股申報、募集發行及證券商監理。",
+        "申報生效與申請核准是不同監理程序；須辨認題目所指案件類型。",
+        "財務報告公告申報、持股申報及停止過戶等規範涉及法定期間。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "本考點含比例、日期與申報期限，圖卡僅提示概念，數字須核對考試適用法規版本。"
+      ],
+      "source_question_ids": [
+        "high-115-02-securities_law-012",
+        "high-115-02-securities_law-014",
+        "high-115-02-securities_law-028",
+        "high-115-02-securities_law-035",
+        "high-115-03-securities_law-007",
+        "high-115-03-securities_law-013",
+        "high-115-03-securities_law-020",
+        "high-115-03-securities_law-027",
+        "high-115-03-securities_law-038"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "market_practice",
+      "subject_id": "securities_law",
+      "key_points": [
+        "證券市場實務包含 ETF、權證、基金受益憑證及證券商推介等不同商品或業務規則。",
+        "ETF 折價表示市價低於淨值；溢價表示市價高於淨值。",
+        "推介業務須留意利益衝突及業務獨立性。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "ETF 溢價不代表價格一定會繼續上漲；應同時留意淨值與流動性。",
+        "商品交易市場及可交易性須依商品類型判斷。"
+      ],
+      "source_question_ids": [
+        "high-115-02-securities_law-039",
+        "high-115-02-securities_law-049",
+        "high-115-03-securities_law-018",
+        "high-115-03-securities_law-034",
+        "high-115-03-securities_law-035"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "issuance_listing",
+      "subject_id": "securities_law",
+      "key_points": [
+        "有價證券發行、上市、上櫃及興櫃涉及不同申請資格、審查程序與資訊揭露要求。",
+        "判斷題目時先辨認發行人類型、證券種類及申請市場，再確認適用程序。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "本考點涉及特定產業及發行資格，須以考試適用法規及市場規章核對。"
+      ],
+      "source_question_ids": [
+        "high-115-02-securities_law-046",
+        "high-115-03-securities_law-029"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "inflation_risk",
+      "subject_id": "investment",
+      "key_points": [
+        "通貨膨脹會侵蝕貨幣購買力，使固定名目利息或固定現金流量的實質價值下降。",
+        "固定利率存款或債券在通膨上升時，實質報酬可能受到較大侵蝕。",
+        "抗通膨債券的本金或利息設計可能與物價指數連動，須依商品條款判斷。"
+      ],
+      "formula": "實質報酬率近似值 ≈ 名目報酬率 − 通貨膨脹率",
+      "example": "",
+      "common_confusions": [
+        "名目報酬為正不代表實質購買力一定增加。"
+      ],
+      "source_question_ids": [
+        "high-115-03-investment-001"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "treynor_ratio",
+      "subject_id": "investment",
+      "key_points": [
+        "崔納指數衡量每承擔一單位系統性風險（β）所取得的超額報酬。",
+        "與夏普指數不同，崔納指數分母使用 β，而非報酬率標準差。"
+      ],
+      "formula": "崔納指數 =（投資組合報酬率 − 無風險利率）÷ β",
+      "example": "報酬率 12%、無風險利率 4%、β=1.2：崔納指數 = 8% ÷ 1.2 = 6.67%。",
+      "common_confusions": [
+        "夏普用標準差衡量總風險；崔納用 β 衡量系統性風險。"
+      ],
+      "source_question_ids": [
+        "high-115-03-investment-004",
+        "high-115-03-investment-046"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "systematic_unsystematic_risk",
+      "subject_id": "investment",
+      "key_points": [
+        "系統風險來自影響整體市場的因素，例如利率、通膨或總體經濟變化。",
+        "非系統風險來自特定公司或產業事件，例如個別公司罷工或營運事故。",
+        "分散投資可降低非系統風險，但無法完全消除系統風險。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "判斷事件影響範圍：影響整體市場通常偏系統風險；只影響特定公司通常偏非系統風險。"
+      ],
+      "source_question_ids": [
+        "high-115-03-investment-020",
+        "high-115-03-investment-039"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "prospect_theory",
+      "subject_id": "investment",
+      "key_points": [
+        "展望理論描述個體在不確定情境下如何評估利得與損失。",
+        "決策權數反映主觀機率感受，並不等同客觀機率本身。",
+        "人們可能高估極低機率事件，並低估中高機率事件的主觀權重。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "決策權數不是機率的另一種寫法；須區分客觀機率與主觀心理權重。"
+      ],
+      "source_question_ids": [
+        "high-115-03-investment-022"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "employee_compensation",
+      "subject_id": "securities_law",
+      "key_points": [
+        "公司治理制度透過薪資報酬委員會等機制，協助檢視董事、監察人及經理人薪酬政策。",
+        "基層員工薪資調整或酬勞提撥涉及公司法及證券法規的適用對象與程序。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "適用公司範圍、比率及章程規定涉及法規版本，須核對考試適用規定。"
+      ],
+      "source_question_ids": [
+        "high-115-03-securities_law-004",
+        "high-115-03-securities_law-030"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "internal_audit",
+      "subject_id": "securities_law",
+      "key_points": [
+        "公開發行公司內部稽核制度是內部控制的一環，協助檢查制度設計與執行情形。",
+        "內部稽核主管的任免、稽核計畫及缺失追蹤依相關法令與公司治理程序辦理。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "內部稽核、法令遵循及會計職能是不同角色，不應混為一談。"
+      ],
+      "source_question_ids": [
+        "high-115-03-securities_law-005"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "arbitration",
+      "subject_id": "securities_law",
+      "key_points": [
+        "證券交易爭議可能依約定或相關制度透過調解、仲裁或訴訟處理。",
+        "仲裁程序涉及仲裁協議、仲裁人選定及法院在法定範圍內的協助。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "仲裁與法院訴訟程序不同；聲請法院協助的情形須依仲裁法及相關規定核對。"
+      ],
+      "source_question_ids": [
+        "high-115-03-securities_law-024"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "legal_review_required": true
+    },
+    {
+      "concept_id": "fa_derivatives_general",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "賣權（Put）價值通常受標的價格、履約價格、波動度及剩餘期間影響。",
+        "其他條件相同時，剩餘期間較長通常增加選擇權時間價值，但仍須考量商品條款。"
+      ],
+      "formula": "",
+      "example": "",
+      "common_confusions": [
+        "標的價格上升通常不利於賣權買方；波動度增加通常提高買權與賣權價值。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-025",
+        "high-115-03-financial_analysis-025"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "fa_portfolio_general",
+      "subject_id": "financial_analysis",
+      "key_points": [
+        "共變數衡量兩項資產報酬共同變動的方向與程度。",
+        "共變數具對稱性，交換兩個變數順序不會改變數值。"
+      ],
+      "formula": "Cov(A,B) = Cov(B,A)",
+      "example": "",
+      "common_confusions": [
+        "共變數為正表示兩者傾向同向變動，為負則傾向反向變動。"
+      ],
+      "source_question_ids": [
+        "high-115-02-financial_analysis-026"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review"
     }
   ]
 }
