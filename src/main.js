@@ -1,4 +1,6 @@
 import questions from "../data/questions/high-level/finance-island-high-level-questions-115-batch1-final-v3.json";
+import conceptMapping from "../data/concepts/high-level/question-concept-mapping-115-batch1.json";
+import conceptIndex from "../data/concepts/high-level/concept-index-115-batch1.json";
 import "./style.css";
 
 const app = document.querySelector("#app");
@@ -135,10 +137,63 @@ function finishQuiz() {
   state.screen = "result";
   app.innerHTML = `
     <header class="topbar"><span class="brand"><span class="brand-mark">FI</span><span>FINANCE <b>ISLAND</b></span></span><span class="top-note">PRACTICE COMPLETED</span></header>
-    <main class="result-page"><section class="result-card"><div class="eyebrow">NICE WORK · SESSION COMPLETE</div><div class="score">${score}<span> / ${state.quiz.length}</span></div><h1>${score / state.quiz.length >= .8 ? "表現很棒！繼續保持。" : "每一次練習，都是進步。"} </h1><p>本次正確率 ${Math.round(score / state.quiz.length * 100)}%</p><div class="result-actions"><button class="primary-button" id="review">檢視本次答案</button><button class="secondary-button" id="home">返回首頁</button></div></section></main>`;
+    <main class="result-page"><section class="result-card"><div class="eyebrow">NICE WORK · SESSION COMPLETE</div><div class="score">${score}<span> / ${state.quiz.length}</span></div><h1>${score / state.quiz.length >= .8 ? "表現很棒！繼續保持。" : "每一次練習，都是進步。"} </h1><p>本次正確率 ${Math.round(score / state.quiz.length * 100)}%</p><div class="result-actions"><button class="primary-button" id="concept-summary">整理本次錯題觀念</button><button class="secondary-button" id="review">檢視本次答案</button><button class="secondary-button" id="home">返回首頁</button></div></section></main>`;
   document.querySelector("#home").addEventListener("click", renderHome);
   document.querySelector("#review").addEventListener("click", renderReview);
+  document.querySelector("#concept-summary").addEventListener("click", renderConceptSummary);
 }
+
+function renderConceptSummary(page = 0) {
+  const wrongAnswers = state.answers.filter(answer => !answer.is_correct);
+  if (!wrongAnswers.length) {
+    app.innerHTML = `
+      <header class="topbar"><button class="back-link" id="back-result">← 返回測驗結果</button><span class="brand">FINANCE <b>ISLAND</b></span></header>
+      <main class="review-page"><section class="concept-cover"><div class="eyebrow">MISTAKE TO BLOOM</div><h1>這次沒有錯題！</h1><p>太好了，本次測驗沒有需要補強的錯題觀念。</p></section></main>`;
+    document.querySelector("#back-result").addEventListener("click", finishQuiz);
+    return;
+  }
+  const mappingByQuestion = new Map(conceptMapping.mappings.map(item => [item.question_id, item]));
+  const conceptById = new Map(conceptIndex.concepts.map(item => [item.concept_id, item]));
+  const grouped = new Map();
+  for (const answer of wrongAnswers) {
+    const mapping = mappingByQuestion.get(answer.question_id);
+    const q = questions.find(item => item.question_id === answer.question_id);
+    for (const conceptId of (mapping?.concept_ids || [])) {
+      if (!grouped.has(conceptId)) grouped.set(conceptId, { concept: conceptById.get(conceptId), questionIds: [], subjectId: q?.subject_id });
+      grouped.get(conceptId).questionIds.push(answer.question_id);
+    }
+  }
+  const items = [...grouped.values()].filter(item => item.concept);
+  const pageSize = 8;
+  const pageCount = Math.max(1, Math.min(3, Math.ceil(items.length / pageSize)));
+  const safePage = Math.min(page, pageCount - 1);
+  const visible = items.slice(safePage * pageSize, (safePage + 1) * pageSize);
+  const subjectNames = { investment: "投資學", financial_analysis: "財務分析", securities_law: "證券交易相關法規與實務" };
+  app.innerHTML = `
+    <header class="topbar"><button class="back-link" id="back-result">← 返回測驗結果</button><span class="brand">FINANCE <b>ISLAND</b></span><span class="top-note">MISTAKE TO BLOOM</span></header>
+    <main class="review-page concept-page">
+      <section class="concept-cover"><div class="eyebrow">YOUR SESSION REVIEW</div><h1>本次錯題觀念總整理</h1><p>本次答錯 <b>${wrongAnswers.length}</b> 題，整理出 <b>${items.length}</b> 個待複習觀念。</p><span class="concept-status">考點分類為 AI 建議，尚待人工覆核</span></section>
+      <section class="concept-sheet">
+        <div class="concept-sheet-head"><span>FINANCE BLOOM · CONCEPT NOTES</span><b>0${safePage + 1} / 0${pageCount}</b></div>
+        <div class="concept-grid">${visible.map((item,index)=>`
+          <article class="concept-note">
+            <span class="concept-number">${String(safePage * pageSize + index + 1).padStart(2,"0")}</span>
+            <div><h2>${item.concept.title}</h2><p>${subjectNames[item.subjectId] || item.subjectId} · 本次涉及 ${item.questionIds.length} 題</p><small>相關題號：${item.questionIds.map(id => escapeHTML(id.split("-").slice(-1)[0])).join("、")}</small></div>
+            <span class="concept-pending">重點待整理</span>
+          </article>`).join("")}</div>
+        <div class="concept-pagination">
+          <button class="secondary-button" id="prev-page" ${safePage === 0 ? "disabled" : ""}>上一頁</button>
+          <span>第 ${safePage + 1} / ${pageCount} 頁</span>
+          <button class="primary-button" id="next-page" ${safePage >= pageCount - 1 ? "disabled" : ""}>下一頁</button>
+        </div>
+      </section>
+      <p class="concept-disclaimer">目前已完成錯題考點合併與頁面呈現；各觀念的定義、公式、計算示例及法規重點仍需整理與覆核，這一版不會把未確認內容當成正式教材。</p>
+    </main>`;
+  document.querySelector("#back-result").addEventListener("click", finishQuiz);
+  document.querySelector("#prev-page").addEventListener("click", () => renderConceptSummary(safePage - 1));
+  document.querySelector("#next-page").addEventListener("click", () => renderConceptSummary(safePage + 1));
+}
+
 function renderReview() {
   const rows = state.quiz.map((q,i) => ({ q, a: state.answers[i] }));
   app.innerHTML = `<header class="topbar"><button class="back-link" id="home">← 返回首頁</button><span class="brand">FINANCE <b>ISLAND</b></span></header><main class="review-page"><div class="eyebrow">ANSWER REVIEW</div><h1>本次作答檢視</h1>${rows.map(({q,a},i)=>`<article class="review-item"><div class="review-title"><b>Q${i+1}.</b> ${escapeHTML(q.question_text)}</div><p class="${a.is_correct?"correct":"incorrect"}">你的答案：${a.selected_answer}　｜　正確答案：${a.correct_answer}　${a.is_correct?"✓":"✕"}</p></article>`).join("")}<button class="primary-button" id="home-bottom">返回首頁</button></main>`;
