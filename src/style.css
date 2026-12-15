@@ -23,3 +23,13 @@
 .concept-disclaimer{font-size:11px;color:#8c806c;line-height:1.8;margin-top:14px}
 .concept-pagination button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:650px){.concept-grid{grid-template-columns:1fr}.concept-cover{padding:22px 18px}.concept-sheet{padding:17px}.concept-pagination{gap:8px}.concept-pagination button{padding:10px}}
+
+
+.concept-note{grid-template-columns:1fr;min-height:0}
+.concept-note-body h2{font-size:15px;margin:0 0 6px;color:#665541}
+.concept-note-body ul{padding-left:18px;margin:10px 0;color:#5e5b4d;font-size:12px;line-height:1.7}
+.concept-note-body li{margin:0 0 5px}
+.concept-formula,.concept-example,.concept-confusion{font-size:11px;line-height:1.65;padding:8px 10px;margin-top:7px;border-radius:9px;background:#f1f3e9;color:#5c684f}
+.concept-example{background:#fff0e4;color:#876346}
+.concept-confusion{background:#f4efe5;color:#806c50}
+.concept-note-body small{display:block;margin-top:10px;font-size:10px;color:#9a8a72}
