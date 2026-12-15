@@ -62,7 +62,7 @@ function renderHome() {
           <label>選擇科目<select name="subject">${SUBJECTS.map(s => `<option value="${s.id}">${s.label}</option>`).join("")}</select></label>
           <label>選擇考期<select name="period">${PERIODS.map(p => `<option value="${p.id}">${p.label}</option>`).join("")}</select></label>
           <label>練習題數<select name="count">${[10,20,30,40,50].map(n => `<option value="${n}">${n} 題</option>`).join("")}</select></label>
-          <label class="check-label"><input type="checkbox" name="random" checked /> 隨機排列題目</label>
+          <label class="check-label"><input type="checkbox" name="random" checked /> 隨機排列題目</label>\n          <label class="check-label"><input type="checkbox" name="repeat" /> 允許重複出題（題數超過可用題目時）</label>
           <button class="primary-button" type="submit">開始練習 <span>→</span></button>
         </form>
         <p class="hint">題目依目前已匯入的 115 年第 2、3 次官方試題資料提供。題目分類仍在人工覆核中。</p>
@@ -80,12 +80,12 @@ function renderHome() {
 function startQuiz(event) {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
-  const settings = { subject: form.get("subject"), period: form.get("period"), count: Number(form.get("count")), random: form.get("random") === "on" };
+  const settings = { subject: form.get("subject"), period: form.get("period"), count: Number(form.get("count")), random: form.get("random") === "on", repeat: form.get("repeat") === "on" };
   let pool = filteredQuestions(settings);
   if (settings.random) pool = shuffle(pool);
   else pool = [...pool].sort((a,b) => a.question_id.localeCompare(b.question_id));
   if (!pool.length) return;
-  const selected = pool.slice(0, Math.min(settings.count, pool.length));
+  const selected = settings.repeat && pool.length\n    ? Array.from({ length: settings.count }, () => pool[Math.floor(Math.random() * pool.length)])\n    : pool.slice(0, Math.min(settings.count, pool.length));
   state = { screen: "quiz", quiz: selected, index: 0, answers: [], selected: "", settings };
   renderQuestion();
 }
