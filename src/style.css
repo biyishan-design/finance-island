@@ -152,3 +152,7 @@
 .bloom-speech{max-width:210px;padding:10px 14px;border-radius:15px 15px 3px 15px;background:#fffdf7;border:1px solid #e6ddc9;color:#665541;font-size:12px;line-height:1.6;box-shadow:0 5px 18px rgba(83,92,72,.1);animation:bloom-pop .22s ease}
 @keyframes bloom-pop{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:650px){.bloom-mascot{right:12px;bottom:12px;gap:6px}.bloom-cat-button{width:58px;height:58px}.bloom-speech{max-width:165px;font-size:11px;padding:8px 10px}}
+
+/* Render the approved watercolor cat artwork in all mascot placements */
+.bloom-cat-button img,.bloom-card-mascot img{width:100%;height:100%;display:block;object-fit:contain}
+.mascot-hero{width:180px;height:180px;object-fit:contain;display:block;margin:8px auto 0}
