@@ -33,3 +33,19 @@
 .concept-example{background:#fff0e4;color:#876346}
 .concept-confusion{background:#f4efe5;color:#806c50}
 .concept-note-body small{display:block;margin-top:10px;font-size:10px;color:#9a8a72}
+
+
+@media print{
+  body{background:#fff!important}
+  .topbar,.concept-pagination,.concept-disclaimer{display:none!important}
+  .concept-page{max-width:none;margin:0;padding:0}
+  .concept-cover{box-shadow:none;margin:0 0 12px;padding:14px 18px}
+  .concept-cover h1{font-size:22px}
+  .concept-sheet{box-shadow:none;border:0;padding:8px}
+  .concept-grid{gap:8px;padding:10px 0}
+  .concept-note{break-inside:avoid;min-height:0;padding:9px}
+  .concept-note-body ul{font-size:10px;line-height:1.45;margin:5px 0}
+  .concept-formula,.concept-example,.concept-confusion{font-size:9px;padding:5px;margin-top:4px}
+  .concept-note-body h2{font-size:12px}
+  .concept-note-body p,.concept-note-body small{font-size:9px}
+}
