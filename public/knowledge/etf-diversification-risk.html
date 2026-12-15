@@ -22,7 +22,7 @@ h1 .accent{color:#78906F}
 .hero-copy{max-width:470px}
 .hero-copy b{font-size:26px;display:block;margin-bottom:8px}
 .hero-copy span{font-size:18px;line-height:1.5;color:#776C5D}
-.hero-art{width:220px;height:170px;flex-shrink:0}
+.hero-art{width:260px;height:180px;flex-shrink:0;object-fit:contain;mix-blend-mode:multiply}
 .section-title{font-size:23px;font-weight:800;margin:0 0 15px;position:relative;z-index:1}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
 .card{background:#FFFCF5;border:1.5px solid var(--line);border-radius:20px;padding:18px 20px;min-height:142px;display:flex;gap:14px;align-items:flex-start}
@@ -47,7 +47,7 @@ h1 .accent{color:#78906F}
   <p class="lead">先別急著買！持有很多檔資產，不代表風險一定分散。</p>
   <section class="hero">
     <div class="hero-copy"><b>關鍵不是「有幾檔」</b><span>而是這一籃子裡裝了什麼、<br>各自占多少，以及它們是否太相似。</span></div>
-    
+    <img class="hero-art" data-illustration-src="etf-basket-illustration.webp.b64" alt="ETF 籃子中包含股票、債券、產業與其他資產的示意圖" />
   </section>
   <h2 class="section-title">挑 ETF 前，先檢查這 4 件事</h2>
   <section class="cards">
@@ -59,5 +59,5 @@ h1 .accent{color:#78906F}
   <section class="bottom"><div class="bulb">💡</div><div><b>記住：ETF ≠ 保本，也 ≠ 零風險</b><p>分散程度取決於成分與權重。買進前，先看公開說明書與持股明細。</p></div></section>
   <div class="footer"><span>金融教育用途・非個別投資建議</span><strong>LEARN GENTLY, GROW WISELY</strong></div>
 </main>
-<script>(()=>{document.querySelectorAll("[data-mascot-src]").forEach(img=>fetch(img.dataset.mascotSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{}));})();</script></body>
+<script>(()=>{document.querySelectorAll("[data-mascot-src]").forEach(img=>fetch(img.dataset.mascotSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{}));})();</script><script>(()=>{const img=document.querySelector("[data-illustration-src]");if(img)fetch(img.dataset.illustrationSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{});})();</script></body>
 </html>
