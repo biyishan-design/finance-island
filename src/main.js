@@ -85,7 +85,9 @@ function startQuiz(event) {
   if (settings.random) pool = shuffle(pool);
   else pool = [...pool].sort((a,b) => a.question_id.localeCompare(b.question_id));
   if (!pool.length) return;
-  const selected = settings.repeat && pool.length\n    ? Array.from({ length: settings.count }, () => pool[Math.floor(Math.random() * pool.length)])\n    : pool.slice(0, Math.min(settings.count, pool.length));
+  const selected = settings.repeat && pool.length
+    ? Array.from({ length: settings.count }, () => pool[Math.floor(Math.random() * pool.length)])
+    : pool.slice(0, Math.min(settings.count, pool.length));
   state = { screen: "quiz", quiz: selected, index: 0, answers: [], selected: "", settings };
   renderQuestion();
 }
