@@ -142,3 +142,13 @@
 .concept-export-actions{display:flex;gap:10px;align-items:center}
 .concept-export-actions button{white-space:nowrap}
 @media(max-width:650px){.concept-export-actions{flex-direction:column;width:100%}.concept-export-actions button{width:100%}}
+
+
+/* Bloom mascot helper: a small interactive companion across the learning portal */
+.bloom-mascot{position:fixed;right:22px;bottom:20px;z-index:50;display:flex;align-items:flex-end;gap:9px;pointer-events:none}
+.bloom-cat-button{pointer-events:auto;border:0;background:#edf0e6;border-radius:50% 50% 46% 46%;width:68px;height:68px;padding:5px;cursor:pointer;box-shadow:0 5px 18px rgba(83,92,72,.16);transition:transform .18s ease}
+.bloom-cat-button:hover{transform:translateY(-4px) rotate(-3deg)}
+.bloom-cat-button svg{width:100%;height:100%;display:block}
+.bloom-speech{max-width:210px;padding:10px 14px;border-radius:15px 15px 3px 15px;background:#fffdf7;border:1px solid #e6ddc9;color:#665541;font-size:12px;line-height:1.6;box-shadow:0 5px 18px rgba(83,92,72,.1);animation:bloom-pop .22s ease}
+@keyframes bloom-pop{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.bloom-mascot{right:12px;bottom:12px;gap:6px}.bloom-cat-button{width:58px;height:58px}.bloom-speech{max-width:165px;font-size:11px;padding:8px 10px}}
