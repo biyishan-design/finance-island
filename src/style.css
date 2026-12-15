@@ -112,3 +112,5 @@
 .import-label{display:inline-flex;align-items:center;cursor:pointer}
 @media(max-width:720px){.portal-grid,.catalog-grid,.island-cert-grid{grid-template-columns:1fr 1fr}.dashboard-personal{align-items:flex-start}.dashboard-record-stats{width:100%}.reward-form{grid-template-columns:1fr}.backup-panel{align-items:flex-start;flex-direction:column}}
 @media(max-width:480px){.portal-grid,.catalog-grid,.island-cert-grid,.detail-fields{grid-template-columns:1fr}.portal-card{min-height:220px;padding:20px}.dashboard-record-stats{gap:12px}.points-banner{padding:22px}.catalog-card{min-height:110px}}
+
+.ready-pill{display:inline-block;padding:5px 9px;border-radius:999px;background:#e7eee1;color:#657b61;font-size:10px;font-weight:700}
