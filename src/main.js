@@ -250,7 +250,7 @@ function renderSubjectKnowledge(certId,subjectId){
  const cert=CERTIFICATES.find(c=>c.id===certId), sub=(CERT_SUBJECTS[certId]||[]).find(x=>x.id===subjectId);if(!cert||!sub)return renderCertificateKnowledge(certId);
  const concepts=certId==="high_level"?conceptIndex.concepts.filter(x=>x.subject_id===subjectId):[];
  const cards=concepts.map((item,i)=>`<button class="catalog-card" data-concept="${item.concept_id}"><span class="catalog-number">TOPIC · ${String(i+1).padStart(2,"0")}</span><b>${escapeHTML(item.title)}</b><span class="placeholder-pill">觀念圖卡</span></button>`).join("");
- shell(sub.name,"SUBJECT TOPICS",`<button class="text-button tree-back" id="back-subjects">← 返回${cert.short}科目</button><p class="page-intro">以下依題庫考點索引整理；分類目前為 AI 建議，尚待人工覆核。</p>${concepts.length?`<div class="catalog-grid">${cards}</div>`:`<section class="placeholder-detail"><span class="placeholder-pill">考點待整理</span><p>此科目的考點分支與詳細圖卡尚未建立，後續會依官方考試範圍補上。</p></section>`}`);
+ shell(sub.name,"SUBJECT TOPICS",`<button class="text-button tree-back" id="back-subjects">← 返回${cert.short}科目</button><p class="page-intro">以下依題庫考點索引整理；分類目前為 AI 建議，尚待人工覆核。</p>${concepts.length?`<div class="catalog-grid">${cards}</div>`:`<section class="placeholder-detail"><span class="placeholder-pill">考點待整理</span><p>此科目的考點分支與詳細圖卡尚未建立，後續會依官方考試範圍補上。</p></section>`}`,()=>renderCertificateKnowledge(certId),`返回${cert.short}科目`);
  document.querySelector("#back-subjects").addEventListener("click",()=>renderCertificateKnowledge(certId));
  document.querySelectorAll("[data-concept]").forEach(b=>b.addEventListener("click",()=>renderConceptCard(certId,subjectId,b.dataset.concept)));
 }
