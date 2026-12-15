@@ -1,0 +1,75 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FINANCE ISLAND Exam Occurrence Schema",
+  "description": "記錄官方考題在不同考期的出現紀錄",
+  "type": "object",
+  "required": [
+    "occurrence_id",
+    "question_id",
+    "exam_year",
+    "exam_session",
+    "subject_id",
+    "original_question_number",
+    "source_status"
+  ],
+  "properties": {
+    "occurrence_id": {
+      "type": "string"
+    },
+    "question_id": {
+      "type": "string",
+      "description": "對應 QUESTION_SCHEMA 中的題目 ID"
+    },
+    "exam_year": {
+      "type": "integer",
+      "minimum": 2000
+    },
+    "exam_session": {
+      "type": "string",
+      "description": "例如 115年度第3次筆試"
+    },
+    "exam_date": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "subject_id": {
+      "type": "string",
+      "enum": [
+        "securities_law",
+        "investment",
+        "financial_analysis"
+      ]
+    },
+    "original_question_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source_file": {
+      "type": ["string", "null"]
+    },
+    "source_url": {
+      "type": ["string", "null"],
+      "format": "uri"
+    },
+    "answer_key_status": {
+      "type": "string",
+      "enum": [
+        "not_available",
+        "pending",
+        "available",
+        "verified"
+      ]
+    },
+    "source_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "available",
+        "verified",
+        "not_published"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
