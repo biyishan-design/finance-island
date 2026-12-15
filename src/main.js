@@ -1,6 +1,7 @@
 import questions from "../data/questions/high-level/finance-island-high-level-questions-115-batch1-final-v3.json";
 import conceptMapping from "../data/concepts/high-level/question-concept-mapping-115-batch1.json";
 import conceptIndex from "../data/concepts/high-level/concept-index-115-batch1.json";
+import conceptKnowledge from "../data/concepts/high-level/concept-knowledge-base-115-batch1.json";
 import "./style.css";
 
 const app = document.querySelector("#app");
@@ -154,12 +155,13 @@ function renderConceptSummary(page = 0) {
   }
   const mappingByQuestion = new Map(conceptMapping.mappings.map(item => [item.question_id, item]));
   const conceptById = new Map(conceptIndex.concepts.map(item => [item.concept_id, item]));
+  const knowledgeById = new Map(conceptKnowledge.concepts.map(item => [item.concept_id, item]));
   const grouped = new Map();
   for (const answer of wrongAnswers) {
     const mapping = mappingByQuestion.get(answer.question_id);
     const q = questions.find(item => item.question_id === answer.question_id);
     for (const conceptId of (mapping?.concept_ids || [])) {
-      if (!grouped.has(conceptId)) grouped.set(conceptId, { concept: conceptById.get(conceptId), questionIds: [], subjectId: q?.subject_id });
+      if (!grouped.has(conceptId)) grouped.set(conceptId, { concept: conceptById.get(conceptId), knowledge: knowledgeById.get(conceptId), questionIds: [], subjectId: q?.subject_id });
       grouped.get(conceptId).questionIds.push(answer.question_id);
     }
   }
@@ -178,8 +180,7 @@ function renderConceptSummary(page = 0) {
         <div class="concept-grid">${visible.map((item,index)=>`
           <article class="concept-note">
             <span class="concept-number">${String(safePage * pageSize + index + 1).padStart(2,"0")}</span>
-            <div><h2>${item.concept.title}</h2><p>${subjectNames[item.subjectId] || item.subjectId} · 本次涉及 ${item.questionIds.length} 題</p><small>相關題號：${item.questionIds.map(id => escapeHTML(id.split("-").slice(-1)[0])).join("、")}</small></div>
-            <span class="concept-pending">重點待整理</span>
+            <div class="concept-note-body"><h2>${escapeHTML(item.concept.title)}</h2><p>${subjectNames[item.subjectId] || item.subjectId} · 本次涉及 ${item.questionIds.length} 題</p>${item.knowledge ? `<ul>${(item.knowledge.key_points || []).slice(0,3).map(point => `<li>${escapeHTML(point)}</li>`).join("")}</ul>${item.knowledge.formula ? `<div class="concept-formula"><b>公式</b>：${escapeHTML(item.knowledge.formula)}</div>` : ""}${item.knowledge.example ? `<div class="concept-example"><b>例</b>：${escapeHTML(item.knowledge.example)}</div>` : ""}${item.knowledge.common_confusions?.length ? `<div class="concept-confusion"><b>易混淆</b>：${escapeHTML(item.knowledge.common_confusions[0])}</div>` : ""}` : `<span class="concept-pending">重點待整理</span>`}<small>相關題號：${item.questionIds.map(id => escapeHTML(id.split("-").slice(-1)[0])).join("、")}</small></div>
           </article>`).join("")}</div>
         <div class="concept-pagination">
           <button class="secondary-button" id="prev-page" ${safePage === 0 ? "disabled" : ""}>上一頁</button>
@@ -187,7 +188,7 @@ function renderConceptSummary(page = 0) {
           <button class="primary-button" id="next-page" ${safePage >= pageCount - 1 ? "disabled" : ""}>下一頁</button>
         </div>
       </section>
-      <p class="concept-disclaimer">目前已完成錯題考點合併與頁面呈現；各觀念的定義、公式、計算示例及法規重點仍需整理與覆核，這一版不會把未確認內容當成正式教材。</p>
+      <p class="concept-disclaimer">觀念內容為 AI 輔助草稿，尚待人工覆核；未整理的考點會標示待整理。法規門檻、期限及比率請以考試適用版本核對。</p>
     </main>`;
   document.querySelector("#back-result").addEventListener("click", finishQuiz);
   document.querySelector("#prev-page").addEventListener("click", () => renderConceptSummary(safePage - 1));
