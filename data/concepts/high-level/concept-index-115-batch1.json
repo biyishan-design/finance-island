@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.1",
   "notice": "AI 建議考點索引，尚待人工覆核；概念標題與題目關聯為整理用途。",
-  "concept_count": 66,
+  "concept_count": 68,
   "concepts": [
     {
       "concept_id": "repo",
@@ -893,6 +893,27 @@
       "title": "證券交易爭議與仲裁",
       "source_question_ids": [
         "high-115-03-securities_law-024"
+      ],
+      "classification_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "fa_derivatives_general",
+      "subject_id": "financial_analysis",
+      "title": "衍生性金融商品",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-025",
+        "high-115-03-financial_analysis-025"
+      ],
+      "classification_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "fa_portfolio_general",
+      "subject_id": "financial_analysis",
+      "title": "投資組合理論",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-026"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
