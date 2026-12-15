@@ -47,7 +47,7 @@ h1 .accent{color:#78906F}
   <p class="lead">先別急著買！持有很多檔資產，不代表風險一定分散。</p>
   <section class="hero">
     <div class="hero-copy"><b>關鍵不是「有幾檔」</b><span>而是這一籃子裡裝了什麼、<br>各自占多少，以及它們是否太相似。</span></div>
-    <img class="hero-art mascot-hero" data-mascot-src="../mascot/bloom-cat-head.webp.b64?v=20261216" alt="FINANCE BLOOM 貓咪吉祥物" />
+    
   </section>
   <h2 class="section-title">挑 ETF 前，先檢查這 4 件事</h2>
   <section class="cards">
@@ -59,9 +59,5 @@ h1 .accent{color:#78906F}
   <section class="bottom"><div class="bulb">💡</div><div><b>記住：ETF ≠ 保本，也 ≠ 零風險</b><p>分散程度取決於成分與權重。買進前，先看公開說明書與持股明細。</p></div></section>
   <div class="footer"><span>金融教育用途・非個別投資建議</span><strong>LEARN GENTLY, GROW WISELY</strong></div>
 </main>
-<style>
-.bloom-card-mascot{position:fixed;right:18px;bottom:16px;z-index:99;display:flex;align-items:flex-end;gap:8px}.bloom-card-mascot button{width:58px;height:58px;border:0;border-radius:0;background:transparent;padding:0;cursor:pointer;box-shadow:none}.bloom-card-mascot svg{width:100%;height:100%}.bloom-card-mascot span{display:none;max-width:190px;background:#fffdf7;border:1px solid #e6ddc9;border-radius:14px 14px 3px 14px;padding:9px 12px;font-size:12px;color:#665541;box-shadow:0 4px 14px #59634b18}.bloom-card-mascot span.show{display:block}@media(max-width:600px){.bloom-card-mascot{right:10px;bottom:10px}.bloom-card-mascot button{width:54px;height:54px}}
-</style><div class="bloom-card-mascot"><span id="bloom-card-speech" aria-live="polite">喵～一起來學金融吧！</span><button id="bloom-card-cat" aria-label="點擊小貓聽它說話"><img data-mascot-src="../mascot/bloom-cat-head.webp.b64?v=20261216" alt="FINANCE BLOOM 貓咪吉祥物" /></button></div><script>
-(()=>{const b=document.getElementById("bloom-card-cat"),s=document.getElementById("bloom-card-speech");if(!b||!s)return;const lines=["喵～先認識 ETF 的分類吧！","記得看投資標的，不要只看名稱喵！","慢慢讀，搞懂一個觀念就很棒喵！"];let i=0;b.addEventListener("click",()=>{s.textContent=lines[i++%lines.length];s.classList.add("show");});})();
-</script><script>(()=>{document.querySelectorAll("[data-mascot-src]").forEach(img=>fetch(img.dataset.mascotSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{}));})();</script></body>
+<script>(()=>{document.querySelectorAll("[data-mascot-src]").forEach(img=>fetch(img.dataset.mascotSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{}));})();</script></body>
 </html>
