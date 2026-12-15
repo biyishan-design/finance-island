@@ -24,8 +24,8 @@ const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => (
 }[char]));
 
 function readProgress() {
-  try { const data = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; return { wrong: data.wrong || {}, history: data.history || [], card_records: data.card_records || [] }; }
-  catch { return { wrong: {}, history: [], card_records: [] }; }
+  try { const data = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; return { wrong: data.wrong || {}, history: data.history || [], card_records: data.card_records || [], owned_certificates: data.owned_certificates || [], rewards: data.rewards || [], points: Number(data.points) || 0, point_transactions: data.point_transactions || [] }; }
+  catch { return { wrong: {}, history: [], card_records: [], owned_certificates: [], rewards: [], points: 0, point_transactions: [] }; }
 }
 function saveProgress(progress) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
@@ -48,35 +48,16 @@ function filteredQuestions(settings) {
   );
 }
 function renderHome() {
-  const progress = readProgress();
-  const wrongCount = Object.keys(progress.wrong).length;
-  app.innerHTML = `
-    <header class="topbar"><a class="brand" href="#" aria-label="FINANCE ISLAND 首頁"><span class="brand-mark">FI</span><span>FINANCE <b>ISLAND</b></span></a><span class="top-note">YOUR FINANCIAL LEARNING JOURNEY</span></header>
-    <main class="page">
-      <section class="hero">
-        <div class="eyebrow">WELCOME TO YOUR STUDY ISLAND</div>
-        <h1>把每一次練習，<br><em>變成進步的累積。</em></h1>
-        <p>從官方歷屆試題出發，建立自己的金融證照實力。</p>
-        <div class="hero-stats"><div><strong>300</strong><span>官方題目資料</span></div><div><strong>3</strong><span>專業科目</span></div><div><strong>${wrongCount}</strong><span>待複習題目</span></div></div>
-      </section>
-      <section class="panel">
-        <div class="section-heading"><div><span class="eyebrow">START PRACTICING</span><h2>建立練習</h2></div><span class="step-pill">01 / SETUP</span></div>
-        <form id="setup-form" class="setup-grid">
-          <label>選擇科目<select name="subject">${SUBJECTS.map(s => `<option value="${s.id}">${s.label}</option>`).join("")}</select></label>
-          <label>選擇考期<select name="period">${PERIODS.map(p => `<option value="${p.id}">${p.label}</option>`).join("")}</select></label>
-          <label>練習題數<select name="count">${[10,20,30,40,50].map(n => `<option value="${n}">${n} 題</option>`).join("")}</select></label>
-          <label class="check-label"><input type="checkbox" name="random" checked /> 隨機排列題目</label>\n          <label class="check-label"><input type="checkbox" name="repeat" /> 允許重複出題（題數超過可用題目時）</label>
-          <button class="primary-button" type="submit">開始練習 <span>→</span></button>
-        </form>
-        <p class="hint">題目依目前已匯入的 115 年第 2、3 次官方試題資料提供。題目分類仍在人工覆核中。</p>
-      </section>
-      <section class="bottom-grid">
-        <article class="mini-card personal-record-card"><span class="mini-icon">▤</span><div><h3>個人記錄</h3><p>集中管理錯題重刷與觀念圖卡。</p><button class="text-button" id="personal-records-btn">開啟個人記錄 <span>→</span></button></div></article>
-      </section>
-      <footer>FINANCE ISLAND <span>｜學習資料儲存於此裝置</span></footer>
-    </main>`;
-  document.querySelector("#setup-form").addEventListener("submit", startQuiz);
-  document.querySelector("#personal-records-btn").addEventListener("click", renderPersonalRecords);
+ const p=readProgress(), wrong=Object.keys(p.wrong).length, cards=p.card_records.length, owned=p.owned_certificates.length;
+ app.innerHTML=`<header class="topbar"><a class="brand" href="#"><span class="brand-mark">FI</span><span>FINANCE <b>ISLAND</b></span></a><span class="top-note">YOUR FINANCIAL LEARNING ISLAND</span><button class="back-link" id="backup-top">資料備份</button></header>
+ <main class="page dashboard-page"><section class="hero dashboard-hero"><div class="eyebrow">WELCOME TO FINANCE ISLAND</div><h1>探索金融知識，<br><em>累積你的專業實力。</em></h1><p>從認識金融商品、探索證照，到練習題庫與收藏自己的努力。</p><div class="hero-stats"><div><strong>04</strong><span>學習入口</span></div><div><strong>${wrong}</strong><span>待複習錯題</span></div><div><strong>${p.points}</strong><span>我的積分</span></div></div></section>
+ <section class="portal-grid">
+ <button class="portal-card knowledge-portal" id="portal-knowledge"><span class="portal-index">01 / KNOWLEDGE</span><span class="portal-icon">✿</span><h2>金融知識</h2><p>從 ETF、債券、股票開始，建立金融商品觀念。</p><span class="portal-link">探索知識圖卡 →</span></button>
+ <button class="portal-card certificate-portal" id="portal-certificates"><span class="portal-index">02 / CERTIFICATES</span><span class="portal-icon">▤</span><h2>金融證照</h2><p>認識常見金融證照、考取目的與職涯用途。</p><span class="portal-link">探索證照介紹 →</span></button>
+ <button class="portal-card quiz-portal" id="portal-quiz"><span class="portal-index">03 / PRACTICE</span><span class="portal-icon">✎</span><h2>證照刷題</h2><p>選擇想準備的證照，進入專屬題庫練習。</p><span class="portal-link">開始題庫練習 →</span></button>
+ <button class="portal-card island-portal" id="portal-island"><span class="portal-index">04 / MY ISLAND</span><span class="portal-icon">★</span><h2>我的證照島</h2><p>收藏已取得的證照，領取積分並兌換自己的獎勵。</p><span class="portal-link">管理我的成就 →</span></button></section>
+ <section class="dashboard-personal"><div><span class="eyebrow">YOUR PROGRESS</span><h2>個人記錄</h2><p>錯題重刷、圖卡歷程與測驗紀錄都在這裡。</p></div><div class="dashboard-record-stats"><span>錯題 <b>${wrong}</b></span><span>圖卡 <b>${cards}</b></span><span>證照 <b>${owned}</b></span><button class="text-button" id="open-records">查看個人記錄 →</button></div></section><footer>FINANCE ISLAND <span>｜資料儲存於此裝置，可於個人記錄匯出備份</span></footer></main>`;
+ ["portal-knowledge","portal-certificates","portal-quiz","portal-island","open-records","backup-top"].forEach((id,i)=>document.querySelector("#"+id).addEventListener("click",[renderKnowledgeHub,renderCertificateHub,renderQuizCertificateHub,renderCertificateIsland,renderPersonalRecords,renderPersonalRecords][i]));
 }
 function startQuiz(event) {
   event.preventDefault();
@@ -209,6 +190,30 @@ function renderReview() {
   document.querySelector("#home").addEventListener("click",renderHome);
   document.querySelector("#home-bottom").addEventListener("click",renderHome);
 }
+
+const CERTIFICATES=[
+{id:"high_level",name:"證券商高級業務員",short:"高業",ready:true},
+{id:"junior_securities",name:"證券商業務員",short:"初業"},
+{id:"investment_trust",name:"投信投顧業務員",short:"投信投顧"},
+{id:"trust",name:"信託業業務人員",short:"信託"},
+{id:"futures",name:"期貨商業務員",short:"期貨"},
+{id:"bank_internal",name:"銀行內部控制與內部稽核",short:"銀行內控"},
+{id:"life_insurance",name:"人身保險業務員",short:"人身保險"},
+{id:"property_insurance",name:"財產保險業務員",short:"產險"},
+{id:"ethics",name:"金融市場常識與職業道德",short:"職業道德"}];
+const KNOWLEDGE=[
+{title:"金融商品",desc:"認識常見金融工具與商品特性",items:["ETF 分類","債券分類","股票分類","共同基金","金融衍生性商品"]},
+{title:"投資觀念",desc:"建立投資分析與資產配置基礎",items:["ETF 怎麼選","債券價格與殖利率","股票怎麼交易","風險與報酬","資產配置"]},
+{title:"市場與交易",desc:"了解市場制度與常見交易機制",items:["ETF 配息","ETF 折價與溢價","股票交易制度","除權息","市場指數"]}];
+function shell(title,tag,body){app.innerHTML=`<header class="topbar"><button class="back-link" id="go-home">← 返回首頁</button><span class="brand">FINANCE <b>ISLAND</b></span><span class="top-note">${tag}</span></header><main class="review-page portal-subpage"><div class="eyebrow">${tag}</div><h1>${title}</h1>${body}</main>`;document.querySelector("#go-home").addEventListener("click",renderHome);}
+function renderKnowledgeHub(){shell("金融知識圖卡","FINANCE KNOWLEDGE",KNOWLEDGE.map((g,i)=>`<section class="catalog-section"><div class="catalog-heading"><h2>${g.title}</h2><p>${g.desc}</p></div><div class="catalog-grid">${g.items.map((x,j)=>`<button class="catalog-card" data-k="${x}"><span class="catalog-number">0${j+1}</span><b>${x}</b><span class="placeholder-pill">待新增</span></button>`).join("")}</div></section>`).join(""));document.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",()=>shell(b.dataset.k,"KNOWLEDGE CARD",`<section class="placeholder-detail"><span class="placeholder-pill">待新增</span><p>此主題的金融知識圖卡內容待新增。</p></section>`)));}
+function renderCertificateHub(){shell("金融證照介紹","CERTIFICATE GUIDE",`<p class="page-intro">認識常見金融證照的考取目的、適合對象與職涯用途。介紹內容目前先以待新增佔位。</p><div class="catalog-grid certificate-grid">${CERTIFICATES.map((c,i)=>`<button class="catalog-card" data-c="${c.id}"><span class="catalog-number">0${i+1}</span><b>${c.name}</b><span class="placeholder-pill">介紹待新增</span></button>`).join("")}</div>`);document.querySelectorAll("[data-c]").forEach(b=>b.addEventListener("click",()=>{const c=CERTIFICATES.find(x=>x.id===b.dataset.c);shell(c.name,"CERTIFICATE GUIDE",`<section class="placeholder-detail"><span class="placeholder-pill">介紹待新增</span><div class="detail-fields">${["證照用途","考取目的","適合對象","職涯應用","報考資格與方式"].map(x=>`<div><b>${x}</b><span>待新增</span></div>`).join("")}</div></section>`)}));}
+function renderQuizCertificateHub(){shell("選擇刷題證照","CERTIFICATE PRACTICE",`<p class="page-intro">先選擇要準備的證照。目前只有高業已匯入題庫，其餘入口先保留，內容待新增。</p><div class="catalog-grid certificate-grid">${CERTIFICATES.map((c,i)=>`<button class="catalog-card" data-q="${c.id}"><span class="catalog-number">0${i+1}</span><b>${c.name}</b><span class="placeholder-pill">${c.ready?"已有題庫":"題庫待新增"}</span></button>`).join("")}</div>`);document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>{const c=CERTIFICATES.find(x=>x.id===b.dataset.q);if(c.ready)renderPracticeSetup();else shell(c.name+"｜題庫","COMING SOON",`<p class="placeholder-pill">題庫待新增</p>`)}));}
+function renderPracticeSetup(){shell("高業題庫練習","HIGH LEVEL PRACTICE",`<section class="panel"><div class="section-heading"><div><span class="eyebrow">HIGH LEVEL AGENT</span><h2>證券商高級業務員</h2></div></div><form id="setup-form" class="setup-grid"><label>選擇科目<select name="subject">${SUBJECTS.map(s=>`<option value="${s.id}">${s.label}</option>`).join("")}</select></label><label>選擇考期<select name="period">${PERIODS.map(p=>`<option value="${p.id}">${p.label}</option>`).join("")}</select></label><label>練習題數<select name="count">${[10,20,30,40,50].map(n=>`<option value="${n}">${n} 題</option>`).join("")}</select></label><label class="check-label"><input type="checkbox" name="random" checked/> 隨機排列題目</label><label class="check-label"><input type="checkbox" name="repeat"/> 允許重複出題</label><button class="primary-button" type="submit">開始練習 →</button></form><p class="hint">目前題庫含 115 年第 2、3 次試題，題目分類仍待人工覆核。</p></section>`);document.querySelector("#setup-form").addEventListener("submit",startQuiz);}
+function renderCertificateIsland(){const p=readProgress(),owned=p.owned_certificates;const certCards=CERTIFICATES.map(c=>{const o=owned.find(x=>x.id===c.id);return `<article class="island-cert-card"><div><span class="placeholder-pill">${o?"已收藏":"尚未取得"}</span><h3>${c.name}</h3><p>取得後可領取一次積分。</p></div><label>獎勵積分<input type="number" min="0" step="1" placeholder="設定積分" value="${o?.points_awarded??""}" data-points="${c.id}"></label><button class="primary-button" data-claim="${c.id}" ${o?"disabled":""}>${o?"已領取":"取得證照並領取"}</button></article>`}).join("");const rewards=p.rewards.map(r=>`<article class="reward-row"><div><b>${escapeHTML(r.name)}</b><p>${r.cost} 點｜${r.redeemed?"已兌換":"尚未兌換"}</p></div><button class="secondary-button" data-redeem="${r.id}" ${r.redeemed||p.points<r.cost?"disabled":""}>兌換</button></article>`).join("");shell("我的證照島","MY CERTIFICATE ISLAND",`<section class="points-banner"><div><span>MY POINTS</span><strong>${p.points}</strong><small>目前可用積分</small></div><span class="points-star">✦</span></section><section class="catalog-section"><div class="catalog-heading"><h2>我的證照收藏</h2><p>自行設定每張證照的積分，取得後領取一次。</p></div><div class="island-cert-grid">${certCards}</div></section><section class="catalog-section"><div class="catalog-heading"><h2>獎勵兌換區</h2><p>新增自己想要的獎品，設定所需積分。</p></div><form id="reward-form" class="reward-form"><label>獎品名稱<input name="name" required placeholder="例如：一杯飲料／一個小禮物"></label><label>兌換積分<input name="cost" type="number" min="1" required placeholder="設定所需積分"></label><button class="primary-button">新增獎品</button></form><div class="reward-list">${rewards||"<p class='empty-state'>尚未設定獎品。</p>"}</div></section>`);document.querySelectorAll("[data-claim]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.claim,input=document.querySelector(`[data-points="${id}"]`),n=Number(input.value);if(input.value===""||!Number.isInteger(n)||n<0){alert("請先設定證照積分。");return;}const c=CERTIFICATES.find(x=>x.id===id),d=readProgress();if(d.owned_certificates.some(x=>x.id===id))return;d.owned_certificates.push({id,name:c.name,points_awarded:n,acquired_at:new Date().toISOString()});d.points+=n;d.point_transactions.unshift({type:"certificate",label:c.name,points:n,date:new Date().toISOString()});saveProgress(d);renderCertificateIsland();}));document.querySelector("#reward-form").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.currentTarget),name=String(f.get("name")).trim(),cost=Number(f.get("cost"));if(!name||!Number.isInteger(cost)||cost<1)return;const d=readProgress();d.rewards.unshift({id:"reward-"+Date.now(),name,cost,redeemed:false});saveProgress(d);renderCertificateIsland();});document.querySelectorAll("[data-redeem]").forEach(b=>b.addEventListener("click",()=>{const d=readProgress(),r=d.rewards.find(x=>x.id===b.dataset.redeem);if(!r||r.redeemed||d.points<r.cost)return;d.points-=r.cost;r.redeemed=true;r.redeemed_at=new Date().toISOString();d.point_transactions.unshift({type:"redeem",label:r.name,points:-r.cost,date:new Date().toISOString()});saveProgress(d);renderCertificateIsland();}));}
+function exportProgress(){const data=JSON.stringify({app:"FINANCE ISLAND",version:1,exported_at:new Date().toISOString(),progress:readProgress()},null,2),blob=new Blob([data],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="finance-island-backup-"+new Date().toISOString().slice(0,10)+".json";a.click();URL.revokeObjectURL(url);}
+function importProgress(e){const file=e.target.files?.[0];if(!file)return;const r=new FileReader();r.onload=()=>{try{const raw=JSON.parse(r.result),d=raw.progress||raw;if(!d.wrong||!Array.isArray(d.history))throw Error();if(!confirm("匯入會取代此瀏覽器目前的個人紀錄，確定繼續嗎？"))return;saveProgress({...readProgress(),...d,card_records:d.card_records||[],owned_certificates:d.owned_certificates||[],rewards:d.rewards||[],points:Number(d.points)||0,point_transactions:d.point_transactions||[]});alert("備份已還原。");renderPersonalRecords();}catch{alert("檔案格式錯誤，請選擇 FINANCE ISLAND 匯出的 JSON。");}};r.readAsText(file);e.target.value="";}
+
 function renderPersonalRecords() {
   const progress = readProgress();
   const wrongCount = Object.keys(progress.wrong).length;
@@ -221,13 +226,15 @@ function renderPersonalRecords() {
         <article class="record-hub-card"><span class="mini-icon">↻</span><h2>錯題重刷</h2><strong>${wrongCount}</strong><p>目前累積待複習題目</p><button class="primary-button" id="retry-wrong" ${wrongCount ? "" : "disabled"}>開始錯題重刷</button><button class="text-button" id="view-wrong">查看錯題清單 →</button></article>
         <article class="record-hub-card"><span class="mini-icon">▧</span><h2>圖卡記錄區</h2><strong>${cards.length}</strong><p>已保存的錯題觀念總整理</p><button class="primary-button" id="view-cards">查看圖卡記錄</button></article>
       </section>
-      <section class="record-secondary"><h2>測驗歷史</h2><p>最近完成的測驗：${progress.history.length} 次</p><button class="text-button" id="view-history">查看學習紀錄 →</button></section>
+      <section class="record-secondary"><h2>測驗歷史</h2><p>最近完成的測驗：${progress.history.length} 次</p><button class="text-button" id="view-history">查看學習紀錄 →</button></section><section class="backup-panel"><div><h2>個人資料備份</h2><p>匯出錯題、測驗、圖卡、證照收藏、積分及獎品；換裝置時可匯入還原。</p></div><div class="backup-actions"><button class="primary-button" id="export-progress">匯出備份 JSON</button><label class="secondary-button import-label">匯入備份<input id="import-progress" type="file" accept=".json,application/json" hidden></label></div></section>
     </main>`;
   document.querySelector("#home").addEventListener("click", renderHome);
   document.querySelector("#retry-wrong").addEventListener("click", startWrongRetry);
   document.querySelector("#view-wrong").addEventListener("click", renderWrong);
   document.querySelector("#view-cards").addEventListener("click", renderCardRecords);
   document.querySelector("#view-history").addEventListener("click", renderHistory);
+  document.querySelector("#export-progress").addEventListener("click", exportProgress);
+  document.querySelector("#import-progress").addEventListener("change", importProgress);
 }
 
 function startWrongRetry() {
