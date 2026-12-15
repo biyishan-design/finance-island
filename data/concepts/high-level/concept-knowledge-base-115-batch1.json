@@ -1,0 +1,746 @@
+{
+  "schema_version": "1.0.0",
+  "source_question_file": "data/questions/high-level/finance-island-high-level-questions-115-batch1-final-v3.json",
+  "notice": "以下為 AI 輔助整理的觀念草稿，依題庫題幹及選項主題建立，非官方解析；所有內容需人工覆核。法規內容不提供未核實的門檻、期限及比率。",
+  "concepts": [
+    {
+      "concept_id": "repo",
+      "key_points": [
+        "附條件交易以債券等有價證券作為交易標的，約定一方於期限屆滿時按約定價格買回或賣回。",
+        "附買回（RP）：先賣出有價證券，約定未來買回；附賣回（RS）：先買入有價證券，約定未來賣回。",
+        "常見於短期資金調度，理解交易方向比死背名稱重要。"
+      ],
+      "common_confusions": [
+        "不要把 RP 與 RS 的交易方向顛倒。",
+        "題庫另有期間上限題，屬法規數字，需依考試適用版本確認。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-001"
+      ]
+    },
+    {
+      "concept_id": "convertible_bond",
+      "key_points": [
+        "可轉換公司債是附有轉換權的公司債，投資人可依發行條件在約定期間內轉換為普通股。",
+        "轉換價格可能依發行條件及約定機制調整，不代表發行後永遠固定。",
+        "轉換前具債權性質；轉換後成為股東，權利與風險隨之改變。"
+      ],
+      "common_confusions": [
+        "轉換價格不等於市場股價。",
+        "未轉換前仍是債權，不是普通股。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-002",
+        "high-115-02-investment-048"
+      ]
+    },
+    {
+      "concept_id": "risk_general",
+      "key_points": [
+        "投資風險常以報酬率的變異數、標準差或全距等統計量衡量。",
+        "β 係數衡量證券報酬對市場報酬變動的敏感度，偏向系統性風險。",
+        "算術平均數是集中趨勢的衡量，不是風險衡量指標。"
+      ],
+      "common_confusions": [
+        "報酬平均高低不等於風險大小。",
+        "總風險與市場相關風險要分開。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-003",
+        "high-115-02-investment-034",
+        "high-115-03-investment-021"
+      ]
+    },
+    {
+      "concept_id": "fund_types",
+      "key_points": [
+        "開放型基金可依申購、贖回機制調整基金規模，通常按基金淨值辦理申購或贖回。",
+        "封閉型基金受益憑證在市場交易，價格受淨值與市場供需影響，可能折價或溢價。",
+        "指數型基金以追蹤特定指數為目標，績效通常會受追蹤誤差與費用影響。",
+        "基金名稱中的保本訴求仍須看契約條件、保本範圍與信用風險，不宜直接假設毫無風險。"
+      ],
+      "common_confusions": [
+        "封閉型基金市場價格不必然等於淨值。",
+        "指數型基金追蹤指數，不代表保證獲利。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-004",
+        "high-115-02-investment-045",
+        "high-115-03-investment-002",
+        "high-115-03-investment-027"
+      ]
+    },
+    {
+      "concept_id": "sharpe_ratio",
+      "key_points": [
+        "夏普指數衡量每承擔一單位總風險所取得的超額報酬。"
+      ],
+      "formula": "夏普指數 =（投資組合報酬率 − 無風險利率）÷ 報酬率標準差",
+      "example": "題庫數值： (12% − 4%) ÷ 50% = 0.16。",
+      "common_confusions": [
+        "分母使用標準差（總風險），不是 β。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-005"
+      ]
+    },
+    {
+      "concept_id": "preferred_stock",
+      "key_points": [
+        "特別股的股利、清算受償順位及表決權等，依章程與發行條件決定。",
+        "無表決權特別股可在符合規範下協助公司籌資，並降低普通股股東表決權被稀釋的情形。",
+        "普通股股東通常享有股東會表決等一般股東權利；現金增資時的認股權仍須依相關規定及公司安排判斷。"
+      ],
+      "common_confusions": [
+        "特別股不是認購權證，也不是 ETF 或公司債。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-006",
+        "high-115-03-investment-006",
+        "high-115-03-investment-032",
+        "high-115-03-investment-037"
+      ]
+    },
+    {
+      "concept_id": "bond_duration",
+      "key_points": [
+        "存續期間衡量債券現金流量加權平均回收時間，也常用來估計債券價格對殖利率變動的敏感度。",
+        "修正存續期間常用於估計殖利率小幅變動時的價格百分比變動。"
+      ],
+      "formula": "價格百分比變動近似值 ≈ −修正存續期間 × 殖利率變動（以小數表示）",
+      "common_confusions": [
+        "殖利率上升，債券價格通常下跌；殖利率下降，債券價格通常上漲。",
+        "題目若給的是 Macaulay duration，須先確認是否要換算修正存續期間。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-008"
+      ]
+    },
+    {
+      "concept_id": "yield_curve_theory",
+      "key_points": [
+        "市場區隔理論認為不同期限債券市場可能各自受到供需影響，長短期利率不必然同步變動。",
+        "流動性偏好理論認為投資人通常偏好流動性較高的短期債券，長期債券可能需要期限溢酬。"
+      ],
+      "common_confusions": [
+        "不要把市場區隔理論與預期理論混為一談。",
+        "殖利率曲線形狀不只受單一因素影響。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-009"
+      ]
+    },
+    {
+      "concept_id": "bond_rating",
+      "key_points": [
+        "信用評等是對發行人或債務工具信用風險的相對評估，可作為投資人分析違約風險的參考。",
+        "評等較高通常代表信用風險相對較低，市場要求的信用風險溢酬可能較低。",
+        "評等不是保證，也不能取代投資人自行評估。"
+      ],
+      "common_confusions": [
+        "信用評等不是債券價格，也不是殖利率。",
+        "不同評等機構的符號與級距可能不同；題目若問特定機構，需看清楚機構名稱。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-010",
+        "high-115-02-investment-011",
+        "high-115-03-investment-031"
+      ]
+    },
+    {
+      "concept_id": "bond_general",
+      "key_points": [
+        "零息債券不定期支付票息，通常以折價發行或交易，到期按面額償還。",
+        "零息債券的存續期間通常等於剩餘到期期間。",
+        "因沒有中途票息再投資，零息債券沒有票息再投資風險，但仍有利率與價格波動風險。"
+      ],
+      "common_confusions": [
+        "沒有再投資風險，不代表沒有利率風險。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-012",
+        "high-115-03-investment-008",
+        "high-115-03-investment-009"
+      ]
+    },
+    {
+      "concept_id": "bond_yield_price",
+      "key_points": [
+        "債券價格與市場殖利率呈反向關係。",
+        "票面利率高於市場要求殖利率時，債券通常以溢價交易；票面利率低於市場殖利率時，通常以折價交易。",
+        "隨到期日接近，溢價債券價格通常趨近面額；折價債券價格通常也趨近面額（假設信用及市場條件不變）。"
+      ],
+      "common_confusions": [
+        "票面利率是債券契約條件；到期殖利率是依價格與現金流量計算的報酬率。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-013",
+        "high-115-03-investment-030",
+        "high-115-03-investment-033"
+      ]
+    },
+    {
+      "concept_id": "stock_general",
+      "key_points": [
+        "股價淨值比（P/B）= 每股市價 ÷ 每股淨值。",
+        "若題目給 book-to-market ratio，需留意它是每股淨值 ÷ 每股市價，與 P/B 互為倒數（在定義一致時）。"
+      ],
+      "formula": "每股市價 = 每股淨值 ÷（book-to-market ratio）",
+      "example": "每股淨值 20 元、book-to-market ratio 5 倍，市價 = 20 ÷ 5 = 4 元。",
+      "common_confusions": [
+        "先確認題目給的是 P/B 還是 book-to-market，兩者方向相反。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-014",
+        "high-115-02-investment-030",
+        "high-115-03-investment-003",
+        "high-115-03-investment-038"
+      ]
+    },
+    {
+      "concept_id": "beta_coefficient",
+      "key_points": [
+        "β 衡量證券報酬相對於市場組合報酬變動的敏感度。",
+        "β = 1：系統性風險敏感度約與市場相同；β 大於 1：通常比市場敏感；β 介於 0 與 1：通常較市場敏感度低。",
+        "β 不衡量個別公司的全部總風險。"
+      ],
+      "formula": "投資組合 β = 各資產權重 × 各資產 β 的加權總和",
+      "common_confusions": [
+        "β 高不代表總風險一定是另一股票的固定倍數。",
+        "β 為 0 不代表沒有任何風險。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-015",
+        "high-115-02-investment-033",
+        "high-115-02-investment-038",
+        "high-115-03-investment-019",
+        "high-115-03-investment-029",
+        "high-115-03-investment-042",
+        "high-115-03-investment-048",
+        "high-115-03-investment-049"
+      ]
+    },
+    {
+      "concept_id": "market_index",
+      "key_points": [
+        "初級市場是發行人發行新證券籌措資金的市場；次級市場是既有證券在投資人間流通交易的市場。"
+      ],
+      "common_confusions": [
+        "初級市場的資金流向發行人；次級市場交易通常不直接使發行人取得新資金。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-016",
+        "high-115-03-investment-010"
+      ]
+    },
+    {
+      "concept_id": "technical_indicators",
+      "key_points": [
+        "移動平均線以一段期間的價格平均值觀察趨勢。",
+        "RSI 常用來觀察價格變動的相對強弱；MACD 用於觀察不同指數移動平均線之間的關係。",
+        "技術指標是輔助分析工具，可能落後價格，也可能出現訊號失真。"
+      ],
+      "common_confusions": [
+        "單一指標訊號不等於必然的買賣結果。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-022",
+        "high-115-02-investment-023",
+        "high-115-03-investment-012",
+        "high-115-03-investment-013",
+        "high-115-03-investment-023",
+        "high-115-03-investment-035"
+      ]
+    },
+    {
+      "concept_id": "chart_patterns",
+      "key_points": [
+        "道氏理論以市場趨勢及不同級別趨勢的確認作為分析核心。",
+        "型態分析透過價格圖形辨識可能的趨勢延續或反轉訊號。"
+      ],
+      "common_confusions": [
+        "技術分析訊號通常不保證未來價格方向。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-017",
+        "high-115-02-investment-019",
+        "high-115-02-investment-021",
+        "high-115-03-investment-011"
+      ]
+    },
+    {
+      "concept_id": "options",
+      "key_points": [
+        "買權（Call）賦予持有人在約定條件下買進標的的權利；賣權（Put）賦予持有人賣出標的的權利。",
+        "選擇權買方支付權利金取得權利，賣方收取權利金並承擔履約義務。",
+        "其他條件相同時，標的價格波動度提高通常會增加買權與賣權的時間價值。"
+      ],
+      "common_confusions": [
+        "買權不是認股權證的同義詞；權證是發行的有價證券，仍需看其條款。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-investment-046",
+        "high-115-02-investment-049",
+        "high-115-02-investment-050",
+        "high-115-03-investment-025",
+        "high-115-03-investment-045"
+      ]
+    },
+    {
+      "concept_id": "portfolio_allocation",
+      "key_points": [
+        "資產配置是依投資目標、投資期間與風險承受度分配不同資產。",
+        "分散投資可降低部分非系統性風險，但無法完全消除市場系統性風險。",
+        "投資組合 β 可依各資產權重加權計算。"
+      ],
+      "formula": "投資組合 β = Σ（資產權重 × 個別資產 β）",
+      "common_confusions": [
+        "增加資產種類不代表所有風險都會消失。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": []
+    },
+    {
+      "concept_id": "financial_ratios",
+      "key_points": [
+        "流動比率 = 流動資產 ÷ 流動負債。",
+        "速動比率以較具即時變現能力的資產衡量短期償債能力。",
+        "存貨週轉率常以銷貨成本除以平均存貨計算。",
+        "股東權益報酬率（ROE）可用杜邦分析拆解為淨利率、總資產週轉率與權益乘數。"
+      ],
+      "formula": "ROE = 淨利率 × 總資產週轉率 × 權益乘數",
+      "common_confusions": [
+        "比率高低需搭配產業、期間及會計政策比較，不能只看單一數字。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-012",
+        "high-115-02-financial_analysis-015",
+        "high-115-02-financial_analysis-016",
+        "high-115-02-financial_analysis-019",
+        "high-115-02-financial_analysis-028",
+        "high-115-02-financial_analysis-040",
+        "high-115-02-financial_analysis-041",
+        "high-115-03-financial_analysis-015",
+        "high-115-03-financial_analysis-016",
+        "high-115-03-financial_analysis-017",
+        "high-115-03-financial_analysis-033",
+        "high-115-03-financial_analysis-040",
+        "high-115-03-financial_analysis-041",
+        "high-115-03-financial_analysis-050"
+      ]
+    },
+    {
+      "concept_id": "depreciation",
+      "key_points": [
+        "折舊是將可折舊金額在資產耐用年限內有系統地分攤。",
+        "可折舊金額通常為成本減除殘值。",
+        "直線法在耐用年限及殘值估計不變時，每期折舊費用相同。"
+      ],
+      "formula": "直線法年折舊費用 =（成本 − 殘值）÷ 耐用年限",
+      "common_confusions": [
+        "土地通常不因使用而折舊；需依資產性質判斷。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-010",
+        "high-115-02-financial_analysis-011",
+        "high-115-02-financial_analysis-037",
+        "high-115-02-financial_analysis-045",
+        "high-115-03-financial_analysis-010",
+        "high-115-03-financial_analysis-012",
+        "high-115-03-financial_analysis-013",
+        "high-115-03-financial_analysis-022",
+        "high-115-03-financial_analysis-039"
+      ]
+    },
+    {
+      "concept_id": "goodwill",
+      "key_points": [
+        "企業合併取得控制時，收購方依適用會計準則辨認可辨認資產、負債及商譽。",
+        "商譽反映合併成本超過取得可辨認淨資產公允價值份額的部分（依適用準則及衡量方式）。",
+        "商譽通常須進行減損測試，不以一般固定年限攤銷。"
+      ],
+      "common_confusions": [
+        "商譽不是可單獨辨認的普通無形資產。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-008",
+        "high-115-02-financial_analysis-009",
+        "high-115-02-financial_analysis-029",
+        "high-115-02-financial_analysis-032",
+        "high-115-02-financial_analysis-049",
+        "high-115-03-financial_analysis-014"
+      ]
+    },
+    {
+      "concept_id": "impairment",
+      "key_points": [
+        "資產帳面金額若高於可回收金額，可能須認列減損損失。",
+        "可回收金額的判斷依適用準則，通常涉及公允價值減處分成本與使用價值的比較。"
+      ],
+      "common_confusions": [
+        "減損是帳面金額與可回收金額的比較，不是單純看市場價格下跌。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-033",
+        "high-115-03-financial_analysis-011"
+      ]
+    },
+    {
+      "concept_id": "fair_value",
+      "key_points": [
+        "公允價值衡量著重衡量日市場參與者在有秩序交易中的價格。",
+        "金融資產分類及後續衡量方式會影響評價變動列入損益或其他綜合損益的處理。"
+      ],
+      "common_confusions": [
+        "其他綜合損益（OCI）不等同於營業收入。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-013",
+        "high-115-02-financial_analysis-018",
+        "high-115-02-financial_analysis-031",
+        "high-115-03-financial_analysis-019",
+        "high-115-03-financial_analysis-044"
+      ]
+    },
+    {
+      "concept_id": "consolidation",
+      "key_points": [
+        "合併財務報表將母公司及其控制的子公司視為單一經濟個體呈現。",
+        "編製時須依準則處理集團內部往來、交易及未實現損益等項目。"
+      ],
+      "common_confusions": [
+        "合併報表不是將母子公司報表直接相加而不作調整。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-007",
+        "high-115-02-financial_analysis-050",
+        "high-115-03-financial_analysis-032"
+      ]
+    },
+    {
+      "concept_id": "cash_flow",
+      "key_points": [
+        "現金流量表將現金流量分為營業活動、投資活動及籌資活動。",
+        "營業活動反映主要營業產生的現金流量；投資活動涉及長期資產及投資；籌資活動涉及權益與借款。"
+      ],
+      "common_confusions": [
+        "收入或費用的認列時點不一定等於現金收付時點。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-005",
+        "high-115-02-financial_analysis-017",
+        "high-115-03-financial_analysis-007",
+        "high-115-03-financial_analysis-008",
+        "high-115-03-financial_analysis-027",
+        "high-115-03-financial_analysis-035",
+        "high-115-03-financial_analysis-036"
+      ]
+    },
+    {
+      "concept_id": "capital_budgeting",
+      "key_points": [
+        "淨現值（NPV）是投資案未來現金流量折現值減初始投資。",
+        "在一般互斥或獨立投資案評估中，NPV 大於零通常表示投資案可創造超過資金成本的價值。",
+        "內部報酬率（IRR）是使 NPV 等於零的折現率。"
+      ],
+      "formula": "NPV = Σ［第 t 期淨現金流量 ÷ (1 + 折現率)^t］− 初始投資",
+      "common_confusions": [
+        "IRR 與資金成本比較；不要把 IRR 當成會計報酬率。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-027",
+        "high-115-02-financial_analysis-048",
+        "high-115-03-financial_analysis-028",
+        "high-115-03-financial_analysis-049"
+      ]
+    },
+    {
+      "concept_id": "cost_of_capital",
+      "key_points": [
+        "資金成本反映企業取得資金所要求的報酬，是投資評估及企業價值分析的重要折現基礎。",
+        "加權平均資金成本（WACC）依各類資金比重加權，負債成本通常需考量利息稅盾。",
+        "經濟附加價值（EVA）可理解為稅後營業利益扣除投入資本的資金成本。"
+      ],
+      "formula": "EVA = 稅後淨營業利益 − 投入資本 × 加權平均資金成本",
+      "common_confusions": [
+        "資金成本不是單純的銀行借款利率；企業可能同時使用負債與權益資金。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-03-financial_analysis-029",
+        "high-115-03-financial_analysis-030"
+      ]
+    },
+    {
+      "concept_id": "liquidity_risk",
+      "key_points": [
+        "流動性風險是資產無法及時以合理價格出售，或必須大幅折價才能出售的風險。",
+        "市場流動性不足時，買賣價差可能擴大，成交也可能變得困難。"
+      ],
+      "common_confusions": [
+        "流動性風險與借款人無法還款的信用風險不同。"
+      ],
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-03-financial_analysis-023"
+      ]
+    },
+    {
+      "concept_id": "company_law_meetings",
+      "key_points": [
+        "股東會召集、決議及通知程序須依公司法與公司章程辦理。",
+        "股東會出席數不足時的假決議及後續程序涉及法定通知與再召集要求。"
+      ],
+      "common_confusions": [
+        "涉及通知期限、出席門檻或決議比例時，必須核對考試適用法規版本。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-001",
+        "high-115-02-securities_law-002",
+        "high-115-02-securities_law-006",
+        "high-115-02-securities_law-007",
+        "high-115-02-securities_law-025",
+        "high-115-03-securities_law-001",
+        "high-115-03-securities_law-003",
+        "high-115-03-securities_law-036"
+      ]
+    },
+    {
+      "concept_id": "insider_trading",
+      "key_points": [
+        "內線交易規範旨在防止特定身分或取得重大未公開資訊者，利用資訊不對稱進行不公平交易。",
+        "判斷題目時須辨認資訊是否重大、是否公開、行為人身分及交易行為等要件。"
+      ],
+      "common_confusions": [
+        "持有公司股票本身不等於內線交易；仍須檢視法定構成要件。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-011",
+        "high-115-03-securities_law-012",
+        "high-115-03-securities_law-040"
+      ]
+    },
+    {
+      "concept_id": "public_offering",
+      "key_points": [
+        "有價證券募集、發行及私募須依證券法令及主管機關規範辦理。",
+        "公開說明書等資訊揭露文件的目的，在使投資人取得重要資訊並評估投資風險。",
+        "私募與公開募集在對象、程序及轉讓限制等方面可能不同。"
+      ],
+      "common_confusions": [
+        "公開募集與私募不可混為一談；涉及人數上限及程序期限時須核對最新法規。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-003",
+        "high-115-02-securities_law-005",
+        "high-115-02-securities_law-016",
+        "high-115-03-securities_law-014",
+        "high-115-03-securities_law-023",
+        "high-115-03-securities_law-025",
+        "high-115-03-securities_law-028"
+      ]
+    },
+    {
+      "concept_id": "listing_rules",
+      "key_points": [
+        "上市、上櫃及興櫃是不同市場及制度安排，申請條件、審查程序與交易規則不完全相同。",
+        "承銷制度可能涉及公開申購、競價拍賣或詢價圈購等方式，應依發行案件及規範辨認。"
+      ],
+      "common_confusions": [
+        "上市與上櫃不是同一個審查程序；特定產業或公司類型可能有額外要求。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-004",
+        "high-115-02-securities_law-010",
+        "high-115-02-securities_law-015",
+        "high-115-02-securities_law-018",
+        "high-115-02-securities_law-022",
+        "high-115-02-securities_law-023",
+        "high-115-02-securities_law-027",
+        "high-115-02-securities_law-029",
+        "high-115-02-securities_law-030",
+        "high-115-02-securities_law-031",
+        "high-115-02-securities_law-034",
+        "high-115-02-securities_law-040",
+        "high-115-02-securities_law-042",
+        "high-115-02-securities_law-043",
+        "high-115-02-securities_law-047",
+        "high-115-02-securities_law-050",
+        "high-115-03-securities_law-006",
+        "high-115-03-securities_law-011",
+        "high-115-03-securities_law-031",
+        "high-115-03-securities_law-032",
+        "high-115-03-securities_law-037",
+        "high-115-03-securities_law-039",
+        "high-115-03-securities_law-041"
+      ]
+    },
+    {
+      "concept_id": "securities_firm",
+      "key_points": [
+        "證券商業務類型包括經紀、自營及承銷等，須依核准業務範圍經營。",
+        "經紀業務主要為客戶辦理交易；自營業務以證券商自有資金交易；承銷業務涉及有價證券募集與發行。",
+        "證券商內部控制、利益衝突管理及人員資格是重要監理面向。"
+      ],
+      "common_confusions": [
+        "自營與經紀應區分交易是為自己或代客進行。",
+        "涉及資本額、淨值、比率或期限的規定需核對最新法規。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-013",
+        "high-115-02-securities_law-017",
+        "high-115-02-securities_law-021",
+        "high-115-02-securities_law-026",
+        "high-115-02-securities_law-032",
+        "high-115-02-securities_law-036",
+        "high-115-02-securities_law-038",
+        "high-115-02-securities_law-048",
+        "high-115-03-securities_law-008",
+        "high-115-03-securities_law-009",
+        "high-115-03-securities_law-015",
+        "high-115-03-securities_law-016",
+        "high-115-03-securities_law-017",
+        "high-115-03-securities_law-026",
+        "high-115-03-securities_law-033",
+        "high-115-03-securities_law-043",
+        "high-115-03-securities_law-044",
+        "high-115-03-securities_law-047"
+      ]
+    },
+    {
+      "concept_id": "margin_trading",
+      "key_points": [
+        "融資融券屬信用交易，投資人透過證券商取得融資買進或融券賣出的交易安排。",
+        "信用交易會放大投資損益，也可能因擔保維持率不足而面臨追繳或處分風險。",
+        "資券相抵等交易機制須依交易規則及契約條件辦理。"
+      ],
+      "common_confusions": [
+        "融資是借款買進；融券是借入證券賣出。",
+        "涉及維持率、額度及可融資融券標的時，須核對最新規定。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-03-securities_law-021",
+        "high-115-03-securities_law-048"
+      ]
+    },
+    {
+      "concept_id": "investment_trust",
+      "key_points": [
+        "證券投資信託事業主要募集基金並依基金契約投資運用；投資顧問事業提供投資分析或顧問服務。",
+        "全權委託投資是依契約授權業者在約定範圍內代客戶作投資決策，資產保管與投資管理應依規範分工。",
+        "境外基金在臺募集銷售涉及總代理人及相關監理安排。"
+      ],
+      "common_confusions": [
+        "投信、投顧、基金保管機構及總代理人角色不同。",
+        "資格門檻、審閱期間及募集金額屬法規細節，需核對最新版本。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-019",
+        "high-115-02-securities_law-020",
+        "high-115-02-securities_law-024",
+        "high-115-03-securities_law-019",
+        "high-115-03-securities_law-022",
+        "high-115-03-securities_law-049"
+      ]
+    },
+    {
+      "concept_id": "trading_rules",
+      "key_points": [
+        "集中市場交易制度包含申報價格、交易單位、撮合方式及特殊處置措施等規則。",
+        "櫃檯買賣市場與集中交易市場的制度及商品範圍可能不同。",
+        "外幣計價國際債券及黃金現貨等商品另有其交易與報價規範。"
+      ],
+      "common_confusions": [
+        "市場別、商品別與交易時段需分開辨認。",
+        "價格單位、交易時間及撮合間隔等數字需以考試適用版本核對。"
+      ],
+      "legal_review_required": true,
+      "content_status": "ai_draft",
+      "review_status": "needs_review",
+      "source_question_ids": [
+        "high-115-02-securities_law-037",
+        "high-115-02-securities_law-041",
+        "high-115-02-securities_law-044",
+        "high-115-02-securities_law-045",
+        "high-115-03-securities_law-010",
+        "high-115-03-securities_law-042",
+        "high-115-03-securities_law-045",
+        "high-115-03-securities_law-046"
+      ]
+    }
+  ]
+}
