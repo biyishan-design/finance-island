@@ -37,6 +37,7 @@ h1 .accent{color:#78906F}
 .footer{display:flex;justify-content:space-between;align-items:center;margin-top:22px;font-size:13px;color:#948675;position:relative;z-index:1}
 .footer strong{letter-spacing:1.5px;color:#829477}
 @media(max-width:700px){body{padding:0}.poster{width:100%;min-height:0;border-radius:0;padding:28px 22px}h1{font-size:39px}.lead{font-size:17px}.hero{height:auto;padding:18px}.hero-copy b{font-size:20px}.hero-copy span{font-size:14px}.hero-art{width:125px;height:125px}.section-title{font-size:20px}.cards{grid-template-columns:1fr}.card{min-height:0}.card h3{font-size:18px}.card p{font-size:15px}}
+ .mascot-hero{width:180px;height:180px;object-fit:contain;display:block;margin:8px auto 0;filter:drop-shadow(0 8px 8px rgba(112,126,95,.12))}
 </style>
 </head>
 <body>
@@ -46,22 +47,7 @@ h1 .accent{color:#78906F}
   <p class="lead">先別急著買！持有很多檔資產，不代表風險一定分散。</p>
   <section class="hero">
     <div class="hero-copy"><b>關鍵不是「有幾檔」</b><span>而是這一籃子裡裝了什麼、<br>各自占多少，以及它們是否太相似。</span></div>
-    <svg class="hero-art" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="戴著鼠尾草綠花帽、從藤編籃子探出頭的小貓">
-      <ellipse cx="122" cy="157" rx="94" ry="11" fill="#D8DCCB"/>
-      <path d="M43 91 Q121 103 198 91 L184 145 Q122 160 57 145Z" fill="#C79F70" stroke="#9D7958" stroke-width="3"/>
-      <path d="M43 91 Q121 104 198 91" fill="none" stroke="#9D7958" stroke-width="5" stroke-linecap="round"/>
-      <path d="M68 97 L77 145 M98 100 L101 152 M130 101 L130 153 M161 98 L153 148" stroke="#EBD4B3" stroke-width="5" stroke-linecap="round"/>
-      <path d="M74 84 Q64 66 75 49 L94 62 Q105 47 122 49 L139 61 Q155 52 171 68 L165 91Z" fill="#FFF7E8" stroke="#C9B28C" stroke-width="3"/>
-      <path d="M79 59 Q72 26 109 19 Q146 13 164 43 L155 65 Q122 48 87 72Z" fill="#A8B99A" stroke="#71866A" stroke-width="3"/>
-      <path d="M129 24 C119 10 108 20 116 31 C102 35 111 48 123 41 C130 54 143 44 136 34 C149 27 139 14 129 24Z" fill="#F2B88F" stroke="#B98968" stroke-width="2"/>
-      <path d="M88 80 Q84 47 120 43 Q157 46 157 83 L151 112 Q122 128 93 111Z" fill="#FFFDF5" stroke="#DCCFB8" stroke-width="3"/>
-      <path d="M91 65 L92 47 Q95 39 105 52 L111 61 M139 60 L150 48 Q158 44 157 61" fill="#FFFDF5" stroke="#DCCFB8" stroke-width="3" stroke-linejoin="round"/>
-      <circle cx="108" cy="83" r="4" fill="#51483F"/><circle cx="137" cy="83" r="4" fill="#51483F"/>
-      <ellipse cx="99" cy="95" rx="7" ry="4" fill="#F2B88F"/><ellipse cx="146" cy="95" rx="7" ry="4" fill="#F2B88F"/>
-      <path d="M119 91 L123 95 L127 91 M123 95 Q118 102 113 98 M123 95 Q128 102 133 98" fill="none" stroke="#8B7563" stroke-width="2" stroke-linecap="round"/>
-      <path d="M93 113 Q81 120 83 133 M149 113 Q164 120 165 133" fill="none" stroke="#FFFDF5" stroke-width="12" stroke-linecap="round"/>
-      <path d="M86 133 Q97 141 109 135 M140 135 Q153 141 163 132" fill="none" stroke="#DCCFB8" stroke-width="3" stroke-linecap="round"/>
-    </svg>
+    <img class="hero-art mascot-hero" src="../mascot/bloom-cat-head.svg" alt="FINANCE BLOOM 貓咪吉祥物" />
   </section>
   <h2 class="section-title">挑 ETF 前，先檢查這 4 件事</h2>
   <section class="cards">
@@ -75,7 +61,7 @@ h1 .accent{color:#78906F}
 </main>
 <style>
 .bloom-card-mascot{position:fixed;right:18px;bottom:16px;z-index:99;display:flex;align-items:flex-end;gap:8px}.bloom-card-mascot button{width:58px;height:58px;border:0;border-radius:0;background:transparent;padding:0;cursor:pointer;box-shadow:none}.bloom-card-mascot svg{width:100%;height:100%}.bloom-card-mascot span{display:none;max-width:190px;background:#fffdf7;border:1px solid #e6ddc9;border-radius:14px 14px 3px 14px;padding:9px 12px;font-size:12px;color:#665541;box-shadow:0 4px 14px #59634b18}.bloom-card-mascot span.show{display:block}@media(max-width:600px){.bloom-card-mascot{right:10px;bottom:10px}.bloom-card-mascot button{width:54px;height:54px}}
-</style><div class="bloom-card-mascot"><span id="bloom-card-speech" aria-live="polite">喵～一起來學金融吧！</span><button id="bloom-card-cat" aria-label="點擊小貓聽它說話"><svg viewBox="0 0 100 100" role="img" aria-label="簡單可愛的貓咪頭像"><path d="M14 42 12 15Q12 8 20 13L39 29Q50 25 61 29L80 13Q88 8 88 16L86 43Q91 53 87 68Q80 89 50 91Q20 89 13 68Q9 53 14 42Z" fill="#fff8e9" stroke="#b99a7b" stroke-width="3.5" stroke-linejoin="round"/><path d="M23 23 37 34M77 23 63 34" stroke="#e8c6a5" stroke-width="3" stroke-linecap="round"/><ellipse cx="36" cy="57" rx="3.5" ry="4.5" fill="#594638"/><ellipse cx="64" cy="57" rx="3.5" ry="4.5" fill="#594638"/><path d="M46 66Q50 69 54 66M50 69Q46 76 40 72M50 69Q54 76 60 72" fill="none" stroke="#8b7563" stroke-width="2.5" stroke-linecap="round"/></svg></button></div><script>
+</style><div class="bloom-card-mascot"><span id="bloom-card-speech" aria-live="polite">喵～一起來學金融吧！</span><button id="bloom-card-cat" aria-label="點擊小貓聽它說話"><img src="../mascot/bloom-cat-head.svg" alt="FINANCE BLOOM 貓咪吉祥物" /></button></div><script>
 (()=>{const b=document.getElementById("bloom-card-cat"),s=document.getElementById("bloom-card-speech");if(!b||!s)return;const lines=["喵～先認識 ETF 的分類吧！","記得看投資標的，不要只看名稱喵！","慢慢讀，搞懂一個觀念就很棒喵！"];let i=0;b.addEventListener("click",()=>{s.textContent=lines[i++%lines.length];s.classList.add("show");});})();
 </script></body>
 </html>
