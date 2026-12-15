@@ -185,12 +185,14 @@ function renderConceptSummary(page = 0) {
         <div class="concept-pagination">
           <button class="secondary-button" id="prev-page" ${safePage === 0 ? "disabled" : ""}>上一頁</button>
           <span>第 ${safePage + 1} / ${pageCount} 頁</span>
+          <button class="secondary-button" id="print-page">列印／存成 PDF</button>
           <button class="primary-button" id="next-page" ${safePage >= pageCount - 1 ? "disabled" : ""}>下一頁</button>
         </div>
       </section>
       <p class="concept-disclaimer">觀念內容為 AI 輔助草稿，尚待人工覆核；未整理的考點會標示待整理。法規門檻、期限及比率請以考試適用版本核對。</p>
     </main>`;
-  document.querySelector("#back-result").addEventListener("click", finishQuiz);
+  document.querySelector("#back-result").addEventListener("click", renderHome);
+  document.querySelector("#print-page").addEventListener("click", () => window.print());
   document.querySelector("#prev-page").addEventListener("click", () => renderConceptSummary(safePage - 1));
   document.querySelector("#next-page").addEventListener("click", () => renderConceptSummary(safePage + 1));
 }
