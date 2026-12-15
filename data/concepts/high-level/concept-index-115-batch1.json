@@ -1,15 +1,14 @@
 {
-  "schema_version": "1.0.0",
-  "notice": "此清單為由題目文字與既有章節分類推估的考點索引，需人工覆核；尚非完整觀念教材。",
-  "concept_count": 71,
+  "schema_version": "1.0.1",
+  "notice": "AI 建議考點索引，尚待人工覆核；概念標題與題目關聯為整理用途。",
+  "concept_count": 66,
   "concepts": [
     {
       "concept_id": "repo",
       "subject_id": "investment",
       "title": "附條件交易（RP／RS）",
       "source_question_ids": [
-        "high-115-02-investment-001",
-        "high-115-03-securities_law-043"
+        "high-115-02-investment-001"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -31,7 +30,8 @@
       "title": "投資風險與報酬",
       "source_question_ids": [
         "high-115-02-investment-003",
-        "high-115-02-investment-034"
+        "high-115-02-investment-034",
+        "high-115-03-investment-021"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -67,7 +67,7 @@
         "high-115-02-investment-006",
         "high-115-03-investment-006",
         "high-115-03-investment-032",
-        "high-115-03-financial_analysis-047"
+        "high-115-03-investment-037"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -81,6 +81,7 @@
         "high-115-02-investment-039",
         "high-115-02-investment-040",
         "high-115-03-investment-005",
+        "high-115-03-investment-007",
         "high-115-03-investment-024",
         "high-115-03-investment-028",
         "high-115-03-investment-044"
@@ -93,11 +94,7 @@
       "subject_id": "investment",
       "title": "債券存續期間與價格敏感度",
       "source_question_ids": [
-        "high-115-02-investment-008",
-        "high-115-02-securities_law-006",
-        "high-115-03-investment-045",
-        "high-115-03-securities_law-013",
-        "high-115-03-securities_law-042"
+        "high-115-02-investment-008"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -119,10 +116,7 @@
       "source_question_ids": [
         "high-115-02-investment-010",
         "high-115-02-investment-011",
-        "high-115-02-securities_law-032",
-        "high-115-03-investment-007",
-        "high-115-03-investment-031",
-        "high-115-03-securities_law-033"
+        "high-115-03-investment-031"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -133,7 +127,8 @@
       "title": "債券基本觀念",
       "source_question_ids": [
         "high-115-02-investment-012",
-        "high-115-03-investment-008"
+        "high-115-03-investment-008",
+        "high-115-03-investment-009"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -155,7 +150,10 @@
       "subject_id": "investment",
       "title": "股票評價與股利",
       "source_question_ids": [
-        "high-115-02-investment-014"
+        "high-115-02-investment-014",
+        "high-115-02-investment-030",
+        "high-115-03-investment-003",
+        "high-115-03-investment-038"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -234,6 +232,7 @@
       "title": "資產配置與投資策略",
       "source_question_ids": [
         "high-115-02-investment-024",
+        "high-115-02-investment-032",
         "high-115-02-investment-044"
       ],
       "classification_status": "ai_suggested",
@@ -252,21 +251,13 @@
       "review_status": "needs_review"
     },
     {
-      "concept_id": "financial_ratios",
+      "concept_id": "fundamental_analysis",
       "subject_id": "investment",
-      "title": "財務比率分析",
+      "title": "基本面分析",
       "source_question_ids": [
         "high-115-02-investment-026",
         "high-115-02-investment-027",
-        "high-115-02-financial_analysis-012",
-        "high-115-02-financial_analysis-015",
-        "high-115-02-financial_analysis-016",
-        "high-115-02-financial_analysis-028",
-        "high-115-02-financial_analysis-040",
-        "high-115-03-financial_analysis-015",
-        "high-115-03-financial_analysis-016",
-        "high-115-03-financial_analysis-033",
-        "high-115-03-financial_analysis-041"
+        "high-115-03-investment-016"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -278,29 +269,9 @@
       "source_question_ids": [
         "high-115-02-investment-028",
         "high-115-02-investment-029",
-        "high-115-02-financial_analysis-020",
         "high-115-03-investment-018",
         "high-115-03-investment-036",
-        "high-115-03-investment-038",
         "high-115-03-investment-050"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
-      "concept_id": "stock_return",
-      "subject_id": "investment",
-      "title": "股票報酬與股利",
-      "source_question_ids": [
-        "high-115-02-investment-030",
-        "high-115-02-financial_analysis-005",
-        "high-115-02-financial_analysis-036",
-        "high-115-03-investment-003",
-        "high-115-03-investment-037",
-        "high-115-03-financial_analysis-036",
-        "high-115-03-financial_analysis-045",
-        "high-115-03-financial_analysis-046",
-        "high-115-03-financial_analysis-050"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -318,22 +289,13 @@
       "review_status": "needs_review"
     },
     {
-      "concept_id": "risk_measurement",
-      "subject_id": "investment",
-      "title": "投資風險衡量",
-      "source_question_ids": [
-        "high-115-02-investment-032"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
       "concept_id": "asset_pricing_models",
       "subject_id": "investment",
       "title": "資產定價模型",
       "source_question_ids": [
         "high-115-02-investment-035",
-        "high-115-02-investment-037"
+        "high-115-02-investment-037",
+        "high-115-03-investment-040"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -367,10 +329,7 @@
       "title": "ETF 與 ETN",
       "source_question_ids": [
         "high-115-02-investment-042",
-        "high-115-02-securities_law-047",
-        "high-115-03-investment-026",
-        "high-115-03-securities_law-018",
-        "high-115-03-securities_law-035"
+        "high-115-03-investment-026"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -383,11 +342,8 @@
         "high-115-02-investment-046",
         "high-115-02-investment-049",
         "high-115-02-investment-050",
-        "high-115-02-financial_analysis-025",
         "high-115-03-investment-025",
-        "high-115-03-financial_analysis-002",
-        "high-115-03-financial_analysis-025",
-        "high-115-03-securities_law-034"
+        "high-115-03-investment-045"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -398,23 +354,44 @@
       "title": "衍生性金融商品",
       "source_question_ids": [
         "high-115-02-investment-047",
-        "high-115-03-investment-043"
+        "high-115-02-financial_analysis-025",
+        "high-115-03-investment-043",
+        "high-115-03-financial_analysis-025"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
     },
     {
-      "concept_id": "financial_statements",
+      "concept_id": "accounting_general",
       "subject_id": "financial_analysis",
-      "title": "財務報表認列與表達",
+      "title": "財務報表與會計處理",
       "source_question_ids": [
         "high-115-02-financial_analysis-001",
+        "high-115-02-financial_analysis-003",
         "high-115-02-financial_analysis-004",
         "high-115-02-financial_analysis-021",
-        "high-115-02-financial_analysis-030",
-        "high-115-02-financial_analysis-034",
+        "high-115-02-financial_analysis-036",
+        "high-115-02-financial_analysis-038",
+        "high-115-02-financial_analysis-039",
+        "high-115-02-financial_analysis-042",
+        "high-115-02-financial_analysis-044",
+        "high-115-02-financial_analysis-046",
         "high-115-03-financial_analysis-001",
-        "high-115-03-financial_analysis-004"
+        "high-115-03-financial_analysis-002",
+        "high-115-03-financial_analysis-003",
+        "high-115-03-financial_analysis-004",
+        "high-115-03-financial_analysis-006",
+        "high-115-03-financial_analysis-018",
+        "high-115-03-financial_analysis-020",
+        "high-115-03-financial_analysis-021",
+        "high-115-03-financial_analysis-024",
+        "high-115-03-financial_analysis-031",
+        "high-115-03-financial_analysis-037",
+        "high-115-03-financial_analysis-038",
+        "high-115-03-financial_analysis-045",
+        "high-115-03-financial_analysis-046",
+        "high-115-03-financial_analysis-047",
+        "high-115-03-financial_analysis-048"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -431,23 +408,17 @@
       "review_status": "needs_review"
     },
     {
-      "concept_id": "accounting_general",
+      "concept_id": "cash_flow",
       "subject_id": "financial_analysis",
-      "title": "財務報表與會計處理",
+      "title": "現金流量表",
       "source_question_ids": [
-        "high-115-02-financial_analysis-003",
-        "high-115-02-financial_analysis-038",
-        "high-115-02-financial_analysis-039",
-        "high-115-02-financial_analysis-042",
-        "high-115-02-financial_analysis-044",
-        "high-115-02-financial_analysis-046",
-        "high-115-03-financial_analysis-003",
-        "high-115-03-financial_analysis-006",
-        "high-115-03-financial_analysis-018",
-        "high-115-03-financial_analysis-020",
-        "high-115-03-financial_analysis-021",
-        "high-115-03-financial_analysis-024",
-        "high-115-03-financial_analysis-031"
+        "high-115-02-financial_analysis-005",
+        "high-115-02-financial_analysis-017",
+        "high-115-03-financial_analysis-007",
+        "high-115-03-financial_analysis-008",
+        "high-115-03-financial_analysis-027",
+        "high-115-03-financial_analysis-035",
+        "high-115-03-financial_analysis-036"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -458,6 +429,7 @@
       "title": "資產負債表",
       "source_question_ids": [
         "high-115-02-financial_analysis-006",
+        "high-115-02-financial_analysis-020",
         "high-115-02-financial_analysis-043",
         "high-115-03-financial_analysis-005",
         "high-115-03-financial_analysis-042"
@@ -472,7 +444,6 @@
       "source_question_ids": [
         "high-115-02-financial_analysis-007",
         "high-115-02-financial_analysis-050",
-        "high-115-02-securities_law-016",
         "high-115-03-financial_analysis-032"
       ],
       "classification_status": "ai_suggested",
@@ -512,6 +483,29 @@
       "review_status": "needs_review"
     },
     {
+      "concept_id": "financial_ratios",
+      "subject_id": "financial_analysis",
+      "title": "財務比率分析",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-012",
+        "high-115-02-financial_analysis-015",
+        "high-115-02-financial_analysis-016",
+        "high-115-02-financial_analysis-019",
+        "high-115-02-financial_analysis-028",
+        "high-115-02-financial_analysis-040",
+        "high-115-02-financial_analysis-041",
+        "high-115-03-financial_analysis-015",
+        "high-115-03-financial_analysis-016",
+        "high-115-03-financial_analysis-017",
+        "high-115-03-financial_analysis-033",
+        "high-115-03-financial_analysis-040",
+        "high-115-03-financial_analysis-041",
+        "high-115-03-financial_analysis-050"
+      ],
+      "classification_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
       "concept_id": "fair_value",
       "subject_id": "financial_analysis",
       "title": "公允價值衡量與其他綜合損益",
@@ -531,38 +525,9 @@
       "title": "綜合損益表",
       "source_question_ids": [
         "high-115-02-financial_analysis-014",
-        "high-115-02-financial_analysis-019",
-        "high-115-02-financial_analysis-041",
-        "high-115-03-financial_analysis-009",
-        "high-115-03-financial_analysis-040"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
-      "concept_id": "cash_flow",
-      "subject_id": "financial_analysis",
-      "title": "現金流量表",
-      "source_question_ids": [
-        "high-115-02-financial_analysis-017",
+        "high-115-02-financial_analysis-034",
         "high-115-02-financial_analysis-035",
-        "high-115-02-financial_analysis-047",
-        "high-115-03-financial_analysis-007",
-        "high-115-03-financial_analysis-008",
-        "high-115-03-financial_analysis-027",
-        "high-115-03-financial_analysis-035"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
-      "concept_id": "portfolio_allocation",
-      "subject_id": "financial_analysis",
-      "title": "投資組合與資產配置",
-      "source_question_ids": [
-        "high-115-02-financial_analysis-022",
-        "high-115-03-investment-040",
-        "high-115-03-securities_law-019"
+        "high-115-03-financial_analysis-009"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -572,6 +537,7 @@
       "subject_id": "financial_analysis",
       "title": "獲利能力分析",
       "source_question_ids": [
+        "high-115-02-financial_analysis-022",
         "high-115-02-financial_analysis-023",
         "high-115-03-financial_analysis-043"
       ],
@@ -583,7 +549,8 @@
       "subject_id": "financial_analysis",
       "title": "財務預測與企業評價",
       "source_question_ids": [
-        "high-115-02-financial_analysis-024"
+        "high-115-02-financial_analysis-024",
+        "high-115-02-financial_analysis-047"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -597,6 +564,16 @@
         "high-115-02-financial_analysis-048",
         "high-115-03-financial_analysis-028",
         "high-115-03-financial_analysis-049"
+      ],
+      "classification_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "financial_statement_analysis",
+      "subject_id": "financial_analysis",
+      "title": "財務報表分析",
+      "source_question_ids": [
+        "high-115-02-financial_analysis-030"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -619,6 +596,7 @@
       "source_question_ids": [
         "high-115-02-securities_law-001",
         "high-115-02-securities_law-002",
+        "high-115-02-securities_law-006",
         "high-115-02-securities_law-007",
         "high-115-02-securities_law-025",
         "high-115-03-securities_law-001",
@@ -635,6 +613,9 @@
       "source_question_ids": [
         "high-115-02-securities_law-003",
         "high-115-02-securities_law-005",
+        "high-115-02-securities_law-016",
+        "high-115-03-securities_law-014",
+        "high-115-03-securities_law-023",
         "high-115-03-securities_law-025",
         "high-115-03-securities_law-028"
       ],
@@ -660,6 +641,7 @@
         "high-115-02-securities_law-040",
         "high-115-02-securities_law-042",
         "high-115-02-securities_law-043",
+        "high-115-02-securities_law-047",
         "high-115-02-securities_law-050",
         "high-115-03-securities_law-006",
         "high-115-03-securities_law-011",
@@ -680,7 +662,8 @@
         "high-115-02-securities_law-008",
         "high-115-02-securities_law-009",
         "high-115-02-securities_law-033",
-        "high-115-03-securities_law-002"
+        "high-115-03-securities_law-002",
+        "high-115-03-securities_law-050"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -703,9 +686,11 @@
       "title": "證券交易法及相關子法規範",
       "source_question_ids": [
         "high-115-02-securities_law-012",
+        "high-115-02-securities_law-014",
         "high-115-02-securities_law-028",
         "high-115-02-securities_law-035",
         "high-115-03-securities_law-007",
+        "high-115-03-securities_law-013",
         "high-115-03-securities_law-020",
         "high-115-03-securities_law-027",
         "high-115-03-securities_law-038"
@@ -719,20 +704,21 @@
       "title": "證券商業務與管理",
       "source_question_ids": [
         "high-115-02-securities_law-013",
-        "high-115-02-securities_law-014",
         "high-115-02-securities_law-017",
         "high-115-02-securities_law-021",
         "high-115-02-securities_law-026",
+        "high-115-02-securities_law-032",
         "high-115-02-securities_law-036",
         "high-115-02-securities_law-038",
         "high-115-02-securities_law-048",
-        "high-115-02-securities_law-049",
         "high-115-03-securities_law-008",
         "high-115-03-securities_law-009",
         "high-115-03-securities_law-015",
         "high-115-03-securities_law-016",
         "high-115-03-securities_law-017",
         "high-115-03-securities_law-026",
+        "high-115-03-securities_law-033",
+        "high-115-03-securities_law-043",
         "high-115-03-securities_law-044",
         "high-115-03-securities_law-047"
       ],
@@ -746,19 +732,10 @@
       "source_question_ids": [
         "high-115-02-securities_law-019",
         "high-115-02-securities_law-020",
+        "high-115-02-securities_law-024",
+        "high-115-03-securities_law-019",
         "high-115-03-securities_law-022",
         "high-115-03-securities_law-049"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
-      "concept_id": "fund_costs",
-      "subject_id": "securities_law",
-      "title": "基金申購與費用",
-      "source_question_ids": [
-        "high-115-02-securities_law-024",
-        "high-115-03-securities_law-050"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -773,6 +750,7 @@
         "high-115-02-securities_law-044",
         "high-115-02-securities_law-045",
         "high-115-03-securities_law-010",
+        "high-115-03-securities_law-042",
         "high-115-03-securities_law-045",
         "high-115-03-securities_law-046"
       ],
@@ -784,7 +762,11 @@
       "subject_id": "securities_law",
       "title": "市場實務與交易商品",
       "source_question_ids": [
-        "high-115-02-securities_law-039"
+        "high-115-02-securities_law-039",
+        "high-115-02-securities_law-049",
+        "high-115-03-securities_law-018",
+        "high-115-03-securities_law-034",
+        "high-115-03-securities_law-035"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -795,7 +777,6 @@
       "title": "有價證券發行與上市櫃制度",
       "source_question_ids": [
         "high-115-02-securities_law-046",
-        "high-115-03-securities_law-014",
         "high-115-03-securities_law-029"
       ],
       "classification_status": "ai_suggested",
@@ -806,8 +787,7 @@
       "subject_id": "investment",
       "title": "通貨膨脹風險與抗通膨債券",
       "source_question_ids": [
-        "high-115-03-investment-001",
-        "high-115-03-investment-009"
+        "high-115-03-investment-001"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -824,16 +804,6 @@
       "review_status": "needs_review"
     },
     {
-      "concept_id": "fundamental_analysis",
-      "subject_id": "investment",
-      "title": "基本面分析",
-      "source_question_ids": [
-        "high-115-03-investment-016"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
       "concept_id": "systematic_unsystematic_risk",
       "subject_id": "investment",
       "title": "系統風險與非系統風險",
@@ -845,36 +815,11 @@
       "review_status": "needs_review"
     },
     {
-      "concept_id": "capm",
-      "subject_id": "investment",
-      "title": "資本資產定價模型（CAPM）",
-      "source_question_ids": [
-        "high-115-03-investment-021"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
       "concept_id": "prospect_theory",
       "subject_id": "investment",
       "title": "展望理論",
       "source_question_ids": [
         "high-115-03-investment-022"
-      ],
-      "classification_status": "ai_suggested",
-      "review_status": "needs_review"
-    },
-    {
-      "concept_id": "margin_trading",
-      "subject_id": "financial_analysis",
-      "title": "信用交易與有價證券借貸",
-      "source_question_ids": [
-        "high-115-03-financial_analysis-017",
-        "high-115-03-financial_analysis-037",
-        "high-115-03-financial_analysis-038",
-        "high-115-03-financial_analysis-048",
-        "high-115-03-securities_law-021",
-        "high-115-03-securities_law-048"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
@@ -926,8 +871,18 @@
       "subject_id": "securities_law",
       "title": "公開發行公司內部控制與稽核",
       "source_question_ids": [
-        "high-115-03-securities_law-005",
-        "high-115-03-securities_law-023"
+        "high-115-03-securities_law-005"
+      ],
+      "classification_status": "ai_suggested",
+      "review_status": "needs_review"
+    },
+    {
+      "concept_id": "margin_trading",
+      "subject_id": "securities_law",
+      "title": "信用交易與有價證券借貸",
+      "source_question_ids": [
+        "high-115-03-securities_law-021",
+        "high-115-03-securities_law-048"
       ],
       "classification_status": "ai_suggested",
       "review_status": "needs_review"
