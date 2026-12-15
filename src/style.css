@@ -130,3 +130,15 @@
 .record-secondary h2{font-size:17px;margin:0 0 7px}
 .record-secondary p{font-size:12px;color:var(--muted);margin:0 0 10px}
 @media(max-width:650px){.record-hub-grid{grid-template-columns:1fr}.record-hub-card{padding:20px}}
+
+/* Certificate -> subject -> topic knowledge tree */
+.certificate-knowledge-card{min-height:150px}
+.catalog-card-hint{font-size:11px;color:#657b61;margin-top:auto}
+.tree-back{margin:0 0 16px;padding:8px 0;color:#657b61;font-weight:700}
+.concept-detail-card{padding:26px;background:#fffdf7;border:1px solid #e8e1d2;border-radius:18px;line-height:1.9}
+.concept-detail-card h2{font-size:24px;color:#665541;margin:15px 0}
+.concept-detail-card ul{padding-left:22px;color:#5e5b4d;font-size:14px}
+.concept-detail-card li{margin:0 0 12px}
+.concept-export-actions{display:flex;gap:10px;align-items:center}
+.concept-export-actions button{white-space:nowrap}
+@media(max-width:650px){.concept-export-actions{flex-direction:column;width:100%}.concept-export-actions button{width:100%}}
