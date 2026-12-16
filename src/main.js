@@ -367,7 +367,15 @@ function renderCardRecords() {
 function renderSavedCard(cardId, page = 0) {
   const card = (readProgress().card_records || []).find(item => item.id === cardId);
   if (!card) return renderCardRecords();
-  renderConceptItems(card.concepts, card.wrong_count, page, () => renderCardRecords(), "已保存的錯題觀念圖卡");
+  let concepts = Array.isArray(card.concepts) ? card.concepts : [];
+  // Repair older saved sessions that stored an empty concept list before fallback cards existed.
+  if (!concepts.length && Array.isArray(card.wrong_question_ids)) {
+    concepts = card.wrong_question_ids.map(id => {
+      const q = questions.find(item => item.question_id === id);
+      return { concept_id: `unmapped-${id}`, title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點", subject_id: q?.subject_id || "", question_ids: [id], knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] } };
+    });
+  }
+  renderConceptItems(concepts, card.wrong_count, page, () => renderCardRecords(), "已保存的錯題觀念圖卡");
 }
 
 function renderConceptItems(items, wrongCount, page, backAction, heading) {
@@ -378,8 +386,9 @@ function renderConceptItems(items, wrongCount, page, backAction, heading) {
     return;
   }
   const pageCount = Math.min(3, Math.max(1, Math.ceil(items.length / 8)));
-  const pageSize = Math.ceil(items.length / pageCount);
-  const safePage = Math.min(page, pageCount - 1);
+  const pageSize = Math.max(1, Math.ceil(items.length / pageCount));
+  const requestedPage = Number.isFinite(Number(page)) ? Number(page) : 0;
+  const safePage = Math.max(0, Math.min(requestedPage, pageCount - 1));
   const visible = items.slice(safePage * pageSize, (safePage + 1) * pageSize);
   const subjectNames = { investment: "投資學", financial_analysis: "財務分析", securities_law: "證券交易相關法規與實務" };
   app.innerHTML = `
