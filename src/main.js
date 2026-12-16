@@ -127,7 +127,7 @@ function finishQuiz() {
     <main class="result-page"><section class="result-card"><div class="eyebrow">NICE WORK · SESSION COMPLETE</div><div class="score">${score}<span> / ${state.quiz.length}</span></div><h1>${score / state.quiz.length >= .8 ? "表現很棒！繼續保持。" : "每一次練習，都是進步。"} </h1><p>本次正確率 ${Math.round(score / state.quiz.length * 100)}%</p><div class="result-actions"><button class="primary-button" id="concept-summary">整理本次錯題觀念</button><button class="secondary-button" id="personal-records">前往個人記錄</button><button class="secondary-button" id="review">檢視本次答案</button><button class="secondary-button" id="home">返回首頁</button></div></section></main>`;
   document.querySelector("#home").addEventListener("click", renderHome);
   document.querySelector("#review").addEventListener("click", renderReview);
-  document.querySelector("#concept-summary").addEventListener("click", renderConceptSummary);
+  document.querySelector("#concept-summary").addEventListener("click", () => renderConceptSummary(0));
   document.querySelector("#personal-records").addEventListener("click", renderPersonalRecords);
 }
 
@@ -143,13 +143,17 @@ async function downloadConceptPDF(){
   }catch(error){alert(error.message||"PDF 產生失敗，請稍後再試。");}
   finally{button.disabled=false;button.textContent=original;}
 }
+function renderResultScreen(score){app.innerHTML=`
+<header class="topbar"><span class="brand"><span class="brand-mark">FI</span><span>FINANCE <b>ISLAND</b></span></span><span class="top-note">PRACTICE COMPLETED</span></header>
+<main class="result-page"><section class="result-card"><div class="eyebrow">NICE WORK · SESSION COMPLETE</div><div class="score">${score}<span> / ${state.quiz.length}</span></div><h1>${score/state.quiz.length>=.8?"表現很棒！繼續保持。":"每一次練習，都是進步。"}</h1><p>本次正確率 ${Math.round(score/state.quiz.length*100)}%</p><div class="result-actions"><button class="primary-button" id="concept-summary">整理本次錯題觀念</button><button class="secondary-button" id="personal-records">前往個人記錄</button><button class="secondary-button" id="review">檢視本次答案</button><button class="secondary-button" id="home">返回首頁</button></div></section></main>`;
+document.querySelector("#concept-summary").addEventListener("click",()=>renderConceptSummary(0));document.querySelector("#personal-records").addEventListener("click",renderPersonalRecords);document.querySelector("#review").addEventListener("click",renderReview);document.querySelector("#home").addEventListener("click",renderHome);}
 function renderConceptSummary(page = 0) {
   const wrongAnswers = state.answers.filter(answer => !answer.is_correct);
   if (!wrongAnswers.length) {
     app.innerHTML = `
       <header class="topbar"><button class="back-link" id="back-result">← 返回首頁</button><span class="brand">FINANCE <b>ISLAND</b></span></header>
       <main class="review-page"><section class="concept-cover"><div class="eyebrow">MISTAKE TO BLOOM</div><h1>這次沒有錯題！</h1><p>太好了，本次測驗沒有需要補強的錯題觀念。</p></section></main>`;
-    document.querySelector("#back-result").addEventListener("click", renderHome);
+    document.querySelector("#back-result").addEventListener("click", () => { const score=state.answers.filter(a=>a.is_correct).length; renderResultScreen(score); });
     return;
   }
   const mappingByQuestion = new Map(conceptMapping.mappings.map(item => [item.question_id, item]));
