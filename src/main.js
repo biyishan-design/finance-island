@@ -174,11 +174,16 @@ function renderConceptSummary(page = 0) {
     }
   }
   let items = [...grouped.values()].filter(item => item.concept);
-  // If a missed question has no concept mapping yet, still create a useful review card from the question itself.
-  if (!items.length) {
-    items = wrongAnswers.map(answer => {
-      const q = questions.find(item => item.question_id === answer.question_id);
-      return { concept: { title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點" }, knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] }, questionIds: [answer.question_id], subjectId: q?.subject_id };
+  // Every missed question gets a card, even if its concept mapping is not ready.
+  const coveredQuestionIds = new Set(items.flatMap(item => item.questionIds));
+  for (const answer of wrongAnswers) {
+    if (coveredQuestionIds.has(answer.question_id)) continue;
+    const q = questions.find(item => item.question_id === answer.question_id);
+    items.push({
+      concept: { title: q?.chapter_id ? "待整理考點｜" + q.chapter_id : "待整理考點" },
+      knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? "正確答案：" + q.correct_answer : "正確答案待確認。"] },
+      questionIds: [answer.question_id],
+      subjectId: q?.subject_id || "其他"
     });
   }
   const pageSize = 8;
