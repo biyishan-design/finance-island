@@ -22,7 +22,7 @@ h1 .accent{color:#78906F}
 .hero-copy{max-width:470px}
 .hero-copy b{font-size:26px;display:block;margin-bottom:8px}
 .hero-copy span{font-size:18px;line-height:1.5;color:#776C5D}
-.hero-art{width:260px;height:180px;flex-shrink:0;object-fit:contain;mix-blend-mode:multiply}
+.hero-art{width:260px;height:180px;flex-shrink:0;object-fit:contain}.basket-diagram{overflow:visible}
 .section-title{font-size:23px;font-weight:800;margin:0 0 15px;position:relative;z-index:1}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
 .card{background:#FFFCF5;border:1.5px solid var(--line);border-radius:20px;padding:18px 20px;min-height:142px;display:flex;gap:14px;align-items:flex-start}
@@ -47,7 +47,27 @@ h1 .accent{color:#78906F}
   <p class="lead">先別急著買！持有很多檔資產，不代表風險一定分散。</p>
   <section class="hero">
     <div class="hero-copy"><b>關鍵不是「有幾檔」</b><span>而是這一籃子裡裝了什麼、<br>各自占多少，以及它們是否太相似。</span></div>
-    <img class="hero-art" data-illustration-src="etf-basket-illustration.webp.b64" alt="ETF 籃子中包含股票、債券、產業與其他資產的示意圖" />
+    <svg class="hero-art basket-diagram" viewBox="0 0 260 180" role="img" aria-label="ETF 籃子包含多種股票與債券資產的示意圖">
+<g fill="none" stroke="#9aaa8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130 76V52M130 52L67 35M130 52L193 35M130 52V18"/>
+<path d="M38 88L52 151Q130 174 208 151L222 88" fill="#e5eadc" stroke="#9aaa8e" stroke-width="3"/>
+<path d="M49 104Q130 130 211 104M55 126Q130 150 205 126" stroke="#c0c9b4"/>
+<path d="M77 90V142M111 96V151M149 96V151M183 90V142" stroke="#c0c9b4"/>
+</g>
+<g>
+<rect x="38" y="15" width="58" height="39" rx="10" fill="#fff9ed" stroke="#d9c7a9" stroke-width="2"/>
+<path d="M49 43V30L60 22 71 30V43M77 43V34H86V43" fill="none" stroke="#9a846b" stroke-width="2"/>
+<rect x="101" y="2" width="58" height="39" rx="10" fill="#f8e5d6" stroke="#e4b99c" stroke-width="2"/>
+<path d="M112 29H148M112 21H148M112 13H148" stroke="#b9815c" stroke-width="2"/>
+<rect x="166" y="15" width="58" height="39" rx="10" fill="#fff9ed" stroke="#d9c7a9" stroke-width="2"/>
+<path d="M177 43V30L188 22 199 30V43M205 43V34H214V43" fill="none" stroke="#9a846b" stroke-width="2"/>
+</g>
+<g font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#6f8067">
+<text x="67" y="65">股票</text><text x="130" y="52">債券</text><text x="195" y="65">產業</text>
+</g>
+<rect x="97" y="105" width="66" height="27" rx="13" fill="#f2b88f"/>
+<text x="130" y="123" font-size="13" font-weight="800" text-anchor="middle" fill="#654f3f">ETF</text>
+</svg>
   </section>
   <h2 class="section-title">挑 ETF 前，先檢查這 4 件事</h2>
   <section class="cards">
@@ -59,5 +79,5 @@ h1 .accent{color:#78906F}
   <section class="bottom"><div class="bulb">💡</div><div><b>記住：ETF ≠ 保本，也 ≠ 零風險</b><p>分散程度取決於成分與權重。買進前，先看公開說明書與持股明細。</p></div></section>
   <div class="footer"><span>金融教育用途・非個別投資建議</span><strong>LEARN GENTLY, GROW WISELY</strong></div>
 </main>
-<script>(()=>{document.querySelectorAll("[data-mascot-src]").forEach(img=>fetch(img.dataset.mascotSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{}));})();</script><script>(()=>{const img=document.querySelector("[data-illustration-src]");if(img)fetch(img.dataset.illustrationSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{});})();</script></body>
+<script>(()=>{document.querySelectorAll("[data-mascot-src]").forEach(img=>fetch(img.dataset.mascotSrc).then(r=>r.text()).then(data=>{img.src="data:image/webp;base64,"+data.trim();}).catch(()=>{}));})();</script></body>
 </html>
