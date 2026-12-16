@@ -148,6 +148,7 @@ function renderResultScreen(score){app.innerHTML=`
 <main class="result-page"><section class="result-card"><div class="eyebrow">NICE WORK · SESSION COMPLETE</div><div class="score">${score}<span> / ${state.quiz.length}</span></div><h1>${score/state.quiz.length>=.8?"表現很棒！繼續保持。":"每一次練習，都是進步。"}</h1><p>本次正確率 ${Math.round(score/state.quiz.length*100)}%</p><div class="result-actions"><button class="primary-button" id="concept-summary">整理本次錯題觀念</button><button class="secondary-button" id="personal-records">前往個人記錄</button><button class="secondary-button" id="review">檢視本次答案</button><button class="secondary-button" id="home">返回首頁</button></div></section></main>`;
 document.querySelector("#concept-summary").addEventListener("click",()=>renderConceptSummary(0));document.querySelector("#personal-records").addEventListener("click",renderPersonalRecords);document.querySelector("#review").addEventListener("click",renderReview);document.querySelector("#home").addEventListener("click",renderHome);}
 function renderConceptSummary(page = 0) {
+  page = Number.isFinite(page) ? Math.max(0, Math.floor(page)) : 0;
   const wrongAnswers = state.answers.filter(answer => !answer.is_correct);
   if (!wrongAnswers.length) {
     app.innerHTML = `
@@ -351,6 +352,7 @@ function renderSavedCard(cardId, page = 0) {
 }
 
 function renderConceptItems(items, wrongCount, page, backAction, heading) {
+  page = Number.isFinite(page) ? Math.max(0, Math.floor(page)) : 0;
   if (!items.length) {
     app.innerHTML = `<header class="topbar"><button class="back-link" id="back">← 返回</button><span class="brand">FINANCE <b>ISLAND</b></span></header><main class="review-page"><section class="concept-cover"><h1>這次沒有錯題！</h1><p>本次測驗沒有需要補強的錯題觀念。</p></section></main>`;
     document.querySelector("#back").addEventListener("click", backAction);
