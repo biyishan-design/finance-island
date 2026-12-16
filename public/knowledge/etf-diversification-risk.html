@@ -18,11 +18,11 @@ body{padding:24px;display:flex;justify-content:center}
 h1{font-size:54px;line-height:1.16;letter-spacing:-1.5px;margin:35px 0 14px;max-width:690px;position:relative;z-index:1}
 h1 .accent{color:#78906F}
 .lead{font-size:22px;line-height:1.55;color:var(--muted);max-width:670px;margin:0 0 28px;position:relative;z-index:1}
-.hero{height:215px;border-radius:25px;background:#EDF0E5;border:1px solid #DCE3D4;display:flex;align-items:center;justify-content:space-between;padding:22px 34px;margin-bottom:27px;position:relative;z-index:1}
-.hero-copy{max-width:470px}
-.hero-copy b{font-size:26px;display:block;margin-bottom:8px}
-.hero-copy span{font-size:18px;line-height:1.5;color:#776C5D}
-.hero-art{width:260px;height:180px;flex-shrink:0;object-fit:contain}.basket-diagram{overflow:visible}
+.hero{min-height:270px;border-radius:25px;background:#EDF0E5;border:1px solid #DCE3D4;display:grid;grid-template-columns:minmax(250px,.9fr) minmax(360px,1.1fr);align-items:center;gap:24px;padding:28px 34px;margin-bottom:30px;position:relative;z-index:1}
+.hero-copy{max-width:390px}
+.hero-copy b{font-size:28px;line-height:1.35;display:block;margin-bottom:12px}
+.hero-copy span{font-size:18px;line-height:1.7;color:#776C5D}
+.hero-art{width:100%;max-width:440px;height:auto;aspect-ratio:300/190;display:block;justify-self:center;object-fit:contain}.basket-diagram{overflow:visible}
 .section-title{font-size:23px;font-weight:800;margin:0 0 15px;position:relative;z-index:1}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
 .card{background:#FFFCF5;border:1.5px solid var(--line);border-radius:20px;padding:18px 20px;min-height:142px;display:flex;gap:14px;align-items:flex-start}
@@ -36,9 +36,8 @@ h1 .accent{color:#78906F}
 .bottom p{font-size:16px;line-height:1.45;margin:4px 0 0;color:#756858}
 .footer{display:flex;justify-content:space-between;align-items:center;margin-top:22px;font-size:13px;color:#948675;position:relative;z-index:1}
 .footer strong{letter-spacing:1.5px;color:#829477}
-@media(max-width:700px){body{padding:0}.poster{width:100%;min-height:0;border-radius:0;padding:28px 22px}h1{font-size:39px}.lead{font-size:17px}.hero{height:auto;padding:20px;flex-direction:column;align-items:stretch;gap:10px}.hero-copy{max-width:none}.hero-copy b{font-size:20px}.hero-copy span{font-size:14px}.hero-art{width:min(100%,230px);height:150px;align-self:center}.section-title{font-size:20px}.cards{grid-template-columns:1fr}.card{min-height:0}.card h3{font-size:18px}.card p{font-size:15px}}
- .mascot-hero{width:180px;height:180px;object-fit:contain;display:block;margin:8px auto 0;filter:drop-shadow(0 8px 8px rgba(112,126,95,.12))}
-@media(max-width:700px){.hero{height:auto;min-height:215px;flex-direction:column;align-items:flex-start;gap:12px}.hero-art{width:min(100%,280px);height:auto;align-self:center}}
+@media(min-width:701px) and (max-width:980px){body{padding:16px}.poster{width:min(100%,900px);padding:42px 38px}.hero{grid-template-columns:minmax(220px,.85fr) minmax(300px,1.15fr);padding:24px;gap:14px}.hero-copy b{font-size:24px}.hero-art{max-width:380px}}
+@media(max-width:700px){body{padding:0}.poster{width:100%;min-height:100vh;border-radius:0;padding:28px 22px 34px}h1{font-size:clamp(34px,9vw,42px);line-height:1.18;margin-top:30px}.lead{font-size:17px;line-height:1.6;margin-bottom:24px}.hero{min-height:0;display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:22px 20px 18px;margin-bottom:26px}.hero-copy{max-width:none}.hero-copy b{font-size:21px;margin-bottom:7px}.hero-copy span{font-size:15px;line-height:1.65}.hero-art{width:100%;max-width:340px;height:auto;aspect-ratio:300/190;align-self:center}.section-title{font-size:20px;line-height:1.4}.cards{grid-template-columns:1fr;gap:12px}.card{min-height:0;padding:18px}.card h3{font-size:18px}.card p{font-size:15px;line-height:1.6}.bottom{padding:16px}.footer{gap:12px;flex-wrap:wrap;font-size:11px}}
 </style>
 </head>
 <body>
@@ -55,27 +54,7 @@ h1 .accent{color:#78906F}
 <rect x="111" y="116" width="78" height="34" rx="10" fill="#FFF8E9" stroke="#B99A7B" stroke-width="2"/>
 </g><text x="150" y="139" text-anchor="middle" font-size="20" font-weight="800" fill="#69533F">ETF</text>
 <g font-size="10" font-weight="700" fill="#665541" text-anchor="middle"><text x="45" y="72">股票</text><text x="115" y="66">債券</text><text x="185" y="72">產業</text><text x="255" y="72">其他</text></g></svg>
-    <svg class="hero-art basket-diagram" viewBox="0 0 260 180" role="img" aria-label="ETF 籃子包含多種股票與債券資產的示意圖">
-<g fill="none" stroke="#9aaa8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M130 76V52M130 52L67 35M130 52L193 35M130 52V18"/>
-<path d="M38 88L52 151Q130 174 208 151L222 88" fill="#e5eadc" stroke="#9aaa8e" stroke-width="3"/>
-<path d="M49 104Q130 130 211 104M55 126Q130 150 205 126" stroke="#c0c9b4"/>
-<path d="M77 90V142M111 96V151M149 96V151M183 90V142" stroke="#c0c9b4"/>
-</g>
-<g>
-<rect x="38" y="15" width="58" height="39" rx="10" fill="#fff9ed" stroke="#d9c7a9" stroke-width="2"/>
-<path d="M49 43V30L60 22 71 30V43M77 43V34H86V43" fill="none" stroke="#9a846b" stroke-width="2"/>
-<rect x="101" y="2" width="58" height="39" rx="10" fill="#f8e5d6" stroke="#e4b99c" stroke-width="2"/>
-<path d="M112 29H148M112 21H148M112 13H148" stroke="#b9815c" stroke-width="2"/>
-<rect x="166" y="15" width="58" height="39" rx="10" fill="#fff9ed" stroke="#d9c7a9" stroke-width="2"/>
-<path d="M177 43V30L188 22 199 30V43M205 43V34H214V43" fill="none" stroke="#9a846b" stroke-width="2"/>
-</g>
-<g font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#6f8067">
-<text x="67" y="65">股票</text><text x="130" y="52">債券</text><text x="195" y="65">產業</text>
-</g>
-<rect x="97" y="105" width="66" height="27" rx="13" fill="#f2b88f"/>
-<text x="130" y="123" font-size="13" font-weight="800" text-anchor="middle" fill="#654f3f">ETF</text>
-</svg>
+    
   </section>
   <h2 class="section-title">挑 ETF 前，先檢查這 4 件事</h2>
   <section class="cards">
