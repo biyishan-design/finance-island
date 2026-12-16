@@ -169,10 +169,18 @@ function renderConceptSummary(page = 0) {
       grouped.get(conceptId).questionIds.push(answer.question_id);
     }
   }
-  const items = [...grouped.values()].filter(item => item.concept);
+  let items = [...grouped.values()].filter(item => item.concept);
+  // If a missed question has no concept mapping yet, still create a useful review card from the question itself.
+  if (!items.length) {
+    items = wrongAnswers.map(answer => {
+      const q = questions.find(item => item.question_id === answer.question_id);
+      return { concept: { title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點" }, knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] }, questionIds: [answer.question_id], subjectId: q?.subject_id };
+    });
+  }
   const pageCount = Math.min(3, Math.max(1, Math.ceil(items.length / 8)));
-  const pageSize = Math.ceil(items.length / pageCount);
-  const safePage = Math.min(page, pageCount - 1);
+  const pageSize = Math.max(1, Math.ceil(items.length / pageCount));
+  const requestedPage = Number.isFinite(Number(page)) ? Number(page) : 0;
+  const safePage = Math.max(0, Math.min(requestedPage, pageCount - 1));
   const visible = items.slice(safePage * pageSize, (safePage + 1) * pageSize);
   const subjectNames = { investment: "投資學", financial_analysis: "財務分析", securities_law: "證券交易相關法規與實務" };
   app.innerHTML = `
@@ -180,7 +188,7 @@ function renderConceptSummary(page = 0) {
     <main class="review-page concept-page">
       <section class="concept-cover"><div class="eyebrow">YOUR SESSION REVIEW</div><h1>本次錯題觀念總整理</h1><p>本次答錯 <b>${wrongAnswers.length}</b> 題，整理出 <b>${items.length}</b> 個待複習觀念。</p><span class="concept-status">考點分類為 AI 建議，尚待人工覆核</span></section>
       <section class="concept-sheet">
-        <div class="concept-sheet-head"><span>FINANCE BLOOM · CONCEPT NOTES</span><b>0${safePage + 1} / 0${pageCount}</b></div>
+        <div class="concept-sheet-head"><span>FINANCE BLOOM · CONCEPT NOTES</span><b>${String(safePage + 1).padStart(2,"0")} / ${String(pageCount).padStart(2,"0")}</b></div>
         <div class="concept-grid">${visible.map((item,index)=>`
           <article class="concept-note">
             <span class="concept-number">${String(safePage * pageSize + index + 1).padStart(2,"0")}</span>
@@ -195,7 +203,7 @@ function renderConceptSummary(page = 0) {
       </section>
       <p class="concept-disclaimer">觀念內容為 AI 輔助草稿，尚待人工覆核；未整理的考點會標示待整理。法規門檻、期限及比率請以考試適用版本核對。</p>
     </main>`;
-  document.querySelector("#back-result").addEventListener("click", renderHome);
+  document.querySelector("#back-result").addEventListener("click", () => renderResultScreen(state.answers.filter(a => a.is_correct).length));
   document.querySelector("#print-page").addEventListener("click", () => window.print());
   document.querySelector("#download-pdf").addEventListener("click", downloadConceptPDF);
   document.querySelector("#prev-page").addEventListener("click", () => renderConceptSummary(safePage - 1));
@@ -330,7 +338,18 @@ function buildConceptSnapshot(answers) {
       grouped.get(conceptId).question_ids.push(answer.question_id);
     }
   }
-  return [...grouped.values()];
+  const mapped = [...grouped.values()];
+  if (mapped.length) return mapped;
+  return answers.filter(item => !item.is_correct).map(answer => {
+    const q = questions.find(item => item.question_id === answer.question_id);
+    return {
+      concept_id: `unmapped-${answer.question_id}`,
+      title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點",
+      subject_id: q?.subject_id || "",
+      question_ids: [answer.question_id],
+      knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] }
+    };
+  });
 }
 
 function renderCardRecords() {
