@@ -38,6 +38,7 @@ h1 .accent{color:#78906F}
 .footer strong{letter-spacing:1.5px;color:#829477}
 @media(max-width:700px){body{padding:0}.poster{width:100%;min-height:0;border-radius:0;padding:28px 22px}h1{font-size:39px}.lead{font-size:17px}.hero{height:auto;padding:20px;flex-direction:column;align-items:stretch;gap:10px}.hero-copy{max-width:none}.hero-copy b{font-size:20px}.hero-copy span{font-size:14px}.hero-art{width:min(100%,230px);height:150px;align-self:center}.section-title{font-size:20px}.cards{grid-template-columns:1fr}.card{min-height:0}.card h3{font-size:18px}.card p{font-size:15px}}
  .mascot-hero{width:180px;height:180px;object-fit:contain;display:block;margin:8px auto 0;filter:drop-shadow(0 8px 8px rgba(112,126,95,.12))}
+@media(max-width:700px){.hero{height:auto;min-height:215px;flex-direction:column;align-items:flex-start;gap:12px}.hero-art{width:min(100%,280px);height:auto;align-self:center}}
 </style>
 </head>
 <body>
@@ -46,7 +47,14 @@ h1 .accent{color:#78906F}
   <h1>ETF 是一籃子，<br><span class="accent">就一定安全嗎？</span></h1>
   <p class="lead">先別急著買！持有很多檔資產，不代表風險一定分散。</p>
   <section class="hero">
-    <div class="hero-copy"><b>關鍵不是「有幾檔」</b><span>而是這一籃子裡裝了什麼、<br>各自占多少，以及它們是否太相似。</span></div>
+    <div class="hero-copy"><b>關鍵不是「有幾檔」</b><span>而是這一籃子裡裝了什麼、<br>各自占多少，以及它們是否太相似。</span></div><svg class="hero-art etf-basket-diagram" viewBox="0 0 300 190" role="img" aria-label="ETF 籃子資產示意：股票、債券、產業與其他資產">
+<g stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="9" width="62" height="48" rx="11" fill="#FFF8E9" stroke="#D6B28E" stroke-width="2"/><rect x="84" y="4" width="62" height="48" rx="11" fill="#FFF8E9" stroke="#A8B99A" stroke-width="2"/><rect x="154" y="9" width="62" height="48" rx="11" fill="#FFF8E9" stroke="#A8B99A" stroke-width="2"/><rect x="224" y="9" width="62" height="48" rx="11" fill="#FFF8E9" stroke="#E6B28E" stroke-width="2"/>
+<path d="M26 45V31h8v14m4 0V24h8v21m4 0V17h8v28" fill="none" stroke="#D99B69" stroke-width="4"/><path d="M97 19h36M97 28h36M97 37h27" fill="none" stroke="#879A7C" stroke-width="4"/><path d="M166 40V27h8v13m5 0V18h8v22m5 0V12h8v28" fill="none" stroke="#879A7C" stroke-width="4"/><circle cx="247" cy="27" r="8" fill="#F2B88F" stroke="#B99A7B" stroke-width="2"/><circle cx="264" cy="39" r="6" fill="#A8B99A" stroke="#879A7C" stroke-width="2"/>
+<path d="M45 78 Q150 105 255 78 L240 160 Q150 182 60 160Z" fill="#DDB78F" stroke="#B99A7B" stroke-width="3"/><path d="M45 78 Q150 105 255 78" fill="none" stroke="#A87F5E" stroke-width="7"/><path d="M64 102Q150 123 236 102M68 125Q150 145 232 125M73 146Q150 164 227 146" fill="none" stroke="#C79C74" stroke-width="2"/><path d="M84 97v58M116 105v54M150 108v55M184 105v54M216 97v58" fill="none" stroke="#C79C74" stroke-width="2"/>
+<rect x="111" y="116" width="78" height="34" rx="10" fill="#FFF8E9" stroke="#B99A7B" stroke-width="2"/>
+</g><text x="150" y="139" text-anchor="middle" font-size="20" font-weight="800" fill="#69533F">ETF</text>
+<g font-size="10" font-weight="700" fill="#665541" text-anchor="middle"><text x="45" y="72">股票</text><text x="115" y="66">債券</text><text x="185" y="72">產業</text><text x="255" y="72">其他</text></g></svg>
     <svg class="hero-art basket-diagram" viewBox="0 0 260 180" role="img" aria-label="ETF 籃子包含多種股票與債券資產的示意圖">
 <g fill="none" stroke="#9aaa8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <path d="M130 76V52M130 52L67 35M130 52L193 35M130 52V18"/>
