@@ -122,6 +122,10 @@ function finishQuiz() {
   progress.history = progress.history.slice(0, 30);
   saveProgress(progress);
   state.screen = "result";
+  if (state.answers.some(answer => !answer.is_correct)) {
+    renderConceptSummary(0);
+    return;
+  }
   app.innerHTML = `
     <header class="topbar"><span class="brand"><span class="brand-mark">FI</span><span>FINANCE <b>ISLAND</b></span></span><span class="top-note">PRACTICE COMPLETED</span></header>
     <main class="result-page"><section class="result-card"><div class="eyebrow">NICE WORK · SESSION COMPLETE</div><div class="score">${score}<span> / ${state.quiz.length}</span></div><h1>${score / state.quiz.length >= .8 ? "表現很棒！繼續保持。" : "每一次練習，都是進步。"} </h1><p>本次正確率 ${Math.round(score / state.quiz.length * 100)}%</p><div class="result-actions"><button class="primary-button" id="concept-summary">整理本次錯題觀念</button><button class="secondary-button" id="personal-records">前往個人記錄</button><button class="secondary-button" id="review">檢視本次答案</button><button class="secondary-button" id="home">返回首頁</button></div></section></main>`;
@@ -177,10 +181,11 @@ function renderConceptSummary(page = 0) {
       return { concept: { title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點" }, knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] }, questionIds: [answer.question_id], subjectId: q?.subject_id };
     });
   }
-  const pageCount = Math.min(3, Math.max(1, Math.ceil(items.length / 8)));
-  const pageSize = Math.max(1, Math.ceil(items.length / pageCount));
-  const requestedPage = Number.isFinite(Number(page)) ? Number(page) : 0;
-  const safePage = Math.max(0, Math.min(requestedPage, pageCount - 1));
+  const pageSize = 8;
+  const pageCount = Math.max(1, Math.ceil(items.length / pageSize));
+  const numericPage = Number(page);
+  const requestedPage = Number.isFinite(numericPage) ? Math.floor(numericPage) : 0;
+  const safePage = Math.min(pageCount - 1, Math.max(0, requestedPage));
   const visible = items.slice(safePage * pageSize, (safePage + 1) * pageSize);
   const subjectNames = { investment: "投資學", financial_analysis: "財務分析", securities_law: "證券交易相關法規與實務" };
   app.innerHTML = `
