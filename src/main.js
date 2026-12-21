@@ -278,8 +278,9 @@ function renderKnowledgeHub(){
 function renderCertificateKnowledge(certId){
  const cert=CERTIFICATES.find(c=>c.id===certId); if(!cert)return renderKnowledgeHub();
  const subjects=CERT_SUBJECTS[certId]||[];
+ const studyNoteLink=certId==="futures"?`<a class="catalog-card" href="${import.meta.env.BASE_URL}knowledge/futures-exam-keypoints.html"><span class="catalog-number">EXAM NOTES</span><b>期貨商業務員｜歷屆考點整理</b><span class="ready-pill">已完成</span><span class="catalog-card-hint">依 115 年第 2、3 次試題整理 →</span></a>`:certId==="investment_trust"?`<a class="catalog-card" href="${import.meta.env.BASE_URL}knowledge/investment-trust-exam-keypoints.html"><span class="catalog-number">EXAM NOTES</span><b>投信投顧乙科｜歷屆考點整理</b><span class="ready-pill">已完成</span><span class="catalog-card-hint">依 115 年第 2、3 次試題整理 →</span></a>`:"";
  const subjectCards=subjects.map((sub,i)=>{const concepts=certId==="high_level"?conceptIndex.concepts.filter(x=>x.subject_id===sub.id):[];return `<button class="catalog-card" data-subject="${sub.id}"><span class="catalog-number">SUBJECT · 0${i+1}</span><b>${sub.name}</b><span class="${concepts.length?"ready-pill":"placeholder-pill"}">${concepts.length?`${concepts.length} 個考點`:"內容待整理"}</span><span class="catalog-card-hint">查看考點 →</span></button>`;}).join("");
- shell(cert.name,"CERTIFICATE KNOWLEDGE",`<button class="text-button tree-back" id="back-certificate-list">← 返回證照分類</button><p class="page-intro">選擇科目，查看該科目的考點分支與詳細圖卡。</p><div class="catalog-grid">${subjectCards}</div>`,renderKnowledgeHub,"返回金融知識");
+ shell(cert.name,"CERTIFICATE KNOWLEDGE",`<button class="text-button tree-back" id="back-certificate-list">← 返回證照分類</button><p class="page-intro">選擇科目，查看該科目的考點分支與詳細圖卡。</p>${studyNoteLink?`<div class="catalog-grid">${studyNoteLink}</div>`:""}<div class="catalog-grid">${subjectCards}</div>`,renderKnowledgeHub,"返回金融知識");
  document.querySelector("#back-certificate-list").addEventListener("click",renderKnowledgeHub);
  document.querySelectorAll("[data-subject]").forEach(b=>b.addEventListener("click",()=>renderSubjectKnowledge(certId,b.dataset.subject)));
 }
