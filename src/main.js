@@ -500,7 +500,7 @@ function renderSavedCard(cardId, page = 0) {
   // Repair older saved sessions that stored an empty concept list before fallback cards existed.
   if (!concepts.length && Array.isArray(card.wrong_question_ids)) {
     concepts = card.wrong_question_ids.map(id => {
-      const q = questions.find(item => item.question_id === id) || investmentTrustQuestions.find(item => item.question_id === id) || futures115Law.find(item => item.question_id === id) || futures115Practice.find(item => item.question_id === id);
+      const q = questions.find(item => item.question_id === id) || investmentTrustQuestions.find(item => item.question_id === id) || investmentTrust11502乙科.find(item => item.question_id === id) || futures115Law.find(item => item.question_id === id) || futures115Practice.find(item => item.question_id === id);
       return { concept_id: `unmapped-${id}`, title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點", subject_id: q?.subject_id || "", question_ids: [id], knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] } };
     });
   }
@@ -542,7 +542,7 @@ function renderConceptItems(items, wrongCount, page, backAction, heading) {
 function renderWrong() {
   const progress = readProgress();
   const ids = Object.keys(progress.wrong);
-  const rows = ids.map(id => ({ q: questions.find(q => q.question_id === id), record: progress.wrong[id] })).filter(x => x.q);
+  const rows = ids.map(id => ({ q: questions.find(q => q.question_id === id) || futuresQuestions.find(q => q.question_id === id) || futures115Law.find(q => q.question_id === id) || futures115Practice.find(q => q.question_id === id) || investmentTrustQuestions.find(q => q.question_id === id) || investmentTrust11502乙科.find(q => q.question_id === id), record: progress.wrong[id] })).filter(x => x.q);
   app.innerHTML = `<header class="topbar"><button class="back-link" id="home">← 返回首頁</button><span class="brand">FINANCE <b>ISLAND</b></span></header><main class="review-page"><div class="eyebrow">WRONG ANSWERS</div><h1>錯題複習</h1><p class="hint">目前累積 ${rows.length} 題錯題。答對後會自動從錯題清單移除。</p>${rows.length ? rows.map(({q,record})=>`<article class="review-item"><div class="review-title">${escapeHTML(q.question_text)}</div><p>科目：${escapeHTML(subjectLabel(q.subject_id))}｜錯誤累計：${record.count} 次｜正確答案：${q.correct_answer}</p></article>`).join("") : "<p class='empty-state'>目前沒有待複習錯題，繼續保持！</p>"}<button class="primary-button" id="home-bottom">返回首頁</button></main>`;
   document.querySelector("#home").addEventListener("click",renderHome);
   document.querySelector("#home-bottom").addEventListener("click",renderHome);
