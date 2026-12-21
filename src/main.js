@@ -191,7 +191,7 @@ function renderConceptSummary(page = 0) {
   const coveredQuestionIds = new Set(items.flatMap(item => item.questionIds));
   for (const answer of wrongAnswers) {
     if (coveredQuestionIds.has(answer.question_id)) continue;
-    const q = questions.find(item => item.question_id === answer.question_id) || futures115Law.find(item => item.question_id === answer.question_id) || futures115Practice.find(item => item.question_id === answer.question_id);
+    const q = questions.find(item => item.question_id === answer.question_id) || investmentTrustQuestions.find(item => item.question_id === answer.question_id) || futures115Law.find(item => item.question_id === answer.question_id) || futures115Practice.find(item => item.question_id === answer.question_id);
     items.push({
       concept: { title: q?.chapter_id ? "待整理考點｜" + q.chapter_id : "待整理考點" },
       knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? "正確答案：" + q.correct_answer : "正確答案待確認。"] },
@@ -498,7 +498,7 @@ function renderSavedCard(cardId, page = 0) {
   // Repair older saved sessions that stored an empty concept list before fallback cards existed.
   if (!concepts.length && Array.isArray(card.wrong_question_ids)) {
     concepts = card.wrong_question_ids.map(id => {
-      const q = questions.find(item => item.question_id === id);
+      const q = questions.find(item => item.question_id === id) || investmentTrustQuestions.find(item => item.question_id === id) || futures115Law.find(item => item.question_id === id) || futures115Practice.find(item => item.question_id === id);
       return { concept_id: `unmapped-${id}`, title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點", subject_id: q?.subject_id || "", question_ids: [id], knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? `正確答案：${q.correct_answer}` : "正確答案待確認。"] } };
     });
   }
