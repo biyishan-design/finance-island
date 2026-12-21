@@ -418,7 +418,7 @@ function renderPersonalRecords() {
 
 function startWrongRetry() {
   const progress = readProgress();
-  const pool = Object.keys(progress.wrong).map(id => questions.find(q => q.question_id === id)).filter(Boolean);
+  const pool = Object.keys(progress.wrong).map(id => questions.find(q => q.question_id === id) || futuresQuestions.find(q => q.question_id === id)).filter(Boolean);
   if (!pool.length) return renderPersonalRecords();
   state = {
     screen: "quiz",
