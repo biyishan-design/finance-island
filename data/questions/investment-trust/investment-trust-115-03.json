@@ -1,0 +1,5202 @@
+[
+  {
+    "question_id": "investment-trust-general-115-03-it_law-001",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "對客戶委任交付或信託移轉之委託投資資產，就有價證券、證券相關商品或其他經主管機關核 准項目之投資或交易為價值分析、投資判斷，並基於該投資判斷，為客戶執行投資或交易之業 務。以上是形容下列何項業務？",
+    "options": {
+      "A": "證券融資業務",
+      "B": "全權委託投資業務",
+      "C": "信託業務",
+      "D": "基金保管業務"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-002",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "總代理人得在國內代理幾個境外基金管理機構之基金銷售？",
+    "options": {
+      "A": "限五個",
+      "B": "限三個",
+      "C": "限二個",
+      "D": "一個以上"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-003",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "境外基金機構向特定人私募境外基金，得委任辦理之單位，以下何者錯誤？",
+    "options": {
+      "A": "銀行",
+      "B": "信託業",
+      "C": "證券承銷商",
+      "D": "投顧事業"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-004",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依證券投資信託基金管理辦法規定貨幣市場基金之加權平均存續期間不得大於幾日？",
+    "options": {
+      "A": "90 日",
+      "B": "180 日",
+      "C": "300 日",
+      "D": "360 日"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-005",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "Y 投信公司發生對投資人權益有重大影響事項，依法應如何處理？",
+    "options": {
+      "A": "於事實發生之日起二日內申報",
+      "B": "於事實發生後三日內公告",
+      "C": "於事實發生後三日內抄送主管機關",
+      "D": "於事實發生之日起二日內公告並向金管會申報"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-006",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "境外基金管理機構得在國內委任多少個總代理人代理其銷售基金？",
+    "options": {
+      "A": "限一個",
+      "B": "限二個",
+      "C": "限五個",
+      "D": "沒有個數限制"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-007",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託基金管理辦法之規定，證券投資信託基金之淨資產價值由誰計算？",
+    "options": {
+      "A": "證券投資信託公司",
+      "B": "基金保管銀行",
+      "C": "投信投顧公會",
+      "D": "證券投資信託契約約定"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-008",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "以下何者無需經受益人會議決議後，始得為之？",
+    "options": {
+      "A": "更換基金保管機構",
+      "B": "變更基金之投資範圍",
+      "C": "調降經理公司之報酬",
+      "D": "基金改型"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-009",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關「指數股票型基金」之敘述何者錯誤？",
+    "options": {
+      "A": "係指以追蹤、模擬或複製標的指數表現，並在證券交易市場交易，且申購、買回採實物或 依契約規定方式交付之基金",
+      "B": "指數之成分證券僅含各類股票",
+      "C": "所投資之標的指數成分證券包括股票、債券及其他經主管機關核准之有價證券",
+      "D": "投信事業募集指數股票型基金，得不記載基金之發行總面額"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-010",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關被動平衡 ETF 之敘述，何者錯誤？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆正確",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-011",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依據境外基金管理辦法規定，有關總代理人之敘述以下何者錯誤？",
+    "options": {
+      "A": "實收資本額至少需達新臺幣 7,000 萬元",
+      "B": "應依註冊地主管機關規定頻率公告所代理境外基金之單位淨資產價值",
+      "C": "總代理人所代理之境外基金，應依基金註冊地規定，編具年度財務報告，併同其中文簡譯 本即時辦理公告",
+      "D": "總代理人所代理之境外基金，應依金管會規定之格式及內容於每月終了後 10 個營業日內編 具月報，並經金管會指定之資訊傳輸系統送投信投顧公會彙送金管會及中央銀行"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-012",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "若境外基金機構在臺設立全球或區域性之投資研究、產品設計、風險控管或投資交易等核心資 產管理技術性質之基金服務機構，並經金管會專案認可者，國內投資人投資該境外基金之比率 限額為何？",
+    "options": {
+      "A": "40%",
+      "B": "50%",
+      "C": "70%",
+      "D": "90% <PARSED TEXT FOR PAGE: 2 / 14>"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-013",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "金融監督管理委員會得委託下列何機構受理境外基金管理辦法第二十七條之境外基金募集及銷 售案件？",
+    "options": {
+      "A": "臺灣證券交易所",
+      "B": "財團法人證券櫃檯買賣中心",
+      "C": "臺灣期貨交易所",
+      "D": "臺灣集中保管結算所股份有限公司"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-014",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列關於主動式交易所交易基金投資範圍之敘述，何者錯誤？",
+    "options": {
+      "A": "包括股票、債券及其他經金管會核准之有價證券",
+      "B": "主動式股票 ETF 準用股票型基金規定",
+      "C": "主動式債券 ETF 準用債券型基金規定",
+      "D": "投資範圍未有明文規定"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-015",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關全權委託保管機構之規範下列何者正確？",
+    "options": {
+      "A": "應由受任之投信或投顧事業與全權委託保管機構簽訂委任契約",
+      "B": "全權委託保管機構之指定，應由客戶為之",
+      "C": "數個客戶得共同委任同一全權委託保管機構保管，並共同簽訂委任契約",
+      "D": "每一全權委託投資帳戶之保管機構不以一家為限"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-016",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業運用證券投資信託基金從事證券相關商品交易，下列敘述何者錯誤？",
+    "options": {
+      "A": "得交易經金管會依期貨交易法第 5 條公告期貨商得受託從事交易與證券相關之期貨契約、 選擇權契約及期貨選擇權契約",
+      "B": "得從事經金管會核准非在交易所進行衍生自貨幣、有價證券、利率或指數之期貨、選擇權 或其他金融商品交易",
+      "C": "所持有之空頭避險部位，不得超過該基金所持有之相對應有價證券總市值",
+      "D": "為增加投資效率所持有之部位，不得超過該基金淨資產價值之 50%"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-017",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關 ETF 連結基金之敘述，何者錯誤？",
+    "options": {
+      "A": "證券投資信託事業已經理主動式交易所交易基金或指數股票型基金(ETF)者，得向金管會申 請核准募集單一連結所經理 ETF 之連結基金",
+      "B": "所投資之 ETF 應達連結基金淨資產價值 90%以上",
+      "C": "所投資之主基金以國內成分證券 ETF 為限",
+      "D": "應於基金名稱中標明「連結」字樣及所投資之主基金名稱"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-018",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業證券投資顧問事業經營全權委託投資業務管理辦法，所稱全權委託投資業務 之投資標的不包含：",
+    "options": {
+      "A": "房地產",
+      "B": "政府債券",
+      "C": "公司債券",
+      "D": "股票"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-019",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "信託業兼營全權委託投資業務，其單獨管理運用或集合管理運用之信託財產涉及運用於證券交 易法第 6 條之有價證券之金額未達新臺幣多少時，得不受全權委託投資業務管理辦法第四章 (信託業兼營全權委託投資業務)之規範？",
+    "options": {
+      "A": "5,000 萬元",
+      "B": "3,000 萬元",
+      "C": "2,000 萬元",
+      "D": "1,500 萬元"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-020",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "經營全權委託投資業務，應按客戶別分別設帳，並按何時登載客戶資產交易情形？",
+    "options": {
+      "A": "每日",
+      "B": "每週",
+      "C": "每月",
+      "D": "每五日"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-021",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關投信投顧事業經營全權委託投資業務，全權委託投資契約之規定，下列何者為非？",
+    "options": {
+      "A": "應與客戶個別簽訂",
+      "B": "共同委任時須簽訂共同委任契約",
+      "C": "契約副本送交全權委託保管機構",
+      "D": "應載明委託投資資產"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-022",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依現行規定，投顧事業得接受單一客戶為全權委託投資之金額，除委託投資資產為投資型保險 專設帳簿資產或勞工退休金條例年金保險專設帳簿資產者外，其最低限額為：",
+    "options": {
+      "A": "新臺幣 1,000 萬元",
+      "B": "新臺幣 500 萬元",
+      "C": "新臺幣 1,500 萬元",
+      "D": "新臺幣 3,000 萬元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-023",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信投顧事業經營全權委託投資業務，下列何項屬其資金得運用之範圍？ 甲.從事短期票券 之附條件交易；乙.存放於金融機構；丙.國內信託業發行之貨幣市場共同信託基金受益證券",
+    "options": {
+      "A": "僅甲",
+      "B": "僅乙",
+      "C": "甲、乙",
+      "D": "甲、乙、丙皆是 <PARSED TEXT FOR PAGE: 3 / 14>"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-024",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業或投顧事業經營全權委託投資業務，依據全權委託操作辦法，其股東或關係企業為銀 行、保險公司、信託投資公司或其他金融機構者，下列何者應與全權委託投資業務分離？ 甲.投資部門參與有價證券投資決策人員；乙.信託部門關於有價證券投資之決策資訊",
+    "options": {
+      "A": "僅甲須分離",
+      "B": "僅乙須分離",
+      "C": "甲、乙皆須分離",
+      "D": "甲、乙無須分離"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-025",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業或證券投資顧問事業運用全權委託投資資產應分散投資，為全體全權委託投 資帳戶投資任一公司股票之股份總額，不得超過該公司已發行股份總數之比重為何？",
+    "options": {
+      "A": "10%",
+      "B": "20%",
+      "C": "30%",
+      "D": "無限制"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-026",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關全權委託保管機構之規範，下列何者正確？",
+    "options": {
+      "A": "全權委託保管機構由接受委任之投信或投顧事業指定",
+      "B": "甲銀行與接受委任之乙投顧公司具實質控制關係，則甲銀行不得擔任乙公司之全權委託保 管機構",
+      "C": "投信或投顧事業經營全權委託投資業務，應由客戶將資產委託全權委託保管機構保管或信 託移轉予保管機構",
+      "D": "若客戶本身為信託業者需指定另一家信託業者作為保管機構"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-027",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業行使投信基金持有股票之投票表決權相關規範，何者正確？",
+    "options": {
+      "A": "投票權僅能由受益憑證持有人親自為之",
+      "B": "投信事業應積極爭取被持有股票公司之經營權，以爭取受益憑證持有人利益",
+      "C": "投信事業出席股東會前，應將行使表決權之評估分析做成說明建檔",
+      "D": "證券投信事業應將股東會相關書面資料及記錄至少保存三年"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-028",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業為下列何者情事，應先報請金管會核准？ 甲.變更營業處所；乙.變更董事長；丙.變 更資本額；丁.變更公司名稱",
+    "options": {
+      "A": "乙、丙",
+      "B": "甲、丙、丁",
+      "C": "甲、乙、丙",
+      "D": "甲、乙、丙、丁"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-029",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業之業務人員，若經投資型保險商品業務員測驗合格，並經證券投資信託及顧 問法規測驗合格，得從事下列何種業務？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆可以",
+      "D": "選項"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-030",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業得接受私募股權基金相關機構委任，就該證券投資信託事業子公司擔任普通 合夥人之私募股權基金及受託管理之私募股權基金引介誰參與投資？",
+    "options": {
+      "A": "",
+      "B": "皆不可以",
+      "C": "選項",
+      "D": "選項"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-031",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業之發起人或持有已發行股份總數______以上之股東，不得兼為其他國內投信事業之 發起人。",
+    "options": {
+      "A": "5%",
+      "B": "10%",
+      "C": "15%",
+      "D": "20%"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-032",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者為投信事業依規定應設置之基本部門？ 甲.投資研究；乙.財務會計；丙.內部稽核； 丁.法務",
+    "options": {
+      "A": "甲、乙、丙、丁",
+      "B": "甲、乙、丙",
+      "C": "甲、乙",
+      "D": "乙、丙"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-033",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業之基金經理人，於證券投資信託事業決定運用證券投資信託基金從事下列何 種金融商品交易時起，至證券投資信託基金不再持有該標的止，不得從事該相同標的交易？ 甲.上市股票；乙.興櫃股票；丙.ETF；丁.股票期貨",
+    "options": {
+      "A": "甲、乙、丙、丁",
+      "B": "甲、乙、丙",
+      "C": "甲、乙、丁",
+      "D": "甲、乙"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-034",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司為證券投資信託事業，關於其自有資金之運用，下列敘述，何者正確？",
+    "options": {
+      "A": "得購置非營業用之不動產",
+      "B": "得購買國內政府債券或金融債券",
+      "C": "得購買國外之國庫券或商業票據",
+      "D": "得為保證、票據之背書、或提供財產供他人設定擔保 <PARSED TEXT FOR PAGE: 4 / 14>"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-035",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列證券投資信託事業之人員，何者於證券投資信託事業決定運用證券投資信託基金從事某種 公司股票及具股權性質之衍生性商品交易時起，至證券投資信託基金不再持有該公司股票及具 股權性質之衍生性商品時止，不得從事該公司股票及具股權性質之衍生性商品交易？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆不可以",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-036",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業引介高資產客戶參與投資子公司擔任普通合夥人之私募股權基金，不得超過 多少人？",
+    "options": {
+      "A": "35 人",
+      "B": "99 人",
+      "C": "250 人",
+      "D": "無限制"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-037",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依投顧事業設置標準第五條規定，成立投顧事業之實收資本額不得少於新臺幣多少元？",
+    "options": {
+      "A": "1,000 萬元",
+      "B": "2,000 萬元",
+      "C": "3,000 萬元",
+      "D": "4,000 萬元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-038",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列廣告內容，何者未違反投信投顧公會廣告及營業活動行為規範之規定？",
+    "options": {
+      "A": "固定收益基金內容述及：兼顧中長期保本穩健之固定收益商品",
+      "B": "廣告文宣中列有：「未持有傳聞被查帳公司之股票，請安心投資」之字樣",
+      "C": "廣告內容述及基金經理人時標示：華爾街聞名債券投資大師",
+      "D": "採數量模型操作之基金：標示過去基金績效之模擬"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-039",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投信及投顧公司負責人及業務人員之到職、離職及變更等異動事項，係向何機關登錄？",
+    "options": {
+      "A": "投信投顧公會",
+      "B": "金管會",
+      "C": "證券商業同業公會",
+      "D": "經濟部"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-040",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投顧事業為辦理家族辦公室整合顧問業務，得與提供哪些服務之專業人士或業者合作，協助客 戶進行以家業傳承與財富傳承為目的之顧問業務？ 甲.信託；乙.財務、會計；丙.法律；丁. 稅務；戊.慈善；己.教育服務",
+    "options": {
+      "A": "甲、乙、丙、丁、戊、己",
+      "B": "甲、乙、丙、丁、戊",
+      "C": "甲、乙、丙、丁",
+      "D": "乙、丙、丁"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-041",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依據「證券投資顧問事業從業人員行為準則」，證券投資顧問事業之經手人員，除有正當理由 並事先以書面報經督察主管或其他由高階管理階層所指定之人允許者，其個人帳戶買入（賣 出）某種股票後多少期間內不得再行賣出（買入）？",
+    "options": {
+      "A": "一週",
+      "B": "七個營業日內",
+      "C": "三個月",
+      "D": "三十日"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-042",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲為 X 證券投資顧問事業董事，乙為甲之配偶、丙為甲之親兄弟、丁為甲之祖父，下列關於 甲、乙、丙、丁擔任職務之敘述，何者正確？",
+    "options": {
+      "A": "若甲擔任其他票券金融公司之董事、監察人，推定有利益衝突之情事",
+      "B": "若乙擔任其他證券投資信託事業之董事、監察人，推定有利益衝突之情事",
+      "C": "若丙擔任其他證券投資顧問事業之董事、監察人，推定有利益衝突之情事",
+      "D": "若丁擔任其他金融控股公司之董事、監察人，推定有利益衝突之情事"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-043",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投顧事業之證券分析人員在「廣播或電視媒體」及「報章雜誌」，可否就個別有價證券未來之 價位作研判預測？",
+    "options": {
+      "A": "「廣播或電視媒體」可、「報章雜誌」不可",
+      "B": "「廣播或電視媒體」不可、「報章雜誌」可",
+      "C": "二者均不可",
+      "D": "二者均可"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-044",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投顧事業於舉辦投資分析活動時，對推介之投資標的為使人認為確可獲利之類似文字或表示， 可引用下列何者作宣傳報導？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆不得引用",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-045",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某投信基金經理人利用職務所獲知之資訊，在所經理之台股基金買進特定股票前，先透過人頭 帳戶買進該個股，待所經理台股基金進場買進股價上漲時，人頭帳戶再趁機出清獲利，同時所 經理之基金因高買低賣，使基金資產受損。上述投信基金經理人利用職務上所知悉之訊息，從 事違背職務、損及基金資產行為，依投信投顧法第 105 條之 1 特別背信罪之刑責為何？",
+    "options": {
+      "A": "處 3 年以上、10 年以下有期徒刑",
+      "B": "處 1 年以上、7 年以下有期徒刑",
+      "C": "處 5 年以下有期徒刑",
+      "D": "處 2 年以下有期徒刑 <PARSED TEXT FOR PAGE: 5 / 14>"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-046",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業、總代理人及基金銷售機構與常態性於網路分享資訊者(網紅)，就基金商品 從事廣告及營業活動應遵循之行為規範，何者為非？",
+    "options": {
+      "A": "網紅所發表之資訊內容，應依基金公開說明書及簡式公開說明書所載之內容說明，並同時 敘明風險",
+      "B": "與網紅合作之事業應建立事前、事中及事後檢核管理機制，並於內部控制制度中明定",
+      "C": "證券投資信託事業發現有未合作之網紅針對所發行之基金散布偏頗不實言論者，因無合作 關係，故無須發布澄清說明",
+      "D": "網紅所發表之資訊內容，進行基金之付費置入性行銷廣告者，網紅應明顯揭露或宣讀「○ ○公司廣告文宣」、「○○公司行銷資訊」、或「○○公司贊助播出」等相類詞語"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-047",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "銷售機構之銷售人員銷售哪些基金時，應注意要求投資人簽署風險預告書後始得投資？ 甲. 非投資等級債券基金；乙.槓桿型指數股票型基金；丙.反向型指數股票型基金；丁.非投資等級 債券指數股票型基金",
+    "options": {
+      "A": "甲、丙",
+      "B": "乙、丙",
+      "C": "甲、乙、丙",
+      "D": "甲、乙、丙、丁"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-048",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關證券投資信託及顧問法第 105 條之 1 之特別背信罪，下列敘述何者有誤？",
+    "options": {
+      "A": "適用對象包括證券投資信託事業、證券投資顧問事業之董事、監察人、經理人或受僱人",
+      "B": "須有意圖為自己或第三人不法之利益，或損害證券投資信託基金資產、委託投資資產之利 益，而為違背其職務之行為",
+      "C": "須致生損害於證券投資信託基金資產、委託投資資產或其他利益者達 500 萬元",
+      "D": "得處 3 年以上 10 年以下有期徒刑，得併科新臺幣 1 千萬元以上 2 億元以下罰金"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-049",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某基金以每月配息率為廣告主要訴求，以下哪種情況未違反廣告規範？",
+    "options": {
+      "A": "以預期配息比率為廣告文宣之主要標題",
+      "B": "揭示年化配息率或年化配息金額",
+      "C": "該基金涉及對新臺幣走勢之臆測",
+      "D": "若基金可能以其本金支付配息時，於基金名稱後方以粗體或顯著顏色及相同大小字體加註 「基金之配息來源可能為本金」警語"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_law-050",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲投信公司於本國募集投資於海外之投信基金，製作廣告時可以下列何種方式宣傳？",
+    "options": {
+      "A": "預計明年之投資報酬率達 15%以上",
+      "B": "該區域經濟穩定成長，是絕對安全、無風險之投資環境",
+      "C": "預測新臺幣將再貶值",
+      "D": "刊登自成立以來全部績效 <PARSED TEXT FOR PAGE: 6 / 14> 115 年第 3 次投信投顧業務員資格測驗試題"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－投信投顧相關法規",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-001",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "一般來說，不論是買權（Call Options）或賣權（Put Options），距到期日愈近，則時間價 值：",
+    "options": {
+      "A": "視情況而定",
+      "B": "愈低",
+      "C": "愈高",
+      "D": "時間與權利金價格無關"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-002",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關基金之敘述何者正確？甲.開放型基金期限和規模不固定；乙.封閉型基金則是以淨值 贖回，所以不會有折價之現象；丙.投資保本型基金最少可以領回全部本金；丁.指數型基金的 績效與大盤股價指數有一致性",
+    "options": {
+      "A": "僅甲、丁",
+      "B": "僅乙、丁",
+      "C": "甲、乙、丁",
+      "D": "甲、乙、丙"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-003",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有一檔封閉式基金在 2025 年 12 月 31 日的資產市值為 100,000,000 元，負債為 4,000,000 元，發行在外股數為 10,000,000 股，若 12 月 31 日收盤價為 8 元，請試算基金的淨值為何？",
+    "options": {
+      "A": "9.6 元",
+      "B": "8 元",
+      "C": "6.8 元",
+      "D": "10.2 元"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-004",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲債券 6 個月的折現因子（Discount Factor）為 0.99，在 6 個月後該債券之價格為 15,000 元，目前該債券之價格為多少？",
+    "options": {
+      "A": "14,700 元",
+      "B": "14,850 元",
+      "C": "15,000 元",
+      "D": "14,500 元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-005",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "在其他條件相同的情況下，愈接近到期日，可轉換公司債的價格會如何？",
+    "options": {
+      "A": "愈低",
+      "B": "愈高",
+      "C": "不變",
+      "D": "不一定"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-006",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關債券存續期間之敘述，下列何者正確？甲.是衡量現金流量之平均到期期間；乙.採用簡單 平均之計算方式；丙.可用以衡量債券之利率風險",
+    "options": {
+      "A": "僅甲、乙",
+      "B": "僅乙、丙",
+      "C": "僅甲、丙",
+      "D": "甲、乙、丙"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-007",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某公司的預期權益報酬率是 6%，若該公司的股利政策為發放 60%之現金股利，則在無外部融 資假設下，其預期盈餘成長率是：",
+    "options": {
+      "A": "2.4%",
+      "B": "3%",
+      "C": "4%",
+      "D": "5%"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-008",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關漲跌指標 ADR 之敘述，何者錯誤？",
+    "options": {
+      "A": "又稱為迴歸式的騰落指標",
+      "B": "構成的理論基礎是鐘擺原理",
+      "C": "主要研判股市是否處於超買或超賣",
+      "D": "ADR 愈大，顯示股市處於超賣，應考慮買進"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-009",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "出現上升三角形型態所代表的股價走勢為何？",
+    "options": {
+      "A": "是股價上升過程中出現盤整的繼續型態",
+      "B": "是股價上升過程中準備反轉向下的型態",
+      "C": "是股價上升過程中出現股價暴漲型態",
+      "D": "是股價出現橫向盤整的型態"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-010",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "一家上市公司進口原物料占生產成本比重為 50%，同時其產品出口比重亦為 50%，當新臺幣 升值時，該公司可能會出現：",
+    "options": {
+      "A": "匯兌收益",
+      "B": "匯兌損失",
+      "C": "存貨利潤",
+      "D": "存貨損失"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-011",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "其它條件相同，未上市股票相較於上市股票，投資人可接受的本益比：",
+    "options": {
+      "A": "較高",
+      "B": "較低",
+      "C": "不一定，視總體環境而定",
+      "D": "不一定，視投資人風險偏好而定"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-012",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "在其他條件不變下，根據 CAPM，如果市場所有投資人預期通貨膨脹將會升高，則：",
+    "options": {
+      "A": "市場風險溢酬將會增加",
+      "B": "證券市場線之斜率將會變大",
+      "C": "所有證券之貝它係數將會提高",
+      "D": "所有證券之期望報酬率將會提高"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-013",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "為了規避選時之風險，可採取：",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆非 <PARSED TEXT FOR PAGE: 7 / 14>",
+      "D": "選項"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-014",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "關於「效率投資組合」的敘述，何者有誤？",
+    "options": {
+      "A": "效率投資組合必定限制在可行投資組合集合內（Feasible Set）",
+      "B": "在固定的風險水準下，預期報酬最高",
+      "C": "其各證券的預期報酬必為彼此獨立",
+      "D": "在固定的預期報酬率下，其風險最低"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-015",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "何者會改變公司之每股淨值？甲.盈餘轉增資；乙.發放現金股利；丙.依規定提撥法定盈餘公 積；丁.股票分割",
+    "options": {
+      "A": "僅甲、丙",
+      "B": "僅乙、丙、丁",
+      "C": "僅甲、乙、丁",
+      "D": "甲、乙、丙、丁均會"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-016",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者列有對債權人較為有利之條款？甲.可轉換公司債；乙.可贖回公司債；丙.附認股權公 司債",
+    "options": {
+      "A": "僅甲、乙",
+      "B": "僅乙、丙",
+      "C": "僅甲、丙",
+      "D": "甲、乙、丙"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-017",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "若債券殖利率不隨到期期間改變，則當債券越接近到期期間時，其溢價或折價的縮小變化速 度：",
+    "options": {
+      "A": "遞減",
+      "B": "不變",
+      "C": "遞增",
+      "D": "溢價遞增折價遞減"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-018",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某股票在除權交易日前一天收盤價為 100 元，若盈餘轉增資配股率 15%，資本公積轉增資配 股率 10%，則除權參考價為：",
+    "options": {
+      "A": "64 元",
+      "B": "72 元",
+      "C": "69.5 元",
+      "D": "80 元"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-019",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "當多頭市場出現竭盡缺口（Exhaustion Gap）時，表示：",
+    "options": {
+      "A": "上升行情即將結束",
+      "B": "買進股票的良好時機",
+      "C": "跌勢接近尾聲",
+      "D": "盤整即將結束"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-020",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司資產負債表中，有 650 萬元之資產，350 萬元之負債，假設甲公司股票流通在外股數 為 10 萬股，且目前股票市價為 90 元，請問該公司股票之市價淨值比為：",
+    "options": {
+      "A": "2",
+      "B": "2.5",
+      "C": "3",
+      "D": "1.5"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-021",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "資本市場線上，在市場投資組合之左下方的投資組合，其投資於市場投資組合之權重為：",
+    "options": {
+      "A": "等於 100%",
+      "B": "大於 100%",
+      "C": "在 0 與 100%之間",
+      "D": "小於 0"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-022",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "在 CAPM 模式中，若已知市場的預期報酬為 18%，而甲股票的β值為 0，無風險利率為 6%，試問該股票的預期報酬率為何？",
+    "options": {
+      "A": "6%",
+      "B": "12%",
+      "C": "14%",
+      "D": "16%"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-023",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "臺灣 50 指數 ETF 與一般開放型基金之比較，下列何者正確？甲.在基金管理費用上，臺灣 50 指數 ETF 較低，一般開放型基金較高；乙.臺灣 50 指數 ETF 可以放空，一般開放型基金則不 行；丙.兩者均無折溢價的問題",
+    "options": {
+      "A": "僅甲、乙",
+      "B": "僅乙、丙",
+      "C": "僅甲、丙",
+      "D": "甲、乙、丙均正確"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-024",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "當投資者判斷市場處於空頭行情時，不應採取下列何者策略？",
+    "options": {
+      "A": "增加固定收益證券之比重",
+      "B": "提高投資組合之貝它係數",
+      "C": "增加現金比重",
+      "D": "降低風險性資產比重"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-025",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "在轉換公司債資產交換的交易流程中，證券商與債券投資人於契約生效日所需交換之資產，下 列何者「不正確」？",
+    "options": {
+      "A": "證券商將轉換公司債交付給債券投資人",
+      "B": "債券投資人將契約名目本金交付證券商",
+      "C": "證券商將轉換公司債轉換權交給債券投資人",
+      "D": "債券投資人需承擔發行公司之信用風險"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-026",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列哪一種損益不會在「其他綜合損益」中列示？",
+    "options": {
+      "A": "將子公司報表由功能性貨幣換算為母公司表達貨幣之外幣換算差額",
+      "B": "資產重估價增值",
+      "C": "離職福利成本",
+      "D": "透過其他綜合損益按公允價值衡量金融資產之未實現損益 <PARSED TEXT FOR PAGE: 8 / 14>"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-027",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "奈川公司 X1 年度申報所得稅時有營業虧損$30,000，若該公司以前年度皆無虧損且預估 X2 年度課稅所得將大於$30,000，則於 X1 年底可認列何種項目？",
+    "options": {
+      "A": "應收退稅款",
+      "B": "遞延所得稅資產",
+      "C": "預付 X1 年度所得稅",
+      "D": "不能認列任何資產"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-028",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關短期償債能力之敘述，何者正確？",
+    "options": {
+      "A": "獲利能力好，償債能力亦佳",
+      "B": "流動比率至少應保持 150%",
+      "C": "應同時評估流動資產之品質",
+      "D": "最好持有高比例之現金"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-029",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "豪景公司 X1 年底之流動比率為 1.3，負債比率為 0.375。流動資產為$1,000,000，總資產為 $4,000,000。若該公司 X1 年之淨利為$750,000 並曾宣告$250,000 之現金股利、$250,000 之 股票股利，且無其他影響權益之交易，則該公司 X1 年初之權益金額為：",
+    "options": {
+      "A": "$1,750,000",
+      "B": "$2,000,000",
+      "C": "$2,250,000",
+      "D": "$2,500,000"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-030",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "法定盈餘公積之性質屬於：",
+    "options": {
+      "A": "資本公積",
+      "B": "特別盈餘公積",
+      "C": "保留盈餘",
+      "D": "營運資金"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-031",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "根據國際財務報導準則(IFRS)，下列何者屬於「不可辨認無形資產」？",
+    "options": {
+      "A": "專利權",
+      "B": "客戶關係",
+      "C": "軟體",
+      "D": "商譽"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-032",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "企業於年度中，以現金於市場購入該企業之股票（即庫藏股票），假定企業的淨利不變下，將 會增加以下何種比率？ 甲.負債比率；乙.每股盈餘；丙.權益報酬率",
+    "options": {
+      "A": "甲和乙會增加",
+      "B": "乙和丙會增加",
+      "C": "甲、乙和丙都會增加",
+      "D": "甲、乙和丙都不會增加"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-033",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某企業因計畫興建廠房，發行 10 年期長期公司債，發行時票面利率低於市場利率故折價發 行，其帳上應該如何處理？",
+    "options": {
+      "A": "一次認列折價總額為利息費用",
+      "B": "一次認列折價總額為利息收入",
+      "C": "折價總額應列為長期負債的減項再分期攤銷",
+      "D": "折價總額應列為長期負債的加項再分期攤銷"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-034",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司在 X1 年初以$600,000 購入一棟投資物業，採用公允價值模式進行後續衡量。X3 年底 公允價值為$650,000，X4 年底公允價值降至$620,000。該公司應在 X4 年財務報表中認列的 損益為多少？",
+    "options": {
+      "A": "$0",
+      "B": "$30,000 損失",
+      "C": "$30,000 收益",
+      "D": "$50,000 損失"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-035",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "大林公司去年度的銷貨毛利為 2,000 萬元，毛利率為 20%，稅前純益率為 10%，企業的所得 稅率為 17%，該公司去年度的淨利為：",
+    "options": {
+      "A": "622.5 萬元",
+      "B": "102 萬元",
+      "C": "124.5 萬元",
+      "D": "830 萬元"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-036",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "民雄公司去年底財務報表上列有銷貨毛利 6,000 萬元，營業費用 1,000 萬元，營業外收入 200 萬元，營業外費用 2,000 萬元，遞延所得稅 1,000 萬元，所得稅費用 500 萬元，則其稅後淨 利為：",
+    "options": {
+      "A": "2,700 萬元",
+      "B": "1,700 萬元",
+      "C": "2,300 萬元",
+      "D": "3,200 萬元"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-037",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者非為有價證券評等所選用之標準？",
+    "options": {
+      "A": "資本結構",
+      "B": "股價之穩定性",
+      "C": "發行股數",
+      "D": "每股帳面金額"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-038",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關生產機器設備的重置支出問題，其決策目標為何？",
+    "options": {
+      "A": "生產的未來成本極小化",
+      "B": "生產的內部成本極小化",
+      "C": "生產的收益極小化",
+      "D": "生產成本的現值極小化"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-039",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "一公司的本益比會受到下列何者的影響？ 甲.折舊政策；乙.利息是否資本化",
+    "options": {
+      "A": "僅甲",
+      "B": "僅乙",
+      "C": "甲和乙都不對",
+      "D": "甲和乙都對 <PARSED TEXT FOR PAGE: 9 / 14>"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-040",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "根據我國 IFRS3「企業合併」，當收購方取得被收購方的全部股份時，收購方應如何認列商 譽？",
+    "options": {
+      "A": "將移轉對價減去被收購方可辨認淨資產的公允價值",
+      "B": "將被收購方資產的帳面金額相加",
+      "C": "按照收購方的股東權益比例認列",
+      "D": "僅對持有超過 50%的股權進行認列"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-041",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "當收購者在企業合併中發行固定數量的股份作為或有對價時，應如何分類？",
+    "options": {
+      "A": "分類為權益工具，且收購日後不得重新衡量",
+      "B": "分類為金融負債，且收購日後得重新衡量",
+      "C": "分類為其他綜合收益，並於收購日後得調整",
+      "D": "分類為短期負債"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-042",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某公司於 20X1 年 12 月 1 日與客戶簽訂一份合約，銷售一批商品，價格為$100,000，成本為 $60,000。合約規定客戶需於 20X1 年 12 月 15 日支付 50%的款項，剩餘款項於 20X2 年 1 月 15 日支付。商品於 20X1 年 12 月 10 日交付給客戶。根據 IFRS15，該公司應於何時認列收 入？",
+    "options": {
+      "A": "20X1 年 12 月 1 日",
+      "B": "20X1 年 12 月 10 日",
+      "C": "20X1 年 12 月 15 日",
+      "D": "20X2 年 1 月 15 日"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-043",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "竹圍公司 X1 年度的會計事項如下：支付所得稅$300,000、發放現金股利$560,000、購買設 備支付現金$892,500、發行普通股獲得現金$1,000,000、出售土地獲得現金$1,312,500、出 售設備獲得現金$995,000。請問：該公司 X1 年度投資活動現金流量為多少？",
+    "options": {
+      "A": "$855,000",
+      "B": "$1,315,000",
+      "C": "$1,415,000",
+      "D": "$1,885,000"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-044",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司於 X1 年初支付$900,000 購入一台設備，該設備的使用年限為 10 年，無殘值，甲公司 採用直線法折舊。於 X4 年初，甲公司決定對設備進行改良，成本共計$200,000，並將剩餘使 用年限重新估計為 7 年。請問甲公司 X4 年的折舊費用為何？",
+    "options": {
+      "A": "$117,369",
+      "B": "$122,568",
+      "C": "$118,571",
+      "D": "$142,633"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-045",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "一般而言，如果舉債經營所得到的報酬率高於舉債所負擔的利率，則對權益報酬率的影響將 是：",
+    "options": {
+      "A": "權益報酬率會下降",
+      "B": "權益報酬率會上升",
+      "C": "權益報酬率不受影響",
+      "D": "視舉債之期間（流動或非流動）而定"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-046",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "製造業公司發行 10 年期公司債所產生的利息費用在財務報表上應列為哪個項目之下？",
+    "options": {
+      "A": "銷售費用",
+      "B": "管理費用",
+      "C": "長期負債",
+      "D": "營業外費用"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-047",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司去年度銷貨總額為 700 萬元，銷貨退回 50 萬元，已知其期初存貨與期末存貨皆為 110 萬元，本期進貨 300 萬元，另有銷售費用 50 萬元，管理費用 62 萬元，銷貨折扣 50 萬元，請 問其銷貨毛利率是多少？",
+    "options": {
+      "A": "30%",
+      "B": "40%",
+      "C": "50%",
+      "D": "60%"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-048",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司持有一項按公允價值衡量且其變動計入其他綜合損益的股權投資，該投資的初始成本為 $500,000。X2 年底公允價值為$550,000，X3 年底公允價值為$520,000。請問在 X3 年應認 列多少其他綜合損益？",
+    "options": {
+      "A": "$20,000",
+      "B": "-$20,000",
+      "C": "-$30,000",
+      "D": "-$50,000"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-049",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者會增加可轉換公司債的價值？",
+    "options": {
+      "A": "凍結期間變長",
+      "B": "股票價格波動變大",
+      "C": "股票股息的發放多",
+      "D": "轉換期間短"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_investment-050",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_investment",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "根據我國採用的 IFRS10「合併財務報表」，母公司如何在合併財務報表中表達非控制權益？",
+    "options": {
+      "A": "在權益部分單獨列示",
+      "B": "在負債部分列示",
+      "C": "在資產部分列示",
+      "D": "不在合併報表中反映 <PARSED TEXT FOR PAGE: 10 / 14> 115 年第 3 次投信投顧業務員資格測驗試題"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券投資與財務分析",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-001",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "股份有限公司依公司法規定申請停止公開發行時，應由代表已發行股份總數___以上之股東出 席股東會，以出席股東表決權___以上同意行之。(公司章程有較高規定從其規定)",
+    "options": {
+      "A": "四分之三，三分之二",
+      "B": "三分之二，三分之二",
+      "C": "三分之二，二分之一",
+      "D": "三分之二，四分之三"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-002",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "股東具有下列何種資格者得以書面記明提議事項及理由請求董事會召集股東臨時會？",
+    "options": {
+      "A": "繼續一年以上持有已發行股份總數百分之三以上股份",
+      "B": "繼續一年以上持有已發行股份總數百分之一以上股份",
+      "C": "繼續二年以上持有已發行股份總數百分之三以上股份",
+      "D": "持有已發行股份總數百分之五以上股份即可"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-003",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者非為公司法第 208 條之 1 第一項規定選任臨時管理人之要件？",
+    "options": {
+      "A": "董事會不為或不能行使職權",
+      "B": "致公司有受損害之虞",
+      "C": "法院因利害關係人之聲請",
+      "D": "法院因律師之聲請"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-004",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "哪些公司應設置薪資報酬委員會？",
+    "options": {
+      "A": "公開發行公司",
+      "B": "興櫃公司",
+      "C": "上市及上櫃公司",
+      "D": "上市、上櫃及興櫃公司"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-005",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "公開發行公司內部稽核主管之任免，應經下列何者通過？",
+    "options": {
+      "A": "股東會",
+      "B": "董事會",
+      "C": "監察人",
+      "D": "臺灣證券交易所"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-006",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "上市公司每年年度稽核計畫，應包括下列哪項管理？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆是",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-007",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "公開發行公司下列何者於股票轉讓前無須向主管機關進行事前申報作業？",
+    "options": {
+      "A": "董事、監察人及經理人",
+      "B": "經理人之配偶及未成年子女",
+      "C": "持有股份超過股份總額百分之十之股東",
+      "D": "一般職員"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-008",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者為非？",
+    "options": {
+      "A": "證券商須為股份有限公司",
+      "B": "證券商公司名稱應標明證券之字樣",
+      "C": "非證券商不得使用類似證券商之名稱",
+      "D": "外國人不得投資我國證券商"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-009",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商僅經營自行買賣特定外國債券業務者，其持有外國有價證券部位之總額，不得超過淨值 之多少比例？",
+    "options": {
+      "A": "百分之三十",
+      "B": "百分之五十",
+      "C": "百分之六十",
+      "D": "百分之七十"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-010",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "目前臺灣證券交易所之組織屬於：",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆非",
+      "D": "選項"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-011",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "上市公司以年度盈餘提撥一定比率為基層員工調整薪資或分派酬勞，以下敘述何者錯誤？",
+    "options": {
+      "A": "應於章程訂明",
+      "B": "基層員工係指薪資水準低於一定金額者，可包括經理人",
+      "C": "公司之基層員工範圍應提董事會決議",
+      "D": "公司之基層員工範圍應定期評估是否需進行調整，並納入內部控制制度中"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-012",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "「證券交易法」中所謂「利用他人名義持有股票」係指：",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆是 <PARSED TEXT FOR PAGE: 11 / 14>",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-013",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "根據證券發行人財務報告編製準則所定義之流動資產項目，可包括為交易目的而持有，或預期 於多久期間內實現之資產？",
+    "options": {
+      "A": "於資產負債表日後十二個月內",
+      "B": "於資產負債表日後九個月內",
+      "C": "營業期間六個月內",
+      "D": "於資產負債表日後六個月內"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-014",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "公開發行股票之公司，得對符合主管機關所定條件之自然人、法人或基金及該公司或其關係企 業之董事、監察人及經理人之人進行有價證券之私募，前揭應募人總數，不得超過幾人？",
+    "options": {
+      "A": "三十五人",
+      "B": "五十人",
+      "C": "九十九人",
+      "D": "七十人"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-015",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商職員已辦妥離職手續離職，則證券商對離職員工之行為於何時方可免責？",
+    "options": {
+      "A": "確定完成離職手續時",
+      "B": "離職生效日起",
+      "C": "依法辦妥異動登記後",
+      "D": "依法辦妥退保事宜"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-016",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商兼營信託業務應申請兼營全權委託投資業務門檻金額為何？",
+    "options": {
+      "A": "接受客戶原始信託財產達新臺幣五百萬元以上",
+      "B": "接受客戶原始信託財產達新臺幣一千萬元以上",
+      "C": "接受客戶原始信託財產達新臺幣一千五百萬元以上",
+      "D": "接受客戶原始信託財產達新臺幣二千萬元以上"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-017",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商辦理融資融券，其淨值應達新臺幣多少元？",
+    "options": {
+      "A": "2 億",
+      "B": "3 億",
+      "C": "5 億",
+      "D": "10 億"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-018",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關指數股票型基金之敘述，何者錯誤？",
+    "options": {
+      "A": "以追蹤、模擬或複製標的指數表現，並在證券交易市場交易之基金",
+      "B": "除原型指數股票型基金外，已開放槓桿型與反向型",
+      "C": "指數股票型基金得以單一連結符合境外基金管理辦法第 26 條規定條件之境外指數股票型基 金",
+      "D": "因應投資策略所需，投資於基金受益憑證之總金額，不得超過本基金淨資產價值之百分之 五十"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-019",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "境外基金之投資組合不得以中華民國證券市場為主要之投資地區，其投資於中華民國證券市場 之比率不得超過其淨資產價值之多少比例？",
+    "options": {
+      "A": "百分之三十",
+      "B": "百分之五十",
+      "C": "百分之六十",
+      "D": "百分之七十"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-020",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "「證券交易法」所稱的主管機關，係指哪一機關？",
+    "options": {
+      "A": "財政部",
+      "B": "財政部",
+      "C": "金融監督管理委員會",
+      "D": "國家發展委員會"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-021",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "得為融資融券交易之股票有下列情事者，證券交易所及證券櫃檯買賣中心得公告暫停該股票之 融資融券交易？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆是",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-022",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依「證券投資信託事業證券投資顧問事業經營全權委託投資業務管理辦法」規定，證券投資信 託事業或證券投資顧問事業以委任方式經營全權委託投資業務，有關資產保管之方式下列何者 正確？",
+    "options": {
+      "A": "應由證券投資信託事業或證券投資顧問事業將資產委託全權委託保管機構保管",
+      "B": "應由客戶將資產信託移轉予保管機構",
+      "C": "應由客戶將資產委託證券投資信託事業",
+      "D": "應由客戶將資產委託證券投資顧問事業 <PARSED TEXT FOR PAGE: 12 / 14>"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-023",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依「證券投資顧問事業負責人與業務人員管理規則」規定，所稱業務人員，指為證券投資顧問 事業從事下列業務之人員？甲、法令遵循；乙、從事證券投資分析活動；丙、從事證券投資分 析講授或出版；丁、辦理境外基金之募集、銷售及私募；戊、內部稽核；己、主辦會計",
+    "options": {
+      "A": "甲、乙、丙、丁、戊、己",
+      "B": "僅甲、乙、丙、己",
+      "C": "僅甲、丁、戊、己",
+      "D": "僅丙、丁、戊、己"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-024",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "若仲裁機構超過期限尚未選定仲裁人，當事人得聲請哪一機構為其選定？",
+    "options": {
+      "A": "中華民國仲裁協會",
+      "B": "證券商同業公會",
+      "C": "金融監督管理委員會",
+      "D": "法院"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-025",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者有代理發行人交付公開說明書之義務並應負責任？",
+    "options": {
+      "A": "該公司之簽證會計師",
+      "B": "證券經紀商",
+      "C": "證券承銷商",
+      "D": "證券自營商"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-026",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者為證券商簡易分支機構得辦理之營業項目？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆是",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-027",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "金融監督管理委員會審核有價證券之募集與發行、公開招募、補辦公開發行、無償配發新股與 減少資本等案件，係採取下列何種方式進行之？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆非",
+      "D": "選項"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-028",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "發行人總括申報發行公司債經申報生效後，有下列何種情形發生，即告終止？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆是",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-029",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列關於公司發行有價證券之描述，何者錯誤？",
+    "options": {
+      "A": "上市公司得發行特別股與認股權分離之附認股權特別股",
+      "B": "上櫃公司得發行特別股與認股權分離之附認股權特別股",
+      "C": "興櫃股票公司得發行特別股與認股權分離之附認股權特別股",
+      "D": "未上市或未在證券商營業處所買賣之公司得發行特別股與認股權分離之附認股權特別股"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-030",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證交法明定下列哪類公司應於其章程訂明，以年度盈餘提撥一定比率為基層員工調整薪資或分 派酬勞？",
+    "options": {
+      "A": "僅上市公司",
+      "B": "僅上櫃公司",
+      "C": "上市及上櫃公司",
+      "D": "法規未規定"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-031",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商辦理初次上市、上櫃承銷案件，受理詢價圈購之對象，如有下列何者參與詢價圈購，應 拒絕之？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆應拒絕",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-032",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "初次上市櫃承銷案件如採競價拍賣方式辦理時，原則上每一得標人最高得標數量不得超過該次 對外公開銷售部分之百分之幾？",
+    "options": {
+      "A": "1%",
+      "B": "5%",
+      "C": "10%",
+      "D": "無限制"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-033",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關證券商經營特定外國債券業務，以下哪些債券可列入特定外國債券範圍？甲.信用評等一 定等級以上之外國中央政府債券；乙.信用評等一定等級以上之外國公司債券；丙.可轉換公司 債;丁.不動產抵押貸款債券",
+    "options": {
+      "A": "僅甲",
+      "B": "僅甲、乙",
+      "C": "僅甲、乙、丙",
+      "D": "甲、乙、丙、丁皆可"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-034",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列權證影響因素中，何者與認購權證價格變動方向相反？",
+    "options": {
+      "A": "執行價格",
+      "B": "股價",
+      "C": "距到期時間",
+      "D": "利率 <PARSED TEXT FOR PAGE: 13 / 14>"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-035",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "關於 ETF 折溢價風險，下列何者錯誤？",
+    "options": {
+      "A": "折價是市價低於淨值，可能因市場需求不足造成",
+      "B": "買賣前應注意 ETF 的折溢價，儘量避免交易市價偏離淨值過大的 ETF",
+      "C": "溢價是市價高於淨值，溢價表示買盤熱絡，應該趕快跟著搶購",
+      "D": "ETF 達發行額度上限，發行人無法再受理申購時，ETF 可能會持續溢價"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-036",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "關於公開發行公司出席股東會使用委託書之用紙，下列敘述何者正確？",
+    "options": {
+      "A": "以公司印發者為限，且其格式須符合「公開發行公司出席股東會使用委託書規則」之規定",
+      "B": "須為公司所印發之任何格式且必要時，得就正本影印使用",
+      "C": "須為公司所印發之正本或其影本，其格式應依公司章程之規定",
+      "D": "須為公司所印發之正本，其格式由公司就當次股東會議案內容訂定"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-037",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "國內上市上櫃公司如扣除累積虧損仍有獲利，基層員工調整薪資或分派酬勞之相關資訊，需在 何時申報？",
+    "options": {
+      "A": "董事會決議後二日內申報",
+      "B": "董事會決議後十日內申報",
+      "C": "薪資報酬委員會決議後二日內申報",
+      "D": "薪資報酬委員會決議後十日內申報"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-038",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "股東常會及股東臨時會之停止過戶期間，可進行以下何種行為？甲.轉換公司債請求轉換；乙. 附認股權公司債請求認股",
+    "options": {
+      "A": "僅甲可",
+      "B": "僅乙可",
+      "C": "甲、乙皆可",
+      "D": "甲、乙皆不可"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-039",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "申請以科技事業上市之發行公司，其實收資本額至少應達新臺幣多少以上？",
+    "options": {
+      "A": "一億元",
+      "B": "三億元",
+      "C": "五億元",
+      "D": "十億元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-040",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "企業申請股票在櫃檯買賣，公司內部人及該等內部人持股逾 50%之法人以外之記名股東人數 不少於 300 人外，其所持股份總額應符合：",
+    "options": {
+      "A": "占發行股份總額 20%以上或逾 1,000 萬股",
+      "B": "占發行股份總額 10%以上或逾 1,000 萬股",
+      "C": "占發行股份總額 30%以上或逾 1,500 萬股",
+      "D": "無限制"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-041",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "上櫃公司若經申請變更公司名稱經核准後，應於連續多長期間內將此訊息公告於證券櫃買中心 指定網站之重大訊息？",
+    "options": {
+      "A": "六個月",
+      "B": "三個月",
+      "C": "二個月",
+      "D": "一個月"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-042",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "於店頭市場，推薦證券商自其推薦一般類股票於櫃檯買賣之日起，滿多久期限後才可辭任？",
+    "options": {
+      "A": "3 個月",
+      "B": "6 個月",
+      "C": "1 年",
+      "D": "2 年"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-043",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券自營商為債券附條件買賣時，其約定之買回或賣回期間，最長不得超過多久：",
+    "options": {
+      "A": "3 個月",
+      "B": "6 個月",
+      "C": "1 年",
+      "D": "3 年"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-044",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商經營櫃檯買賣，下列敘述何者正確？",
+    "options": {
+      "A": "證券承銷商不得自行買入或賣出，但得代客買賣",
+      "B": "證券自營商，應自行買入或賣出，亦得代客買賣",
+      "C": "證券經紀商，應自行買入或賣出，但不得代客買賣",
+      "D": "兼具證券自營商及經紀商者，於每次買賣時之書面文件區別自行或代客買賣"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-045",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "黃金現貨之申報買賣價格之最低單位為新臺幣多少？",
+    "options": {
+      "A": "10 元",
+      "B": "1 元",
+      "C": "0.1 元",
+      "D": "0.01 元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-046",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "櫃買中心黃金現貨交易平台交易時間為何？",
+    "options": {
+      "A": "9:00~13:30",
+      "B": "9:00~14:00",
+      "C": "9:00~15:00",
+      "D": "9:00~15:30"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-047",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券商辦理融資融券業務，取得融券賣出價款及融券保證金，不得為下列何項之運用？",
+    "options": {
+      "A": "作為其辦理融資業務之資金來源",
+      "B": "銀行存款",
+      "C": "作為向證券交易所借券系統之擔保",
+      "D": "從事放款業務"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-048",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關資券相抵沖銷交易之敘述下列何者錯誤？",
+    "options": {
+      "A": "應事先與證券商簽訂概括授權之同意書",
+      "B": "於成交日之次日以現券償還融券",
+      "C": "於成交當日以現金償還融資",
+      "D": "僅須結計淨收、淨付的款項差額 <PARSED TEXT FOR PAGE: 14 / 14>"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-049",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業經核發營業執照後，應於一個月內申請募集基金，其最低成立金額為：",
+    "options": {
+      "A": "10 億元",
+      "B": "15 億元",
+      "C": "20 億元",
+      "D": "30 億元"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-general-115-03-it_securities_law-050",
+    "certificate_id": "investment_trust",
+    "exam_type": "general",
+    "subject_id": "it_securities_law",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投資人新申購開放式基金，可能會立即產生下列哪項費用？",
+    "options": {
+      "A": "銷售費用",
+      "B": "轉換費用",
+      "C": "證券手續費",
+      "D": "管理費"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧業務員資格測驗－證券交易相關法規與實務",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-001",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "對客戶委任交付或信託移轉之委託投資資產，就有價證券、證券相關商品或其他經主管機關核 准項目之投資或交易為價值分析、投資判斷，並基於該投資判斷，為客戶執行投資或交易之業 務。以上是形容下列何項業務？",
+    "options": {
+      "A": "證券融資業務",
+      "B": "全權委託投資業務",
+      "C": "信託業務",
+      "D": "基金保管業務"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-002",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "總代理人得在國內代理幾個境外基金管理機構之基金銷售？",
+    "options": {
+      "A": "限五個",
+      "B": "限三個",
+      "C": "限二個",
+      "D": "一個以上"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-003",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "境外基金機構向特定人私募境外基金，得委任辦理之單位，以下何者錯誤？",
+    "options": {
+      "A": "銀行",
+      "B": "信託業",
+      "C": "證券承銷商",
+      "D": "投顧事業"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-004",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依證券投資信託基金管理辦法規定貨幣市場基金之加權平均存續期間不得大於幾日？",
+    "options": {
+      "A": "90 日",
+      "B": "180 日",
+      "C": "300 日",
+      "D": "360 日"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-005",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "Y 投信公司發生對投資人權益有重大影響事項，依法應如何處理？",
+    "options": {
+      "A": "於事實發生之日起二日內申報",
+      "B": "於事實發生後三日內公告",
+      "C": "於事實發生後三日內抄送主管機關",
+      "D": "於事實發生之日起二日內公告並向金管會申報"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-006",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "境外基金管理機構得在國內委任多少個總代理人代理其銷售基金？",
+    "options": {
+      "A": "限一個",
+      "B": "限二個",
+      "C": "限五個",
+      "D": "沒有個數限制"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-007",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託基金管理辦法之規定，證券投資信託基金之淨資產價值由誰計算？",
+    "options": {
+      "A": "證券投資信託公司",
+      "B": "基金保管銀行",
+      "C": "投信投顧公會",
+      "D": "證券投資信託契約約定"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-008",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "以下何者無需經受益人會議決議後，始得為之？",
+    "options": {
+      "A": "更換基金保管機構",
+      "B": "變更基金之投資範圍",
+      "C": "調降經理公司之報酬",
+      "D": "基金改型"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-009",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關「指數股票型基金」之敘述何者錯誤？",
+    "options": {
+      "A": "係指以追蹤、模擬或複製標的指數表現，並在證券交易市場交易，且申購、買回採實物或 依契約規定方式交付之基金",
+      "B": "指數之成分證券僅含各類股票",
+      "C": "所投資之標的指數成分證券包括股票、債券及其他經主管機關核准之有價證券",
+      "D": "投信事業募集指數股票型基金，得不記載基金之發行總面額"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-010",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關被動平衡 ETF 之敘述，何者錯誤？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆正確",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-011",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依據境外基金管理辦法規定，有關總代理人之敘述以下何者錯誤？",
+    "options": {
+      "A": "實收資本額至少需達新臺幣 7,000 萬元",
+      "B": "應依註冊地主管機關規定頻率公告所代理境外基金之單位淨資產價值",
+      "C": "總代理人所代理之境外基金，應依基金註冊地規定，編具年度財務報告，併同其中文簡譯 本即時辦理公告",
+      "D": "總代理人所代理之境外基金，應依金管會規定之格式及內容於每月終了後 10 個營業日內編 具月報，並經金管會指定之資訊傳輸系統送投信投顧公會彙送金管會及中央銀行"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-012",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "若境外基金機構在臺設立全球或區域性之投資研究、產品設計、風險控管或投資交易等核心資 產管理技術性質之基金服務機構，並經金管會專案認可者，國內投資人投資該境外基金之比率 限額為何？",
+    "options": {
+      "A": "40%",
+      "B": "50%",
+      "C": "70%",
+      "D": "90% <PARSED TEXT FOR PAGE: 2 / 5>"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-013",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "金融監督管理委員會得委託下列何機構受理境外基金管理辦法第二十七條之境外基金募集及銷 售案件？",
+    "options": {
+      "A": "臺灣證券交易所",
+      "B": "財團法人證券櫃檯買賣中心",
+      "C": "臺灣期貨交易所",
+      "D": "臺灣集中保管結算所股份有限公司"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-014",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列關於主動式交易所交易基金投資範圍之敘述，何者錯誤？",
+    "options": {
+      "A": "包括股票、債券及其他經金管會核准之有價證券",
+      "B": "主動式股票 ETF 準用股票型基金規定",
+      "C": "主動式債券 ETF 準用債券型基金規定",
+      "D": "投資範圍未有明文規定"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-015",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關全權委託保管機構之規範下列何者正確？",
+    "options": {
+      "A": "應由受任之投信或投顧事業與全權委託保管機構簽訂委任契約",
+      "B": "全權委託保管機構之指定，應由客戶為之",
+      "C": "數個客戶得共同委任同一全權委託保管機構保管，並共同簽訂委任契約",
+      "D": "每一全權委託投資帳戶之保管機構不以一家為限"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-016",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業運用證券投資信託基金從事證券相關商品交易，下列敘述何者錯誤？",
+    "options": {
+      "A": "得交易經金管會依期貨交易法第 5 條公告期貨商得受託從事交易與證券相關之期貨契約、 選擇權契約及期貨選擇權契約",
+      "B": "得從事經金管會核准非在交易所進行衍生自貨幣、有價證券、利率或指數之期貨、選擇權 或其他金融商品交易",
+      "C": "所持有之空頭避險部位，不得超過該基金所持有之相對應有價證券總市值",
+      "D": "為增加投資效率所持有之部位，不得超過該基金淨資產價值之 50%"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-017",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列有關 ETF 連結基金之敘述，何者錯誤？",
+    "options": {
+      "A": "證券投資信託事業已經理主動式交易所交易基金或指數股票型基金(ETF)者，得向金管會申 請核准募集單一連結所經理 ETF 之連結基金",
+      "B": "所投資之 ETF 應達連結基金淨資產價值 90%以上",
+      "C": "所投資之主基金以國內成分證券 ETF 為限",
+      "D": "應於基金名稱中標明「連結」字樣及所投資之主基金名稱"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-018",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業證券投資顧問事業經營全權委託投資業務管理辦法，所稱全權委託投資業務 之投資標的不包含：",
+    "options": {
+      "A": "房地產",
+      "B": "政府債券",
+      "C": "公司債券",
+      "D": "股票"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-019",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "信託業兼營全權委託投資業務，其單獨管理運用或集合管理運用之信託財產涉及運用於證券交 易法第 6 條之有價證券之金額未達新臺幣多少時，得不受全權委託投資業務管理辦法第四章 (信託業兼營全權委託投資業務)之規範？",
+    "options": {
+      "A": "5,000 萬元",
+      "B": "3,000 萬元",
+      "C": "2,000 萬元",
+      "D": "1,500 萬元"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-020",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "經營全權委託投資業務，應按客戶別分別設帳，並按何時登載客戶資產交易情形？",
+    "options": {
+      "A": "每日",
+      "B": "每週",
+      "C": "每月",
+      "D": "每五日"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-021",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關投信投顧事業經營全權委託投資業務，全權委託投資契約之規定，下列何者為非？",
+    "options": {
+      "A": "應與客戶個別簽訂",
+      "B": "共同委任時須簽訂共同委任契約",
+      "C": "契約副本送交全權委託保管機構",
+      "D": "應載明委託投資資產"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-022",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依現行規定，投顧事業得接受單一客戶為全權委託投資之金額，除委託投資資產為投資型保險 專設帳簿資產或勞工退休金條例年金保險專設帳簿資產者外，其最低限額為：",
+    "options": {
+      "A": "新臺幣 1,000 萬元",
+      "B": "新臺幣 500 萬元",
+      "C": "新臺幣 1,500 萬元",
+      "D": "新臺幣 3,000 萬元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-023",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信投顧事業經營全權委託投資業務，下列何項屬其資金得運用之範圍？ 甲.從事短期票券 之附條件交易；乙.存放於金融機構；丙.國內信託業發行之貨幣市場共同信託基金受益證券",
+    "options": {
+      "A": "僅甲",
+      "B": "僅乙",
+      "C": "甲、乙",
+      "D": "甲、乙、丙皆是 <PARSED TEXT FOR PAGE: 3 / 5>"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-024",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業或投顧事業經營全權委託投資業務，依據全權委託操作辦法，其股東或關係企業為銀 行、保險公司、信託投資公司或其他金融機構者，下列何者應與全權委託投資業務分離？ 甲.投資部門參與有價證券投資決策人員；乙.信託部門關於有價證券投資之決策資訊",
+    "options": {
+      "A": "僅甲須分離",
+      "B": "僅乙須分離",
+      "C": "甲、乙皆須分離",
+      "D": "甲、乙無須分離"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-025",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業或證券投資顧問事業運用全權委託投資資產應分散投資，為全體全權委託投 資帳戶投資任一公司股票之股份總額，不得超過該公司已發行股份總數之比重為何？",
+    "options": {
+      "A": "10%",
+      "B": "20%",
+      "C": "30%",
+      "D": "無限制"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-026",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關全權委託保管機構之規範，下列何者正確？",
+    "options": {
+      "A": "全權委託保管機構由接受委任之投信或投顧事業指定",
+      "B": "甲銀行與接受委任之乙投顧公司具實質控制關係，則甲銀行不得擔任乙公司之全權委託保 管機構",
+      "C": "投信或投顧事業經營全權委託投資業務，應由客戶將資產委託全權委託保管機構保管或信 託移轉予保管機構",
+      "D": "若客戶本身為信託業者需指定另一家信託業者作為保管機構"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-027",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業行使投信基金持有股票之投票表決權相關規範，何者正確？",
+    "options": {
+      "A": "投票權僅能由受益憑證持有人親自為之",
+      "B": "投信事業應積極爭取被持有股票公司之經營權，以爭取受益憑證持有人利益",
+      "C": "投信事業出席股東會前，應將行使表決權之評估分析做成說明建檔",
+      "D": "證券投信事業應將股東會相關書面資料及記錄至少保存三年"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-028",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業為下列何者情事，應先報請金管會核准？ 甲.變更營業處所；乙.變更董事長；丙.變 更資本額；丁.變更公司名稱",
+    "options": {
+      "A": "乙、丙",
+      "B": "甲、丙、丁",
+      "C": "甲、乙、丙",
+      "D": "甲、乙、丙、丁"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-029",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業之業務人員，若經投資型保險商品業務員測驗合格，並經證券投資信託及顧 問法規測驗合格，得從事下列何種業務？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆可以",
+      "D": "選項"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-030",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業得接受私募股權基金相關機構委任，就該證券投資信託事業子公司擔任普通 合夥人之私募股權基金及受託管理之私募股權基金引介誰參與投資？",
+    "options": {
+      "A": "",
+      "B": "皆不可以",
+      "C": "選項",
+      "D": "選項"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-031",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投信事業之發起人或持有已發行股份總數______以上之股東，不得兼為其他國內投信事業之 發起人。",
+    "options": {
+      "A": "5%",
+      "B": "10%",
+      "C": "15%",
+      "D": "20%"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-032",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列何者為投信事業依規定應設置之基本部門？ 甲.投資研究；乙.財務會計；丙.內部稽核； 丁.法務",
+    "options": {
+      "A": "甲、乙、丙、丁",
+      "B": "甲、乙、丙",
+      "C": "甲、乙",
+      "D": "乙、丙"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-033",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業之基金經理人，於證券投資信託事業決定運用證券投資信託基金從事下列何 種金融商品交易時起，至證券投資信託基金不再持有該標的止，不得從事該相同標的交易？ 甲.上市股票；乙.興櫃股票；丙.ETF；丁.股票期貨",
+    "options": {
+      "A": "甲、乙、丙、丁",
+      "B": "甲、乙、丙",
+      "C": "甲、乙、丁",
+      "D": "甲、乙"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-034",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲公司為證券投資信託事業，關於其自有資金之運用，下列敘述，何者正確？",
+    "options": {
+      "A": "得購置非營業用之不動產",
+      "B": "得購買國內政府債券或金融債券",
+      "C": "得購買國外之國庫券或商業票據",
+      "D": "得為保證、票據之背書、或提供財產供他人設定擔保 <PARSED TEXT FOR PAGE: 4 / 5>"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-035",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列證券投資信託事業之人員，何者於證券投資信託事業決定運用證券投資信託基金從事某種 公司股票及具股權性質之衍生性商品交易時起，至證券投資信託基金不再持有該公司股票及具 股權性質之衍生性商品時止，不得從事該公司股票及具股權性質之衍生性商品交易？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆不可以",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-036",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業引介高資產客戶參與投資子公司擔任普通合夥人之私募股權基金，不得超過 多少人？",
+    "options": {
+      "A": "35 人",
+      "B": "99 人",
+      "C": "250 人",
+      "D": "無限制"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-037",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依投顧事業設置標準第五條規定，成立投顧事業之實收資本額不得少於新臺幣多少元？",
+    "options": {
+      "A": "1,000 萬元",
+      "B": "2,000 萬元",
+      "C": "3,000 萬元",
+      "D": "4,000 萬元"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-038",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "下列廣告內容，何者未違反投信投顧公會廣告及營業活動行為規範之規定？",
+    "options": {
+      "A": "固定收益基金內容述及：兼顧中長期保本穩健之固定收益商品",
+      "B": "廣告文宣中列有：「未持有傳聞被查帳公司之股票，請安心投資」之字樣",
+      "C": "廣告內容述及基金經理人時標示：華爾街聞名債券投資大師",
+      "D": "採數量模型操作之基金：標示過去基金績效之模擬"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-039",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投信及投顧公司負責人及業務人員之到職、離職及變更等異動事項，係向何機關登錄？",
+    "options": {
+      "A": "投信投顧公會",
+      "B": "金管會",
+      "C": "證券商業同業公會",
+      "D": "經濟部"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-040",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投顧事業為辦理家族辦公室整合顧問業務，得與提供哪些服務之專業人士或業者合作，協助客 戶進行以家業傳承與財富傳承為目的之顧問業務？ 甲.信託；乙.財務、會計；丙.法律；丁. 稅務；戊.慈善；己.教育服務",
+    "options": {
+      "A": "甲、乙、丙、丁、戊、己",
+      "B": "甲、乙、丙、丁、戊",
+      "C": "甲、乙、丙、丁",
+      "D": "乙、丙、丁"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-041",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "依據「證券投資顧問事業從業人員行為準則」，證券投資顧問事業之經手人員，除有正當理由 並事先以書面報經督察主管或其他由高階管理階層所指定之人允許者，其個人帳戶買入（賣 出）某種股票後多少期間內不得再行賣出（買入）？",
+    "options": {
+      "A": "一週",
+      "B": "七個營業日內",
+      "C": "三個月",
+      "D": "三十日"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-042",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲為 X 證券投資顧問事業董事，乙為甲之配偶、丙為甲之親兄弟、丁為甲之祖父，下列關於 甲、乙、丙、丁擔任職務之敘述，何者正確？",
+    "options": {
+      "A": "若甲擔任其他票券金融公司之董事、監察人，推定有利益衝突之情事",
+      "B": "若乙擔任其他證券投資信託事業之董事、監察人，推定有利益衝突之情事",
+      "C": "若丙擔任其他證券投資顧問事業之董事、監察人，推定有利益衝突之情事",
+      "D": "若丁擔任其他金融控股公司之董事、監察人，推定有利益衝突之情事"
+    },
+    "correct_answer": "B",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-043",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投顧事業之證券分析人員在「廣播或電視媒體」及「報章雜誌」，可否就個別有價證券未來之 價位作研判預測？",
+    "options": {
+      "A": "「廣播或電視媒體」可、「報章雜誌」不可",
+      "B": "「廣播或電視媒體」不可、「報章雜誌」可",
+      "C": "二者均不可",
+      "D": "二者均可"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-044",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "投顧事業於舉辦投資分析活動時，對推介之投資標的為使人認為確可獲利之類似文字或表示， 可引用下列何者作宣傳報導？",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "皆不得引用",
+      "D": "選項"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-045",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某投信基金經理人利用職務所獲知之資訊，在所經理之台股基金買進特定股票前，先透過人頭 帳戶買進該個股，待所經理台股基金進場買進股價上漲時，人頭帳戶再趁機出清獲利，同時所 經理之基金因高買低賣，使基金資產受損。上述投信基金經理人利用職務上所知悉之訊息，從 事違背職務、損及基金資產行為，依投信投顧法第 105 條之 1 特別背信罪之刑責為何？",
+    "options": {
+      "A": "處 3 年以上、10 年以下有期徒刑",
+      "B": "處 1 年以上、7 年以下有期徒刑",
+      "C": "處 5 年以下有期徒刑",
+      "D": "處 2 年以下有期徒刑 <PARSED TEXT FOR PAGE: 5 / 5>"
+    },
+    "correct_answer": "A",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-046",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "證券投資信託事業、總代理人及基金銷售機構與常態性於網路分享資訊者(網紅)，就基金商品 從事廣告及營業活動應遵循之行為規範，何者為非？",
+    "options": {
+      "A": "網紅所發表之資訊內容，應依基金公開說明書及簡式公開說明書所載之內容說明，並同時 敘明風險",
+      "B": "與網紅合作之事業應建立事前、事中及事後檢核管理機制，並於內部控制制度中明定",
+      "C": "證券投資信託事業發現有未合作之網紅針對所發行之基金散布偏頗不實言論者，因無合作 關係，故無須發布澄清說明",
+      "D": "網紅所發表之資訊內容，進行基金之付費置入性行銷廣告者，網紅應明顯揭露或宣讀「○ ○公司廣告文宣」、「○○公司行銷資訊」、或「○○公司贊助播出」等相類詞語"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-047",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "銷售機構之銷售人員銷售哪些基金時，應注意要求投資人簽署風險預告書後始得投資？ 甲. 非投資等級債券基金；乙.槓桿型指數股票型基金；丙.反向型指數股票型基金；丁.非投資等級 債券指數股票型基金",
+    "options": {
+      "A": "甲、丙",
+      "B": "乙、丙",
+      "C": "甲、乙、丙",
+      "D": "甲、乙、丙、丁"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-048",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "有關證券投資信託及顧問法第 105 條之 1 之特別背信罪，下列敘述何者有誤？",
+    "options": {
+      "A": "適用對象包括證券投資信託事業、證券投資顧問事業之董事、監察人、經理人或受僱人",
+      "B": "須有意圖為自己或第三人不法之利益，或損害證券投資信託基金資產、委託投資資產之利 益，而為違背其職務之行為",
+      "C": "須致生損害於證券投資信託基金資產、委託投資資產或其他利益者達 500 萬元",
+      "D": "得處 3 年以上 10 年以下有期徒刑，得併科新臺幣 1 千萬元以上 2 億元以下罰金"
+    },
+    "correct_answer": "C",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-049",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "某基金以每月配息率為廣告主要訴求，以下哪種情況未違反廣告規範？",
+    "options": {
+      "A": "以預期配息比率為廣告文宣之主要標題",
+      "B": "揭示年化配息率或年化配息金額",
+      "C": "該基金涉及對新臺幣走勢之臆測",
+      "D": "若基金可能以其本金支付配息時，於基金名稱後方以粗體或顯著顏色及相同大小字體加註 「基金之配息來源可能為本金」警語"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  },
+  {
+    "question_id": "investment-trust-乙科-115-03-it_law_乙-050",
+    "certificate_id": "investment_trust",
+    "exam_type": "乙科",
+    "subject_id": "it_law_乙",
+    "question_type": "historical_multiple_choice",
+    "difficulty": "unclassified",
+    "question_text": "甲投信公司於本國募集投資於海外之投信基金，製作廣告時可以下列何種方式宣傳？",
+    "options": {
+      "A": "預計明年之投資報酬率達 15%以上",
+      "B": "該區域經濟穩定成長，是絕對安全、無風險之投資環境",
+      "C": "預測新臺幣將再貶值",
+      "D": "刊登自成立以來全部績效"
+    },
+    "correct_answer": "D",
+    "explanation": "",
+    "verification_status": "official_answer_key_matched",
+    "classification_status": "needs_manual_review",
+    "source": {
+      "source_type": "official_past_exam",
+      "name": "115 年第 3 次投信投顧乙科－投信投顧相關法規乙科",
+      "exam_period": "115-03",
+      "official_url": "https://www.sfi.org.tw/Node?id=217",
+      "answer_source": "115 年第 3 次官方試題解答"
+    }
+  }
+]
