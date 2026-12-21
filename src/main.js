@@ -71,7 +71,7 @@ function renderHome() {
 function startQuiz(event) {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
-  const settings = { certificate_id: form.get("certificate_id") || "high_level", subject: form.get("subject"), period: form.get("period"), count: Number(form.get("count")), random: form.get("random") === "on", repeat: form.get("repeat") === "on" };
+  const settings = { certificate_id: form.get("certificate_id") || "high_level", subject: form.get("subject"), period: form.get("period"), source: form.get("source") || "all", count: Number(form.get("count")), random: form.get("random") === "on", repeat: form.get("repeat") === "on" };
   let pool = filteredQuestions(settings);
   if (settings.random) pool = shuffle(pool);
   else pool = [...pool].sort((a,b) => a.question_id.localeCompare(b.question_id));
@@ -91,7 +91,7 @@ function renderQuestion() {
       <div class="quiz-meta"><span>${escapeHTML(subjectLabel(q.subject_id))}</span><span>第 ${state.index + 1} / ${state.quiz.length} 題</span></div>
       <div class="progress-track"><div style="width:${progress}%"></div></div>
       <section class="question-panel">
-        <div class="question-kicker">QUESTION ${String(state.index + 1).padStart(2,"0")} <span>｜ ${escapeHTML(q.question_id.replace("high-","").replaceAll("-"," / "))}</span></div>
+        <div class="question-kicker">QUESTION ${String(state.index + 1).padStart(2,"0")} <span>｜ ${escapeHTML(q.source?.source_type === "official_past_exam" ? `${q.source.exam_period} 官方歷屆試題` : q.source?.source_type === "original_practice" ? "原創練習題" : q.question_id.replace("high-","").replaceAll("-"," / "))}</span></div>
         <h1>${escapeHTML(q.question_text)}</h1>
         <div class="options">${Object.entries(q.options).map(([key,value]) => `<button class="option ${state.selected === key ? "chosen" : ""}" data-answer="${key}"><span class="option-key">${key}</span><span>${escapeHTML(value)}</span></button>`).join("")}</div>
         <div class="quiz-actions"><span class="hint">選擇一個答案後即可繼續</span><button class="primary-button" id="next" ${state.selected ? "" : "disabled"}>${state.index === state.quiz.length - 1 ? "查看結果" : "下一題"} <span>→</span></button></div>
@@ -187,7 +187,7 @@ function renderConceptSummary(page = 0) {
   const coveredQuestionIds = new Set(items.flatMap(item => item.questionIds));
   for (const answer of wrongAnswers) {
     if (coveredQuestionIds.has(answer.question_id)) continue;
-    const q = questions.find(item => item.question_id === answer.question_id);
+    const q = questions.find(item => item.question_id === answer.question_id) || futures115Law.find(item => item.question_id === answer.question_id) || futures115Practice.find(item => item.question_id === answer.question_id);
     items.push({
       concept: { title: q?.chapter_id ? "待整理考點｜" + q.chapter_id : "待整理考點" },
       knowledge: { key_points: [q?.question_text || "本題觀念尚待整理。", q?.correct_answer ? "正確答案：" + q.correct_answer : "正確答案待確認。"] },
@@ -426,7 +426,7 @@ function renderPersonalRecords() {
 
 function startWrongRetry() {
   const progress = readProgress();
-  const pool = Object.keys(progress.wrong).map(id => questions.find(q => q.question_id === id) || futuresQuestions.find(q => q.question_id === id)).filter(Boolean);
+  const pool = Object.keys(progress.wrong).map(id => questions.find(q => q.question_id === id) || futuresQuestions.find(q => q.question_id === id) || futures115Law.find(q => q.question_id === id) || futures115Practice.find(q => q.question_id === id)).filter(Boolean);
   if (!pool.length) return renderPersonalRecords();
   state = {
     screen: "quiz",
