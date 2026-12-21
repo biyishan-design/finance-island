@@ -2,6 +2,7 @@ import questions from "../data/questions/high-level/finance-island-high-level-qu
 import futuresQuestions from "../data/questions/futures/finance-island-futures-practice-batch1.json";
 import futures115Law from "../data/questions/futures/futures-115-law.json";
 import futures115Practice from "../data/questions/futures/futures-115-practice.json";
+import investmentTrustQuestions from "../data/questions/investment-trust/investment-trust-115-03.json";
 import conceptMapping from "../data/concepts/high-level/question-concept-mapping-115-batch1.json";
 import conceptIndex from "../data/concepts/high-level/concept-index-115-batch1.json";
 import conceptKnowledge from "../data/concepts/high-level/concept-knowledge-base-115-batch1.json";
@@ -47,11 +48,14 @@ function subjectLabel(id) {
 function filteredQuestions(settings) {
   const pool = settings.certificate_id === "futures"
     ? [...futures115Law, ...futures115Practice, ...futuresQuestions]
-    : questions;
+    : settings.certificate_id === "investment_trust"
+      ? investmentTrustQuestions
+      : questions;
   return pool.filter((q) => {
     const isOriginal = q.source?.source_type === "original_practice";
     if (settings.certificate_id === "futures" && settings.source === "official" && isOriginal) return false;
     if (settings.certificate_id === "futures" && settings.source === "original" && !isOriginal) return false;
+    if (settings.certificate_id === "investment_trust" && settings.exam_type && settings.exam_type !== "all" && q.exam_type !== settings.exam_type) return false;
     return (settings.subject === "all" || q.subject_id === settings.subject) &&
       (settings.period === "all" || q.question_id.includes(settings.period));
   });
@@ -71,7 +75,7 @@ function renderHome() {
 function startQuiz(event) {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
-  const settings = { certificate_id: form.get("certificate_id") || "high_level", subject: form.get("subject"), period: form.get("period"), source: form.get("source") || "all", count: Number(form.get("count")), random: form.get("random") === "on", repeat: form.get("repeat") === "on" };
+  const settings = { certificate_id: form.get("certificate_id") || "high_level", subject: form.get("subject"), period: form.get("period"), source: form.get("source") || "all", exam_type: form.get("exam_type") || "general", count: Number(form.get("count")), random: form.get("random") === "on", repeat: form.get("repeat") === "on" };
   let pool = filteredQuestions(settings);
   if (settings.random) pool = shuffle(pool);
   else pool = [...pool].sort((a,b) => a.question_id.localeCompare(b.question_id));
@@ -91,7 +95,7 @@ function renderQuestion() {
       <div class="quiz-meta"><span>${escapeHTML(subjectLabel(q.subject_id))}</span><span>第 ${state.index + 1} / ${state.quiz.length} 題</span></div>
       <div class="progress-track"><div style="width:${progress}%"></div></div>
       <section class="question-panel">
-        <div class="question-kicker">QUESTION ${String(state.index + 1).padStart(2,"0")} <span>｜ ${escapeHTML(q.source?.source_type === "official_past_exam" ? `${q.source.exam_period} 官方歷屆試題` : q.source?.source_type === "original_practice" ? "原創練習題" : q.question_id.replace("high-","").replaceAll("-"," / "))}</span></div>
+        <div class="question-kicker">QUESTION ${String(state.index + 1).padStart(2,"0")} <span>｜ ${escapeHTML(q.source?.source_type === "official_past_exam" ? `${q.source.exam_period} 官方歷屆試題${q.exam_type === "乙科" ? " · 乙科" : " · 一科／二科／三科"}` : q.source?.source_type === "original_practice" ? "原創練習題" : q.question_id.replace("high-","").replaceAll("-"," / "))}</span></div>
         <h1>${escapeHTML(q.question_text)}</h1>
         <div class="options">${Object.entries(q.options).map(([key,value]) => `<button class="option ${state.selected === key ? "chosen" : ""}" data-answer="${key}"><span class="option-key">${key}</span><span>${escapeHTML(value)}</span></button>`).join("")}</div>
         <div class="quiz-actions"><span class="hint">選擇一個答案後即可繼續</span><button class="primary-button" id="next" ${state.selected ? "" : "disabled"}>${state.index === state.quiz.length - 1 ? "查看結果" : "下一題"} <span>→</span></button></div>
@@ -239,7 +243,7 @@ function renderReview() {
 const CERTIFICATES=[
 {id:"high_level",name:"證券商高級業務員",short:"高業",ready:true},
 {id:"junior_securities",name:"證券商業務員",short:"初業"},
-{id:"investment_trust",name:"投信投顧業務員",short:"投信投顧"},
+{id:"investment_trust",name:"投信投顧業務員",short:"投信投顧",ready:true},
 {id:"trust",name:"信託業業務人員",short:"信託"},
 {id:"futures",name:"期貨商業務員",short:"期貨",ready:true},
 {id:"bank_internal",name:"銀行內部控制與內部稽核",short:"銀行內控"},
@@ -251,7 +255,7 @@ const KNOWLEDGE=[
 {title:"投資觀念",desc:"建立投資分析與資產配置基礎",items:["ETF 怎麼選","債券價格與殖利率","股票怎麼交易","風險與報酬","資產配置","選擇權四種基本部位"]},
 {title:"市場與交易",desc:"了解市場制度與常見交易機制",items:["ETF 配息","ETF 折價與溢價","股票交易制度","除權息","市場指數","期貨保證金"]}];
 function shell(title,tag,body,backAction=renderHome,backLabel="返回上一層"){app.innerHTML=`<header class="topbar"><button class="back-link" id="go-back">← ${backLabel}</button><span class="brand">FINANCE <b>ISLAND</b></span><span class="top-note">${tag}</span></header><main class="review-page portal-subpage"><div class="eyebrow">${tag}</div><h1>${title}</h1>${body}</main><div class="bloom-mascot" id="bloom-mascot"><div class="bloom-speech" id="bloom-speech" aria-live="polite">喵～需要幫忙嗎？</div><button class="bloom-cat-button" id="bloom-cat" aria-label="點擊 Bloom 小貓聽它說話"><img data-mascot-src="${import.meta.env.BASE_URL}mascot/bloom-cat-head.webp.b64" alt="FINANCE BLOOM 貓咪吉祥物" /></button></div>`;const catImage=document.querySelector("#bloom-cat img");fetch(catImage.dataset.mascotSrc).then(r=>r.text()).then(data=>{catImage.src="data:image/webp;base64,"+data.trim();}).catch(()=>{});document.querySelector("#go-back").addEventListener("click",backAction);const lines=["喵～今天也要慢慢累積知識喔！","這個觀念先記起來，之後會很有用喵！","別急，拆成小步驟就會懂了喵。","休息一下再繼續也沒關係喵！","看到不懂的地方，就把它記進錯題本吧喵！"];let n=0;document.querySelector("#bloom-cat").addEventListener("click",()=>{document.querySelector("#bloom-speech").textContent=lines[n++%lines.length];});}
-const SUBJECT_LABELS = {investment:"投資學",financial_analysis:"財務分析",securities_law:"證券交易相關法規與實務",law:"期貨交易法規",practice:"期貨交易理論與實務"};
+const SUBJECT_LABELS = {investment:"投資學",financial_analysis:"財務分析",securities_law:"證券交易相關法規與實務",law:"期貨交易法規",practice:"期貨交易理論與實務",it_law:"投信投顧相關法規",it_investment:"證券投資與財務分析",it_securities_law:"證券交易相關法規與實務",it_law_乙:"投信投顧相關法規乙科"};
 const CERT_SUBJECTS = {
   high_level:[{id:"securities_law",name:"證券交易相關法規與實務"},{id:"investment",name:"投資學"},{id:"financial_analysis",name:"財務分析"}],
   trust:[{id:"trust_law",name:"信託法規"},{id:"trust_practice",name:"信託實務"}],
@@ -395,8 +399,9 @@ function renderCertificateGuide(certId){
  const fields=[["證照用途",g.purpose],["考取目的",g.goal],["適合對象",g.audience],["職涯應用",g.careers],["報考資格與方式",g.eligibility]];
  shell(c.name,"CERTIFICATE GUIDE",`<section class="placeholder-detail"><span class="ready-pill">已整理｜官方資料核對</span><div class="detail-fields">${fields.map(([title,body])=>`<div><b>${title}</b><span>${escapeHTML(body)}</span></div>`).join("")}</div><section class="catalog-section"><div class="catalog-heading"><h2>應試科目</h2><p>依現行測驗規範整理，實際以最新簡章為準。</p></div><div class="detail-fields">${g.subjects.map((x,i)=>`<div><b>0${i+1}</b><span>${escapeHTML(x)}</span></div>`).join("")}</div><p class="certificate-note">${escapeHTML(g.note)}</p></section><section class="catalog-section"><div class="catalog-heading"><h2>官方參考資料</h2><p>報名前請再次確認最新公告。</p></div><ul>${g.sources.map(([label,url])=>`<li><a href="${url}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)} ↗</a></li>`).join("")}</ul></section><p class="concept-disclaimer">資料整理日期：2026-12-21。此頁為考照資訊整理，不取代主管機關及測驗單位公告；資格、科目、效期及報名方式如有更新，請以官方最新版本為準。</p></section>`,renderCertificateHub,"返回證照總覽");
 }
-function renderQuizCertificateHub(){shell("選擇刷題證照","CERTIFICATE PRACTICE",`<p class="page-intro">先選擇要準備的證照。目前只有高業已匯入題庫，其餘入口持續建置中；不同證照會依考試範圍設定題型，不會為了湊題數硬加計算題。</p><div class="catalog-grid certificate-grid">${CERTIFICATES.map((c,i)=>`<button class="catalog-card" data-q="${c.id}"><span class="catalog-number">0${i+1}</span><b>${c.name}</b><span class="placeholder-pill">${c.ready?"已有題庫":"題庫待新增"}</span></button>`).join("")}</div>`);document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>{const c=CERTIFICATES.find(x=>x.id===b.dataset.q);if(c.id==="high_level")renderPracticeSetup();else if(c.id==="futures")renderFuturesPracticeSetup();else shell(c.name+"｜題庫","COMING SOON",`<p class="placeholder-pill">題庫待新增</p>`,renderQuizCertificateHub,"返回證照列表")}));}
+function renderQuizCertificateHub(){shell("選擇刷題證照","CERTIFICATE PRACTICE",`<p class="page-intro">先選擇要準備的證照。目前只有高業已匯入題庫，其餘入口持續建置中；不同證照會依考試範圍設定題型，不會為了湊題數硬加計算題。</p><div class="catalog-grid certificate-grid">${CERTIFICATES.map((c,i)=>`<button class="catalog-card" data-q="${c.id}"><span class="catalog-number">0${i+1}</span><b>${c.name}</b><span class="placeholder-pill">${c.ready?"已有題庫":"題庫待新增"}</span></button>`).join("")}</div>`);document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>{const c=CERTIFICATES.find(x=>x.id===b.dataset.q);if(c.id==="high_level")renderPracticeSetup();else if(c.id==="futures")renderFuturesPracticeSetup();else if(c.id==="investment_trust")renderInvestmentTrustPracticeSetup();else shell(c.name+"｜題庫","COMING SOON",`<p class="placeholder-pill">題庫待新增</p>`,renderQuizCertificateHub,"返回證照列表")}));}
 function renderFuturesPracticeSetup(){shell("期貨商業務員題庫練習","FUTURES PRACTICE",`<section class="panel"><div class="section-heading"><div><span class="eyebrow">FUTURES BROKER</span><h2>期貨商業務員</h2></div></div><form id="setup-form" class="setup-grid"><input type="hidden" name="certificate_id" value="futures"/><label>題庫來源<select name="source"><option value="official">官方歷屆試題</option><option value="original">FINANCE ISLAND 原創練習題</option><option value="all">全部題目</option></select></label><label>選擇科目<select name="subject"><option value="all">全部科目</option><option value="law">期貨交易法規</option><option value="practice">期貨交易理論與實務</option></select></label><label>選擇考期<select name="period"><option value="all">全部考期</option><option value="115-02">115 年第 2 次</option><option value="115-03">115 年第 3 次</option></select></label><label>練習題數<select name="count">${[10,20,50,100].map(n=>`<option value="${n}" ${n===10?"selected":""}>${n} 題</option>`).join("")}</select></label><label class="check-label"><input type="checkbox" name="random" checked/> 隨機排列題目</label><label class="check-label"><input type="checkbox" name="repeat"/> 允許重複出題</label><button class="primary-button" type="submit">開始練習 →</button></form><p class="hint">官方歷屆題庫：115 年第 2、3 次，共 200 題，答案依證基會公布之解答建檔。原創練習題會獨立標示，不與歷屆題混淆。</p></section>`,renderQuizCertificateHub,"返回證照列表");document.querySelector("#setup-form").addEventListener("submit",startQuiz);}
+function renderInvestmentTrustPracticeSetup(){shell("投信投顧業務員題庫練習","INVESTMENT TRUST PRACTICE",`<section class="panel"><div class="section-heading"><div><span class="eyebrow">INVESTMENT TRUST & ADVISORY</span><h2>投信投顧業務員</h2></div></div><form id="setup-form" class="setup-grid"><input type="hidden" name="certificate_id" value="investment_trust"/><label>考試類別<select name="exam_type"><option value="general">一般投信投顧業務員（一科／二科／三科）</option><option value="乙科">投信投顧相關法規乙科</option></select></label><label>選擇科目<select name="subject"><option value="all">全部科目</option><option value="it_law">投信投顧相關法規</option><option value="it_investment">證券投資與財務分析</option><option value="it_securities_law">證券交易相關法規與實務</option><option value="it_law_乙">投信投顧相關法規乙科</option></select></label><label>選擇考期<select name="period"><option value="all">全部考期</option><option value="115-03">115 年第 3 次</option></select></label><label>練習題數<select name="count">${[10,20,30,40,50,100,150,200].map(n=>`<option value="${n}" ${n===10?"selected":""}>${n} 題</option>`).join("")}</select></label><label class="check-label"><input type="checkbox" name="random" checked/> 隨機排列題目</label><label class="check-label"><input type="checkbox" name="repeat"/> 允許重複出題</label><button class="primary-button" type="submit">開始練習 →</button></form><p class="hint">目前已匯入 115 年第 3 次官方試題：一般測驗三科共 150 題，乙科獨立 50 題。兩種考試類別分開篩選，答案依官方解答建檔。</p></section>`,renderQuizCertificateHub,"返回證照列表");document.querySelector("#setup-form").addEventListener("submit",startQuiz);}
 function renderPracticeSetup(){shell("高業題庫練習","HIGH LEVEL PRACTICE",`<section class="panel"><div class="section-heading"><div><span class="eyebrow">HIGH LEVEL AGENT</span><h2>證券商高級業務員</h2></div></div><form id="setup-form" class="setup-grid"><label>選擇科目<select name="subject">${SUBJECTS.map(s=>`<option value="${s.id}">${s.label}</option>`).join("")}</select></label><label>選擇考期<select name="period">${PERIODS.map(p=>`<option value="${p.id}">${p.label}</option>`).join("")}</select></label><label>練習題數<select name="count">${[10,20,30,40,50].map(n=>`<option value="${n}">${n} 題</option>`).join("")}</select></label><label class="check-label"><input type="checkbox" name="random" checked/> 隨機排列題目</label><label class="check-label"><input type="checkbox" name="repeat"/> 允許重複出題</label><button class="primary-button" type="submit">開始練習 →</button></form><p class="hint">目前題庫含 115 年第 2、3 次試題，題目分類仍待人工覆核。</p></section>`,renderQuizCertificateHub,"返回證照列表");document.querySelector("#setup-form").addEventListener("submit",startQuiz);}
 function renderCertificateIsland(){const p=readProgress(),owned=p.owned_certificates;const certCards=CERTIFICATES.map(c=>{const o=owned.find(x=>x.id===c.id);return `<article class="island-cert-card"><div><span class="placeholder-pill">${o?"已收藏":"尚未取得"}</span><h3>${c.name}</h3><p>取得後可領取一次積分。</p></div><label>獎勵積分<input type="number" min="0" step="1" placeholder="設定積分" value="${o?.points_awarded??""}" data-points="${c.id}"></label><button class="primary-button" data-claim="${c.id}" ${o?"disabled":""}>${o?"已領取":"取得證照並領取"}</button></article>`}).join("");const rewards=p.rewards.map(r=>`<article class="reward-row"><div><b>${escapeHTML(r.name)}</b><p>${r.cost} 點｜${r.redeemed?"已兌換":"尚未兌換"}</p></div><button class="secondary-button" data-redeem="${r.id}" ${r.redeemed||p.points<r.cost?"disabled":""}>兌換</button></article>`).join("");shell("我的證照島","MY CERTIFICATE ISLAND",`<section class="points-banner"><div><span>MY POINTS</span><strong>${p.points}</strong><small>目前可用積分</small></div><span class="points-star">✦</span></section><section class="catalog-section"><div class="catalog-heading"><h2>我的證照收藏</h2><p>自行設定每張證照的積分，取得後領取一次。</p></div><div class="island-cert-grid">${certCards}</div></section><section class="catalog-section"><div class="catalog-heading"><h2>獎勵兌換區</h2><p>新增自己想要的獎品，設定所需積分。</p></div><form id="reward-form" class="reward-form"><label>獎品名稱<input name="name" required placeholder="例如：一杯飲料／一個小禮物"></label><label>兌換積分<input name="cost" type="number" min="1" required placeholder="設定所需積分"></label><button class="primary-button">新增獎品</button></form><div class="reward-list">${rewards||"<p class='empty-state'>尚未設定獎品。</p>"}</div></section>`);document.querySelectorAll("[data-claim]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.claim,input=document.querySelector(`[data-points="${id}"]`),n=Number(input.value);if(input.value===""||!Number.isInteger(n)||n<0){alert("請先設定證照積分。");return;}const c=CERTIFICATES.find(x=>x.id===id),d=readProgress();if(d.owned_certificates.some(x=>x.id===id))return;d.owned_certificates.push({id,name:c.name,points_awarded:n,acquired_at:new Date().toISOString()});d.points+=n;d.point_transactions.unshift({type:"certificate",label:c.name,points:n,date:new Date().toISOString()});saveProgress(d);renderCertificateIsland();}));document.querySelector("#reward-form").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.currentTarget),name=String(f.get("name")).trim(),cost=Number(f.get("cost"));if(!name||!Number.isInteger(cost)||cost<1)return;const d=readProgress();d.rewards.unshift({id:"reward-"+Date.now(),name,cost,redeemed:false});saveProgress(d);renderCertificateIsland();});document.querySelectorAll("[data-redeem]").forEach(b=>b.addEventListener("click",()=>{const d=readProgress(),r=d.rewards.find(x=>x.id===b.dataset.redeem);if(!r||r.redeemed||d.points<r.cost)return;d.points-=r.cost;r.redeemed=true;r.redeemed_at=new Date().toISOString();d.point_transactions.unshift({type:"redeem",label:r.name,points:-r.cost,date:new Date().toISOString()});saveProgress(d);renderCertificateIsland();}));}
 function exportProgress(){const data=JSON.stringify({app:"FINANCE ISLAND",version:1,exported_at:new Date().toISOString(),progress:readProgress()},null,2),blob=new Blob([data],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="finance-island-backup-"+new Date().toISOString().slice(0,10)+".json";a.click();URL.revokeObjectURL(url);}
@@ -427,7 +432,7 @@ function renderPersonalRecords() {
 
 function startWrongRetry() {
   const progress = readProgress();
-  const pool = Object.keys(progress.wrong).map(id => questions.find(q => q.question_id === id) || futuresQuestions.find(q => q.question_id === id) || futures115Law.find(q => q.question_id === id) || futures115Practice.find(q => q.question_id === id)).filter(Boolean);
+  const pool = Object.keys(progress.wrong).map(id => questions.find(q => q.question_id === id) || futuresQuestions.find(q => q.question_id === id) || futures115Law.find(q => q.question_id === id) || futures115Practice.find(q => q.question_id === id) || investmentTrustQuestions.find(q => q.question_id === id)).filter(Boolean);
   if (!pool.length) return renderPersonalRecords();
   state = {
     screen: "quiz",
@@ -448,7 +453,7 @@ function buildConceptSnapshot(answers) {
   const grouped = new Map();
   for (const answer of answers.filter(item => !item.is_correct)) {
     const mapping = mappingByQuestion.get(answer.question_id);
-    const q = questions.find(item => item.question_id === answer.question_id);
+    const q = questions.find(item => item.question_id === answer.question_id) || investmentTrustQuestions.find(item => item.question_id === answer.question_id) || futures115Law.find(item => item.question_id === answer.question_id) || futures115Practice.find(item => item.question_id === answer.question_id);
     for (const conceptId of (mapping?.concept_ids || [])) {
       if (!grouped.has(conceptId)) grouped.set(conceptId, {
         concept_id: conceptId,
@@ -463,7 +468,7 @@ function buildConceptSnapshot(answers) {
   const mapped = [...grouped.values()];
   if (mapped.length) return mapped;
   return answers.filter(item => !item.is_correct).map(answer => {
-    const q = questions.find(item => item.question_id === answer.question_id);
+    const q = questions.find(item => item.question_id === answer.question_id) || investmentTrustQuestions.find(item => item.question_id === answer.question_id) || futures115Law.find(item => item.question_id === answer.question_id) || futures115Practice.find(item => item.question_id === answer.question_id);
     return {
       concept_id: `unmapped-${answer.question_id}`,
       title: q?.chapter_id ? `待整理考點｜${q.chapter_id}` : "待整理考點",
