@@ -1,0 +1,542 @@
+[
+  {
+    "question_id": "futures-001",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "easy",
+    "question_text": "期貨交易法的主要立法目的，下列何者最適當？",
+    "options": {
+      "A": "促進期貨市場健全發展並保障交易人權益",
+      "B": "保證所有期貨交易均可獲利",
+      "C": "由政府決定所有期貨價格",
+      "D": "禁止法人參與期貨交易"
+    },
+    "correct_answer": "A",
+    "explanation": "期貨交易法規範市場、業者與交易秩序，目的在健全市場發展及保障交易人權益。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-002",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨交易所最主要的功能為何？",
+    "options": {
+      "A": "替投資人保證獲利",
+      "B": "提供期貨契約集中交易的市場及相關交易制度",
+      "C": "直接替所有投資人決定交易方向",
+      "D": "承擔所有交易人的市場損失"
+    },
+    "correct_answer": "B",
+    "explanation": "期貨交易所提供集中交易場所、契約規格與交易制度；不保證交易人獲利。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-003",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨結算機構的核心功能為何？",
+    "options": {
+      "A": "提供投資建議",
+      "B": "發行上市公司股票",
+      "C": "辦理交易結算及履約保障相關作業",
+      "D": "決定中央銀行利率"
+    },
+    "correct_answer": "C",
+    "explanation": "結算機構負責交易確認、結算及相關履約保障機制，降低交易對手風險。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-004",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨商接受客戶委託從事期貨交易，應優先遵循何者？",
+    "options": {
+      "A": "客戶口頭偏好即可",
+      "B": "網路討論區建議",
+      "C": "其他客戶的交易策略",
+      "D": "期貨交易法及相關管理規則"
+    },
+    "correct_answer": "D",
+    "explanation": "期貨商及其業務員須依期貨交易法與相關管理規則執行業務。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-005",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "easy",
+    "question_text": "期貨商業務員執行業務時，下列何者較符合適當行為？",
+    "options": {
+      "A": "依規定辦理客戶開戶、風險告知及交易作業",
+      "B": "保證客戶一定獲利",
+      "C": "代客戶隱瞞交易損失",
+      "D": "未經授權自行替客戶下單"
+    },
+    "correct_answer": "A",
+    "explanation": "業務員應依規定辦理開戶與風險告知，不得保證獲利或擅自交易。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-006",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨交易人應繳交保證金的主要目的為何？",
+    "options": {
+      "A": "支付期貨商固定利潤",
+      "B": "作為履約擔保及吸收交易損失的財務保障",
+      "C": "代表購買期貨標的物的全額價款",
+      "D": "避免期貨價格波動"
+    },
+    "correct_answer": "B",
+    "explanation": "保證金是履約擔保，不是標的物全額價款，也不能消除價格風險。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-007",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨交易採每日結算制度，其主要效果為何？",
+    "options": {
+      "A": "將所有契約延長一天",
+      "B": "讓交易人免除追加保證金義務",
+      "C": "依結算價格計算損益並調整保證金帳戶",
+      "D": "保證每日價格不會下跌"
+    },
+    "correct_answer": "C",
+    "explanation": "每日結算會依結算價格計算未平倉部位損益，反映在保證金帳戶。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-008",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨商若發現客戶保證金不足，通常應如何處理？",
+    "options": {
+      "A": "直接取消所有市場交易",
+      "B": "替客戶保證補足獲利",
+      "C": "不需通知客戶",
+      "D": "依契約及規定通知客戶補繳或處理部位"
+    },
+    "correct_answer": "D",
+    "explanation": "保證金不足時依規定及契約辦理通知、追繳或代為沖銷等措施。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-009",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "easy",
+    "question_text": "期貨交易所訂定契約規格，通常會明定哪些內容？",
+    "options": {
+      "A": "標的、契約乘數、到期月份及最小跳動點等",
+      "B": "每位客戶的薪資",
+      "C": "所有交易人的投資目的",
+      "D": "銀行存款利率"
+    },
+    "correct_answer": "A",
+    "explanation": "契約規格會規定標的、契約大小、到期月份、報價及最小跳動點等。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-010",
+    "certificate_id": "futures",
+    "subject_id": "law",
+    "question_type": "law_memory",
+    "difficulty": "medium",
+    "question_text": "期貨交易相關爭議若依規定進行仲裁，其基本概念為何？",
+    "options": {
+      "A": "由期貨商自行宣布勝負",
+      "B": "依約定及相關法律程序，由仲裁人作成判斷",
+      "C": "由交易所保證賠償所有損失",
+      "D": "任何一方可任意忽略仲裁結果"
+    },
+    "correct_answer": "B",
+    "explanation": "仲裁是依仲裁協議及法律程序解決爭議，並非交易所保證賠償。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-011",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "calculation",
+    "difficulty": "medium",
+    "question_text": "某投資人買進一口指數期貨，指數上漲 20 點，契約每點價值 50 元，未計費用時損益為何？",
+    "options": {
+      "A": "獲利 500 元",
+      "B": "虧損 1,000 元",
+      "C": "獲利 1,000 元",
+      "D": "虧損 2,000 元"
+    },
+    "correct_answer": "C",
+    "explanation": "多頭部位價格上漲獲利：20 點 × 50 元＝1,000 元。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-012",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "calculation",
+    "difficulty": "medium",
+    "question_text": "某投資人賣出一口期貨，之後價格下跌 15 點，每點價值 200 元，未計費用時損益為何？",
+    "options": {
+      "A": "虧損 3,000 元",
+      "B": "獲利 3,000 元",
+      "C": "獲利 200 元",
+      "D": "損益為零"
+    },
+    "correct_answer": "B",
+    "explanation": "空頭部位價格下跌獲利：15 點 × 200 元＝3,000 元。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-013",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "easy",
+    "question_text": "期貨多頭部位要平倉，通常應採取何種反向交易？",
+    "options": {
+      "A": "再買進相同契約",
+      "B": "賣出不同到期月份契約即可視為完全平倉",
+      "C": "買進現貨標的",
+      "D": "賣出相同契約及相同到期月份"
+    },
+    "correct_answer": "D",
+    "explanation": "期貨多單以賣出相同契約、相同到期月份的反向部位平倉。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-014",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "medium",
+    "question_text": "投資人持有現貨，擔心未來價格下跌，常見避險方式為何？",
+    "options": {
+      "A": "建立期貨空頭部位",
+      "B": "建立期貨多頭部位",
+      "C": "增加現貨持有量",
+      "D": "只買進看漲選擇權"
+    },
+    "correct_answer": "A",
+    "explanation": "持有現貨者面臨價格下跌風險，可透過期貨空頭部位降低價格風險。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-015",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "medium",
+    "question_text": "基差的常見定義為何？",
+    "options": {
+      "A": "期貨價格加上成交量",
+      "B": "現貨價格減去期貨價格",
+      "C": "期貨價格減去現貨價格",
+      "D": "買進價減去賣出價"
+    },
+    "correct_answer": "C",
+    "explanation": "基差通常定義為現貨價格減期貨價格；不同教材若採其他符號慣例須依題目定義。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-016",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "medium",
+    "question_text": "期貨價格高於現貨價格時，依現貨減期貨的基差定義，基差為何？",
+    "options": {
+      "A": "正值",
+      "B": "負值",
+      "C": "一定為零",
+      "D": "無法判斷"
+    },
+    "correct_answer": "B",
+    "explanation": "基差＝現貨－期貨；期貨高於現貨時，基差為負值。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-017",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "easy",
+    "question_text": "投資人預期某商品近月期貨相對遠月期貨走強，可能採取何種價差交易？",
+    "options": {
+      "A": "同時買進近月、賣出遠月",
+      "B": "同時賣出近月、買進遠月",
+      "C": "只買進現貨",
+      "D": "只賣出所有月份期貨"
+    },
+    "correct_answer": "A",
+    "explanation": "若預期近月相對遠月走強，可買近月、賣遠月，建立日曆價差多頭策略。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-018",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "medium",
+    "question_text": "買進買權（Call）的買方，最大可能損失通常為何？",
+    "options": {
+      "A": "無限大",
+      "B": "履約價",
+      "C": "支付的權利金",
+      "D": "標的資產全部價值"
+    },
+    "correct_answer": "C",
+    "explanation": "買權買方享有權利而非義務，最大損失通常為已支付的權利金。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-019",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "medium",
+    "question_text": "選擇權賣方收取權利金後，主要承擔何種義務？",
+    "options": {
+      "A": "可隨時要求買方退還權利金",
+      "B": "完全沒有履約責任",
+      "C": "只需支付交易手續費",
+      "D": "依契約在買方履約時承擔相對應履約義務"
+    },
+    "correct_answer": "D",
+    "explanation": "選擇權賣方收取權利金，但在買方行使權利時須依契約履約。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  },
+  {
+    "question_id": "futures-020",
+    "certificate_id": "futures",
+    "subject_id": "practice",
+    "question_type": "application",
+    "difficulty": "medium",
+    "question_text": "債券期貨價格與其標的債券殖利率一般呈何種關係？",
+    "options": {
+      "A": "同方向變動",
+      "B": "反方向變動",
+      "C": "完全沒有關係",
+      "D": "永遠固定不變"
+    },
+    "correct_answer": "B",
+    "explanation": "債券價格與殖利率通常反向變動，因此債券期貨價格也會受此關係影響。",
+    "tags": [
+      null
+    ],
+    "verification_status": "needs_review",
+    "source": {
+      "source_type": "original_practice",
+      "source_name": "FINANCE ISLAND 原創練習題（依公開測驗範圍編寫，非官方歷屆試題）",
+      "source_url": "https://examweb.sfi.org.tw/",
+      "download_date": "2026-12-21"
+    },
+    "classification_status": "ai_suggested"
+  }
+]
