@@ -156,3 +156,26 @@
 /* Render the approved watercolor cat artwork in all mascot placements */
 .bloom-cat-button img,.bloom-card-mascot img{width:100%;height:100%;display:block;object-fit:contain}
 .mascot-hero{width:180px;height:180px;object-fit:contain;display:block;margin:8px auto 0}
+
+/* Certificate guide readability and layout fix */
+.placeholder-detail{min-width:0;overflow:hidden}
+.placeholder-detail .catalog-section{clear:both;margin-top:30px}
+.placeholder-detail .catalog-heading h2{font-size:24px;line-height:1.45}
+.placeholder-detail .catalog-heading p{font-size:15px;line-height:1.8;margin:4px 0 16px}
+.detail-fields{align-items:stretch;gap:14px;margin-top:22px}
+.detail-fields>div{min-width:0;padding:18px 20px;gap:9px;overflow-wrap:anywhere}
+.detail-fields b{font-size:16px;line-height:1.5}
+.detail-fields span{font-size:15px;line-height:1.85;color:#81745f}
+.certificate-note{display:block;clear:both;position:relative;margin:20px 0 0!important;padding:15px 18px;background:#edf0e6;border-radius:12px;font-size:15px!important;line-height:1.9!important;color:#596d54!important}
+.placeholder-detail .catalog-section ul{padding-left:24px;line-height:2;font-size:16px}
+.placeholder-detail .catalog-section li{margin:5px 0}
+.concept-disclaimer{font-size:13px;line-height:1.9;margin-top:22px}
+@media(max-width:650px){
+ .placeholder-detail{padding:18px}
+ .placeholder-detail .catalog-heading h2{font-size:21px}
+ .detail-fields{grid-template-columns:1fr;gap:11px}
+ .detail-fields>div{padding:16px}
+ .detail-fields b{font-size:16px}
+ .detail-fields span{font-size:15px}
+ .certificate-note{font-size:14px!important}
+}
